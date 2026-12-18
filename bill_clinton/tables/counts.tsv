@@ -1,0 +1,7 @@
+id	number	what_it_counts	rule
+C_NAME	2173	Documents of the files' machine-read text that name Bill Clinton and are rows of the published table documents.tsv, one row per document: the number of rows of documents.tsv. Printed as "at least 2,173".	class=bill_clinton
+C_MSG	0	Messages to or from Bill Clinton found in the text of the files: none, in either of two independent counts. Printed only as the words "No message to or from Bill Clinton was found in the text of the files."	
+C_LEGS	12	Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images.	
+C_SAME	4	Further legs of that log (nos. 101 to 104, 23 to 25 May 2002) entered as "SAME AS ABOVE" directly under a row that prints Bill Clinton's name.	
+C_AFRICA	10	Legs of that log dated 22 to 29 Sept 2002 (nos. 137 to 146) that do not print Bill Clinton's name: two stand under a bracket drawn from row 136, eight in a chain of "SAME AS ABOVE". Not drawn as Clinton's.	
+C_Q7	7	Not a count: the sum Epstein wrote in an email of August 2011 (EFTA00919204, page 1), "7 mlllion dollars", as printed there.	

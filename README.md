@@ -14,3 +14,4 @@ Each folder is one entry: a person named in the Epstein files, with an overview 
 
 ## Entries
 - `reid_hoffman/`: Reid Hoffman.
+- `bill_clinton/`: Bill Clinton.

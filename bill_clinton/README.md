@@ -1,0 +1,61 @@
+# Bill Clinton in the Epstein files
+
+![Overview: what the files say of Bill Clinton, in counts](overview_card.png)
+
+![Excerpt: a crop of one page](excerpt_card.png)
+
+`post.txt` is the text posted with the cards.
+
+## What the overview and excerpt cards count
+
+Every count printed in figures on the overview card, on the excerpt card or in the post, and what it counts.
+
+| Where | Number | What it counts |
+|---|---:|---|
+| overview | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
+| overview | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
+| overview | 4 | Further legs of that log (nos. 101 to 104, 23 to 25 May 2002) entered as "SAME AS ABOVE" directly under a row that prints Bill Clinton's name. |
+| overview | 2173 | Documents of the files' machine-read text that name Bill Clinton and are rows of the published table documents.tsv, one row per document: the number of rows of documents.tsv. Printed as "at least 2,173". |
+| overview | 10 | Legs of that log dated 22 to 29 Sept 2002 (nos. 137 to 146) that do not print Bill Clinton's name: two stand under a bracket drawn from row 136, eight in a chain of "SAME AS ABOVE". Not drawn as Clinton's. |
+| post | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
+| post | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
+| post | 2173 | Documents of the files' machine-read text that name Bill Clinton and are rows of the published table documents.tsv, one row per document: the number of rows of documents.tsv. Printed as "at least 2,173". |
+
+## The set
+
+Counts of documents and messages are made in a public dataset, at commit
+`31b06cc4`, a copy of the Epstein files in text form; a count made another way says so in its row of
+`tables/counts.tsv`. A document is one `file_key`.
+`tables/documents.tsv` lists 2,173 documents, one row each, with the class each was put in.
+No document of this entry's tables is on the lists of documents flagged for a victim, a minor or explicit content,
+or held back for a faulty text, that the entry was built against (3 lists).
+
+## How these entries are made
+
+- Being named in a document is not contact with Jeffrey Epstein.
+- A document counts toward the person when it prints the surname and ties it to the person; one that prints only a
+  first name, a nickname or initials counts when the same document ties them to the person.
+- Names stand as the page prints them. Victims and minors are not named.
+- Nothing under or beside a redaction bar is supplied or guessed. Bars stay in the crop as they are.
+
+## The excerpt
+
+Read word for word from the page image.
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA00013640 | 2 | DataSet8 |
+
+## Files
+
+- `tables/documents.tsv`: one row a document: `file_key`, `dataset`, `class`, `kind`, `date`.
+- `tables/counts.tsv`: every count (`id`, `number`, `what_it_counts`). Where `rule` is filled, the number is that of the
+  rows of `tables/documents.tsv` that meet it.
+- `tables/card_numbers.tsv`: every count printed in figures on the overview card, on the excerpt card or in the post,
+  with the row of `counts.tsv` it comes from.
+- `tables/post_numbers.tsv`: every number written in figures in the post, in order, and what it is: a count (with its
+  row of `counts.tsv`), a date, a year, a time, a page, a document, a data set, a commit, or other (with a note).
+- `tables/excerpt.tsv`: the excerpt's document, page, data set and words, and the sha256 of the page image.
+- `SHA256SUMS`: the sha256 of every other file here.
+
+Source: U.S. Justice Department, Epstein releases, and the other collections named in the column `dataset`.
