@@ -4,11 +4,12 @@
 
 ![Excerpt: a crop of one page](excerpt_card.png)
 
-`post.txt` is the text posted with the cards.
+`post.txt` is the text written for a post on this entry; a post as published may add opening and closing lines of the
+author's own and may carry one card or more.
 
 ## What the overview and excerpt cards count
 
-Every count printed in figures on the overview card, on the excerpt card or in the post, and what it counts.
+Every count printed in figures on the overview card, on the excerpt card or in `post.txt`, and what it counts.
 
 | Where | Number | What it counts |
 |---|---:|---|
@@ -53,9 +54,9 @@ Read word for word from the page image.
 - `tables/documents.tsv`: one row a document: `file_key`, `dataset`, `class`, `names_hillary_clinton`, `date`, `text_sha256`.
 - `tables/counts.tsv`: every count (`id`, `number`, `what_it_counts`). Where `rule` is filled, the number is that of the
   rows of `tables/documents.tsv` that meet it.
-- `tables/card_numbers.tsv`: every count printed in figures on the overview card, on the excerpt card or in the post,
+- `tables/card_numbers.tsv`: every count printed in figures on the overview card, on the excerpt card or in `post.txt`,
   with the row of `counts.tsv` it comes from.
-- `tables/post_numbers.tsv`: every number written in figures in the post, in order, and what it is: a count (with its
+- `tables/post_numbers.tsv`: every number written in figures in `post.txt`, in order, and what it is: a count (with its
   row of `counts.tsv`), a date, a year, a time, a page, a document, a data set, a commit, or other (with a note).
 - `tables/excerpt.tsv`: the excerpt's document, page, data set and words, and the sha256 of the page image.
 - `SHA256SUMS`: the sha256 of every other file here.
