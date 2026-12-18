@@ -1,0 +1,17 @@
+seq	token	kind	source
+1	26	count	rows
+2	20	date	first_day
+3	2013	year	first_day
+4	22	date	last_day
+5	2014	year	last_day
+6	16	count	rows:word_in_own_text=yes
+7	26	count	rows
+8	6	date	other:the day the Skype call was scheduled for, as two pages of this entry's deception card print it (EFTA00384924 and EFTA00384140)
+9	22	date	excerpt:1
+10	2	date	excerpt:3
+11	7	date	day:T17
+12	351	count	counts.tsv:C_DAYS
+13	13	date	day:T24
+14	27	date	day:T30
+15	22	date	day:T31
+16	2008	year	other:the year of Jeffrey Epstein's conviction, a public court record and not a page of the files

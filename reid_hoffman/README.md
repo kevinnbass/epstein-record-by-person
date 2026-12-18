@@ -86,3 +86,41 @@ Every quotation on this card, with its document, page and the sha256 of the page
 | EFTA01947175 | 1 | DataSet10 |
 
 <!-- end card: deception -->
+
+<!-- post: deception -->
+## A further post: deception
+
+![The picture of the further post on Reid Hoffman: deception](deception_panel.png)
+
+- `deception_post.txt`: the text written for this post.
+- `deception_panel.png`: the picture of this post.
+- `tables/deception_messages.tsv`: one row a message counted: the day it is dated, who wrote it, who received it or was copied, its document, page and data set, the sha256 of the page image, and where the word stands in it. For each message the table says where the word stands (`where_the_word_stands`) and whether the writer types it in the message itself (`word_in_own_text`).
+- `tables/deception_post_excerpts.tsv`: one row a quotation of `deception_post.txt`: its document, page, data set and words, the sha256 of the page image it was read on, and how the page ties the names.
+- `tables/deception_post_numbers.tsv`: every number written in figures in `deception_post.txt`, in order, and what it is; a count names where it is recounted from.
+- `tables/deception_panel.tsv`: the numbers the picture is drawn from, by month and by writer.
+
+A message of `tables/deception_messages.tsv` is counted by this rule:
+
+> A message is counted when all of this holds. (1) One sent message is one message, however many documents hold it (a copy in another data set or a forward); copies are joined by sender, date and the message's words, and each row of the table names one document that holds the message. (2) Reid Hoffman stands plainly in its From, To or Cc line as printed on the page image (not only under a redaction bar or a strike-through, and not another person of that surname), and at least one of Jeffrey Epstein, Joi Ito or Kevin Slavin does too. (3) A form of the word (deception, deceptive, self-deception) stands in the message's own text, its own subject line or the name of its attachment; a reply that only quotes an earlier message, and whose own text, subject line and attachments lack the word, is not counted. (4) A message held only as a quotation inside another message is counted only when it is itself a message among those four persons. (5) Some documents that touch the exchange are left out of the table for other reasons, among them every document on this repository's list of documents not used; the count is a floor, which is why it is printed with "at least". Every message counted was read on the image of its page.
+
+Every quotation in `deception_post.txt`, with its document, page and the sha256 of the page image it was read on, is a row of `tables/deception_post_excerpts.tsv` or of the excerpts of a card of this entry.
+
+The first count of messages in `deception_post.txt` is the number of rows of `tables/deception_messages.tsv`; each row is one message, with the day it is dated, who wrote it and where the word stands in it.
+
+Every number written in figures in `deception_post.txt` is a row of `tables/deception_post_numbers.tsv`, in order; each count there is recounted from `tables/deception_messages.tsv` or `tables/counts.tsv`; a source `rows:COLUMN=VALUE` is the rows of `tables/deception_messages.tsv` whose COLUMN is exactly VALUE; a count of rows is printed with "at least" before it where the post first prints it.
+
+Every number of `tables/deception_panel.tsv` is recounted from `tables/deception_messages.tsv` by month and by writer; the bytes of `deception_panel.png` are those the build was given, and the figures inside the picture are not read by it.
+
+No document of `tables/deception_messages.tsv` or `tables/deception_post_excerpts.tsv` is on the lists of documents flagged for a victim, a minor or explicit content, or held back for a faulty text, that the post was built against (3 lists).
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA02572172 | 1 | DataSet11 |
+| EFTA01962257 | 1 | DataSet10 |
+| EFTA00969900 | 1 | DataSet9 |
+| EFTA01943437 | 1 | DataSet10 |
+| EFTA01945365 | 1 | DataSet10 |
+| EFTA01941718 | 1 | DataSet10 |
+| EFTA01931257 | 1 | DataSet10 |
+
+<!-- end post: deception -->
