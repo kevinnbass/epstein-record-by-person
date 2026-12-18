@@ -1,9 +1,9 @@
 seq	token	kind	source
-1	26	count	rows
-2	20	date	first_day
-3	2013	year	first_day
-4	22	date	last_day
-5	2014	year	last_day
+1	20	date	first_day
+2	2013	year	first_day
+3	22	date	last_day
+4	2014	year	last_day
+5	26	count	rows
 6	16	count	rows:word_in_own_text=yes
 7	26	count	rows
 8	6	date	other:the day the Skype call was scheduled for, as two pages of this entry's deception card print it (EFTA00384924 and EFTA00384140)
