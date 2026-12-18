@@ -1,0 +1,6 @@
+id	number	what_it_counts	rule
+C_NAME	939	Documents of the files' machine-read text that name Hillary Clinton and are rows of the published table documents.tsv, one row per document; a reader recounts it as the number of rows. Found by both of two independent counts; printed as "at least". Files are counted, not distinct papers.	class=hillary_clinton;names_hillary_clinton=yes
+C_MSG	0	Messages to or from Hillary Clinton found in the machine-read text of the files, including the From, To, Cc and Bcc lines.	
+C_FLT	0	Flight records that print the name of Hillary Clinton in any form.	
+C_FLT17	17	Flight records that print the surname Clinton; none of them prints any form of the name of Hillary Clinton.	
+C_SCH	0	Schedules or lists, among those read, that have Hillary Clinton as a party.	
