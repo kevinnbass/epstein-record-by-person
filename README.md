@@ -1,6 +1,6 @@
 # What the Epstein files say, person by person
 
-Each folder is one entry: a person named in the Epstein files, with an overview card (counts), an excerpt card (one passage as a crop of the original page or pages), the text of a post, a table of the documents counted and a table of every count.
+Each folder but `the_document_set/` is one entry: a person named in the Epstein files, with an overview card (counts), an excerpt card (one passage as a crop of the original page or pages), the text of a post, a table of the documents counted and a table of every count. `the_document_set/` holds one card of a public dataset of the files in text form, and the table of its numbers.
 
 ## How these entries are made
 - **Being named is not contact.** A count of documents that name a person says only that the name is printed in them. Messages to or from the person, and the days they are dated, are counted apart and said to be what they are.
@@ -17,3 +17,4 @@ Each folder is one entry: a person named in the Epstein files, with an overview 
 - `bill_clinton/`: Bill Clinton.
 - `hillary_clinton/`: Hillary Clinton.
 - `larry_summers/`: Larry Summers.
+- `the_document_set/`: a card of the public dataset `kabasshouse/epstein-data` at commit `31b06cc4`.
