@@ -1,9 +1,11 @@
 where	number	counts_id
+overview	26	C_ENTERED
 overview	12	C_LEGS
+overview	26	C_ENTERED
 overview	12	C_LEGS
-overview	4	C_SAME
+overview	14	C_SAME
 overview	2173	C_NAME
-overview	10	C_AFRICA
+post	26	C_ENTERED
 post	12	C_LEGS
-post	12	C_LEGS
+post	14	C_SAME
 post	2173	C_NAME

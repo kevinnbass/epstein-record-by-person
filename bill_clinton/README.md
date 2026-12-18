@@ -13,13 +13,15 @@ Every count printed in figures on the overview card, on the excerpt card or in `
 
 | Where | Number | What it counts |
 |---|---:|---|
+| overview | 26 | Flight legs on which the pilot's log enters Bill Clinton as a passenger, February 2002 to November 2003: the 12 of C_LEGS and the 14 of C_SAME, the rows of legs.tsv. |
 | overview | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
+| overview | 26 | Flight legs on which the pilot's log enters Bill Clinton as a passenger, February 2002 to November 2003: the 12 of C_LEGS and the 14 of C_SAME, the rows of legs.tsv. |
 | overview | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
-| overview | 4 | Further legs of that log (nos. 101 to 104, 23 to 25 May 2002) entered as "SAME AS ABOVE" directly under a row that prints Bill Clinton's name. |
+| overview | 14 | Further legs of that log (nos. 101 to 104 and 137 to 146) that give no passenger list of their own and are entered as "SAME AS ABOVE", or inside the bracket of the same list, under a row that prints Bill Clinton's name; no note on them takes the name off. |
 | overview | 2173 | Documents of the files' machine-read text that name Bill Clinton and are rows of the published table documents.tsv, one row per document: the number of rows of documents.tsv. Printed as "at least 2,173". |
-| overview | 10 | Legs of that log dated 22 to 29 Sept 2002 (nos. 137 to 146) that do not print Bill Clinton's name: two stand under a bracket drawn from row 136, eight in a chain of "SAME AS ABOVE". Not drawn as Clinton's. |
+| post | 26 | Flight legs on which the pilot's log enters Bill Clinton as a passenger, February 2002 to November 2003: the 12 of C_LEGS and the 14 of C_SAME, the rows of legs.tsv. |
 | post | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
-| post | 12 | Flight legs in the pilot's log of Epstein's plane (EFTA01335688, DataSet10, pages 53 to 60 and 68) whose passenger entry prints Bill Clinton's name, read on the page images. |
+| post | 14 | Further legs of that log (nos. 101 to 104 and 137 to 146) that give no passenger list of their own and are entered as "SAME AS ABOVE", or inside the bracket of the same list, under a row that prints Bill Clinton's name; no note on them takes the name off. |
 | post | 2173 | Documents of the files' machine-read text that name Bill Clinton and are rows of the published table documents.tsv, one row per document: the number of rows of documents.tsv. Printed as "at least 2,173". |
 
 ## The set
@@ -57,6 +59,10 @@ Read word for word from the page image.
 - `tables/post_numbers.tsv`: every number written in figures in `post.txt`, in order, and what it is: a count (with its
   row of `counts.tsv`), a date, a year, a time, a page, a document, a data set, a commit, or other (with a note).
 - `tables/excerpt.tsv`: the excerpt's document, page, data set and words, and the sha256 of the page image.
+- `tables/legs.tsv`: one row is a flight leg on which the pilot's log enters Bill Clinton as a passenger; 26 rows.
+  The count `C_ENTERED` of `tables/counts.tsv` is the number of rows of `tables/legs.tsv`.
+  The count `C_LEGS` of `tables/counts.tsv` is the number of rows of `tables/legs.tsv` whose `prints_the_name` is `yes`.
+  The count `C_SAME` of `tables/counts.tsv` is the number of rows of `tables/legs.tsv` whose `prints_the_name` is `no`.
 - `SHA256SUMS`: the sha256 of every other file here.
 
 Source: U.S. Justice Department, Epstein releases, and the other collections named in the column `dataset`.

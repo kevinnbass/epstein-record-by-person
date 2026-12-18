@@ -1,0 +1,27 @@
+flight_no	date	page	from	to	how_entered	leads_back_to	trip	prints_the_name
+57	9 Feb 2002	53	MIA	HPN	prints the name		1	yes
+75	19 [Mar] 2002	54	JFK	EGGW	prints the name		2	yes
+76	21 [Mar] 2002	54	EGGW	JFK	prints the name		2	yes
+100	22 May 2002	56	RJTA	VHHH	prints the name		3	yes
+101	23 May 2002	56	VHHH	ZGSZ	same as above	100	3	no
+102	23 May 2002	56	ZGSZ	WSSS	same as above	101	3	no
+103	25 May 2002	56	WSSS	VTBD	same as above	102	3	no
+104	25 May 2002	56	VTBD	WBSB	same as above	103	3	no
+122	13 Jul 2002	58	GMME	LPAZ	prints the name		4	yes
+123	13 Jul 2002	58	LPAZ	JFK	prints the name		4	yes
+136	21 Sep 2002	59	JFK	LPAZ	prints the name		5	yes
+137	22 Sep 2002	59	LPAZ	DGAA	inside the bracket of the list of row 136	136	5	no
+138	23 Sep 2002	59	DGAA	DNAA	inside the bracket of the list of row 136	136	5	no
+139	24 Sep 2002	59	DNAA	HRYR	same as above with a note naming others only	138	5	no
+140	25 Sep 2002	59	HRYR	FQMA	same as above with a note naming others only	139	5	no
+141	26 Sep 2002	59	FQMA	FACT	same as above	140	5	no
+142	27 Sep 2002	59	FACT	FAJS	same as above with a note naming others only	141	5	no
+143	28 Sep 2002	59	FAJS	FACT	same as above with a note naming others only	142	5	no
+144	29 Sep 2002	59	FACT	DGAA	same as above with a note naming others only	143	5	no
+145	29 Sep 2002	59	DGAA	LFPB	same as above	144	5	no
+146	29 [Sep] 2002	60	LFPB	EGGW	same as above with a note naming others only	145	5	no
+225	4 Nov 2003	68	EBBR	ENGM	prints the name		6	yes
+228	5 Nov 2003	68	ENGM	UNNT	prints the name		6	yes
+229	6 Nov 2003	68	UNNT	VHHH	prints the name		6	yes
+230	9 Nov 2003	68	VHHH	ZUUU	prints the name		6	yes
+231	9 Nov 2003	68	ZUUU	ZBAA	prints the name		6	yes
