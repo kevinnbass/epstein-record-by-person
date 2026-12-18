@@ -4,7 +4,7 @@
 
 ![Excerpt: a crop of one page](excerpt_card.png)
 
-`post.txt` is the text posted with the cards.
+`post.txt` is the text posted with the overview and excerpt cards.
 
 ## What the overview and excerpt cards count
 
@@ -66,3 +66,22 @@ Read word for word from the page image.
 - `SHA256SUMS`: the sha256 of every other file here.
 
 Source: U.S. Justice Department, Epstein releases, and the other collections named in the column `dataset`.
+
+<!-- card: deception -->
+## A further card: deception
+
+![A further card on Reid Hoffman: deception](deception_card.png)
+
+Every quotation on this card, with its document, page and the sha256 of the page image it was read on, is in `tables/deception_excerpts.tsv`.
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA00384924 | 1 | DataSet9 |
+| EFTA00678852 | 1 | DataSet9 |
+| EFTA00965473 | 1 | DataSet9 |
+| EFTA02573728 | 1 | DataSet11 |
+| EFTA00384140 | 1 | DataSet9 |
+| EFTA00969845 | 1 | DataSet9 |
+| EFTA01947175 | 1 | DataSet10 |
+
+<!-- end card: deception -->
