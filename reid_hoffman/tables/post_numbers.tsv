@@ -1,0 +1,14 @@
+seq	token	kind	counts_id
+1	351	count	C_DAYS
+2	2013	year	
+3	2019	year	
+4	2,687	count	C_NAME
+5	1,330	count	C_MSG
+6	2014	year	
+7	28	date	
+8	2014	year	
+9	30	date	
+10	8	date	
+11	2015	year	
+12	39	count	C_GAP39
+13	2008	year	

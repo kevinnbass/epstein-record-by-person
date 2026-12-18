@@ -1,0 +1,13 @@
+id	number	what_it_counts	rule
+C_NAME	2687	At least this many documents in the Epstein files name Reid Hoffman, counted as files, not distinct papers. Being named is not contact.	names_reid_hoffman=yes
+C_MSG	1330	At least this many documents in the Epstein files are messages with Reid Hoffman as sender or recipient, counted as files, not distinct papers.	message_to_from_both_counts=yes
+C_DAYS	351	The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_NODAY	5	The number of documents that are messages with Reid Hoffman as sender or recipient and carry no readable date.	message_to_from_both_counts=yes;message_day=
+C_D2013	60	The number of distinct days in 2013 on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_D2014	113	The number of distinct days in 2014 on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_D2015	56	The number of distinct days in 2015 on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_D2016	76	The number of distinct days in 2016 on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_D2017	18	The number of distinct days in 2017 on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_D2018	26	The number of distinct days in 2018 on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_D2019	2	The number of distinct days in 2019 on which the messages with Reid Hoffman as sender or recipient are dated.	
+C_GAP39	39	The number of days from the Nov. 30, 2014 flight out of St. Thomas to Reid Hoffman's message to Jeffrey Epstein of Jan. 8, 2015.	

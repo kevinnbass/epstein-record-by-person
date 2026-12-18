@@ -1,0 +1,16 @@
+where	number	counts_id
+overview	351	C_DAYS
+overview	1330	C_MSG
+overview	2687	C_NAME
+overview	5	C_NODAY
+overview	60	C_D2013
+overview	113	C_D2014
+overview	56	C_D2015
+overview	76	C_D2016
+overview	18	C_D2017
+overview	26	C_D2018
+overview	2	C_D2019
+post	351	C_DAYS
+post	2687	C_NAME
+post	1330	C_MSG
+post	39	C_GAP39
