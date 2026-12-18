@@ -10,7 +10,7 @@ Each folder but `the_document_set/` is one entry: a person named in the Epstein 
 - **What a document says and no more.** Nothing is called a crime that no court record states. Two dates on the cards are public court record and not pages of the files: Jeffrey Epstein's conviction in June 2008 and his arrest in July 2019.
 
 ## What is in a person's entry
-`overview_card.png`, `excerpt_card.png`, `post.txt`, and `tables/`: `documents.tsv` (the documents counted, one row each), `counts.tsv` (each count and what it counts), `card_numbers.tsv` (the counts printed in figures on the two cards or in the post), `post_numbers.tsv` (every number written in figures in the post, in order, and what it is), `excerpt.tsv` (the passage, its document, page and the sha256 of the page image it was read on). An entry can hold a further card, with its text and its own table of excerpts. `SHA256SUMS` lists every other file of the entry. Each entry's `README.md` says the same of its own files.
+`overview_card.png`, `excerpt_card.png`, `post.txt`, and `tables/`: `documents.tsv` (the documents counted, one row each), `counts.tsv` (each count and what it counts), `card_numbers.tsv` (the counts printed in figures on the two cards or in `post.txt`), `post_numbers.tsv` (every number written in figures in `post.txt`, in order, and what it is), `excerpt.tsv` (the passage, its document, page and the sha256 of the page image it was read on). An entry can hold a further card, with its text and its own table of excerpts. `SHA256SUMS` lists every other file of the entry. Each entry's `README.md` says the same of its own files.
 
 ## Entries
 - `reid_hoffman/`: Reid Hoffman.
