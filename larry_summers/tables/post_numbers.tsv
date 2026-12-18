@@ -1,0 +1,17 @@
+seq	token	kind	counts_id
+1	567	count	C_DAYS
+2	2010	year	
+3	2019	year	
+4	2,115	count	C_MSG
+5	2019	year	
+6	2008	year	
+7	2017	year	
+8	250	other	P_250
+9	02365300	document	
+10	02644466	document	
+11	00016884	document	
+12	2019	year	
+13	02629441	document	
+14	02634369	document	
+15	567	count	C_DAYS
+16	567	count	C_DAYS
