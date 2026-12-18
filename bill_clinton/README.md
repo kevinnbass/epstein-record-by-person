@@ -66,3 +66,46 @@ Read word for word from the page image.
 - `SHA256SUMS`: the sha256 of every other file here.
 
 Source: U.S. Justice Department, Epstein releases, and the other collections named in the column `dataset`.
+
+<!-- card: routes_1 -->
+## A further card: routes 1
+
+![A further card on Bill Clinton: routes 1](routes_1_card.png)
+
+Every quotation on this card, with its document, page and the sha256 of the page image it was read on, is in `tables/routes_1_excerpts.tsv`.
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA01335688 | 53 | DataSet10 |
+| EFTA01335688 | 54 | DataSet10 |
+| EFTA01335688 | 56 | DataSet10 |
+| EFTA01335688 | 58 | DataSet10 |
+
+<!-- end card: routes_1 -->
+
+<!-- card: routes_2 -->
+## A further card: routes 2
+
+![A further card on Bill Clinton: routes 2](routes_2_card.png)
+
+Every quotation on this card, with its document, page and the sha256 of the page image it was read on, is in `tables/routes_2_excerpts.tsv`.
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA01335688 | 60 | DataSet10 |
+| EFTA01335688 | 59 | DataSet10 |
+
+<!-- end card: routes_2 -->
+
+<!-- card: routes_3 -->
+## A further card: routes 3
+
+![A further card on Bill Clinton: routes 3](routes_3_card.png)
+
+Every quotation on this card, with its document, page and the sha256 of the page image it was read on, is in `tables/routes_3_excerpts.tsv`.
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA01335688 | 68 | DataSet10 |
+
+<!-- end card: routes_3 -->
