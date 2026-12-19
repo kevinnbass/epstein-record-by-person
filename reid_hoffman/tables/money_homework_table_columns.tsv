@@ -1,0 +1,5 @@
+column	means
+document	the number in the public dataset of one file that holds the message; other files may hold copies of it
+day	the day the message's own header prints, as printed
+from	who wrote the message, by surname in capitals
+how_it_entered	whether the words on taxes, trusts, giving or planes stand in the message's own words or in the message it answers

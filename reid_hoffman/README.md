@@ -187,3 +187,89 @@ No document of the tables of the post `zuckerberg_introduction` is on the lists 
 | EFTA00848939 | 1 | DataSet9 |
 
 <!-- end post: zuckerberg_introduction -->
+
+<!-- post: money_homework -->
+<!-- post form: 2; table -->
+## A further post: money homework
+
+![Picture 1 of the further post on Reid Hoffman: money homework](money_homework_picture_1.png)
+
+![Picture 2 of the further post on Reid Hoffman: money homework](money_homework_picture_2.png)
+
+![Picture 3 of the further post on Reid Hoffman: money homework](money_homework_picture_3.png)
+
+- `money_homework_post.txt`: the text written for this post.
+- `money_homework_picture_1.png`: picture 1 of this post; `money_homework_picture_1.txt` says what it shows.
+- `money_homework_picture_2.png`: picture 2 of this post; `money_homework_picture_2.txt` says what it shows.
+- `money_homework_picture_3.png`: picture 3 of this post; `money_homework_picture_3.txt` says what it shows.
+- `tables/money_homework_table.tsv`: the table of the post's documents (below); 48 rows: `document`, `day`, `from`, `how_it_entered`.
+- `tables/money_homework_table_columns.tsv`: what each column of `tables/money_homework_table.tsv` means.
+- `tables/money_homework_post_excerpts.tsv`: one row a quotation of the text or of a picture (`used_in` says which): its document, page, data set and words, the sha256 of the page image it was read on, and how the page ties the names.
+- `tables/money_homework_post_numbers.tsv`: every number written in figures in `money_homework_post.txt`, in order, and what it is; a count names where it is recounted from.
+- `tables/money_homework_picture_numbers.tsv`: the counts printed in figures in the pictures, and where each is recounted from.
+- `tables/money_homework_rule.txt`: the rule of the count.
+
+The rule of the count of the post `money_homework`, as `tables/money_homework_rule.txt` has it:
+
+> What is counted here is messages between Reid Hoffman and Jeffrey Epstein about taxes, trusts, giving or planes. One message is one sent message: the message at the top of a document of the published Reid Hoffman entry, counted as a message to or from Hoffman only when that top message prints him on an address line (From, To, Cc or Bcc), less the documents set aside from publication. Its own header must print Hoffman and Epstein as sender and recipient, with no one else on the From, To or Cc line; where copies of one message differ, the copy that prints the most addressees decides. A message is counted on the day its own header prints, exactly as printed, with no conversion of time zones, and never on the day of an earlier message quoted below it. It is counted when its subject line or its own words (the text above the first quoted message) hold one of these words or forms: tax (any word that begins with tax, but not taxi), trustee or trustees, trust names, trust details, blind trust, holder trust, "it was a trust", estate planning, estate tax, donor advised, DAF, CRT, pour over will, installment sale, assignment of income, private foundation, foundation, philanthropy and its forms, charity, charities, charitable, plane, airplane, aircraft, Gulfstream, G5, G550, Global 5000, jet, dual-class, shareholder vote, stock split, "hold your stock"; or, when its own words hold none of them, when the message it answers holds one. Two limits apply: a message whose own words turn to another matter does not come in through the mail it quotes, and a listed word that speaks of a company's own business (a split of its shares, its valuation), or names a foundation only in passing, does not bring a message in. The words dual-class and shareholder vote bring in Hoffman's message of Aug. 25, 2016, which speaks of what could be done before the vote. Also not counted: mailings to many people (a newsletter, a book announcement, a save-the-date), travel bookings and the messages about one trip of September to December 2014 that hold plane words only, a message in which "plane" is a term of geometry and the two replies to it, and a message in which the word is one item in a long list of topics on another subject. Messages kept for a later chapter of this series are not counted. Copies of one message are counted once: same sender, days no more than one apart, and the same or nearly the same words. The words were searched in the machine-read text of the files, so each figure is a floor: "at least".
+
+The table of the post `money_homework`, `tables/money_homework_table.tsv`:
+
+- What one row is: one message sent by Reid Hoffman or Jeffrey Epstein to the other and no one else, about taxes, trusts, giving or planes by the rule above
+- How the rows were made: from each document's text in the public dataset by the rule above, copies of one message counted once; 14 of the 48 were also read on the page image
+- `document`: the number in the public dataset of one file that holds the message; other files may hold copies of it
+- `day`: the day the message's own header prints, as printed
+- `from`: who wrote the message, by surname in capitals
+- `how_it_entered`: whether the words on taxes, trusts, giving or planes stand in the message's own words or in the message it answers
+
+`tables/money_homework_table.tsv` is the statement of those who made it, not a reading by the program that builds this entry: its bytes were approved before the build, and that program recounts from its rows every count of the post that names it, and does not read the documents.
+
+Each count in figures of the post `money_homework`, each date of `tables/money_homework_picture_numbers.tsv`, and where it is recounted from:
+
+- 31 in `money_homework_post.txt` and picture 1: the number of different days (`day`) of the rows of `tables/money_homework_table.tsv`.
+- 48 in `money_homework_post.txt` and picture 1: the number of rows of `tables/money_homework_table.tsv`.
+- 39 in `money_homework_post.txt` and picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `from` is `EPSTEIN`.
+- 9 in `money_homework_post.txt`, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `from` is `HOFFMAN`.
+- 8 in `money_homework_post.txt`, of those 31: the number of different days (`day`) of the rows of `tables/money_homework_table.tsv` whose `from` is `HOFFMAN`.
+- 333 in `money_homework_post.txt`: the number of the row `C_DAYS` of `tables/counts.tsv` (The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. A day is the day a document's own top header prints).
+- 2013-10-13 in picture 1: the first day (`day`) of the rows of `tables/money_homework_table.tsv`.
+- 2017-01-27 in picture 1: the last day (`day`) of the rows of `tables/money_homework_table.tsv`.
+- 4 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2013.
+- 3 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2013 and whose `from` is `EPSTEIN`.
+- 1 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2013 and whose `from` is `HOFFMAN`.
+- 2 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2014.
+- 2 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2014 and whose `from` is `EPSTEIN`.
+- 25 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2015.
+- 19 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2015 and whose `from` is `EPSTEIN`.
+- 6 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2015 and whose `from` is `HOFFMAN`.
+- 16 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2016.
+- 14 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2016 and whose `from` is `EPSTEIN`.
+- 2 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2016 and whose `from` is `HOFFMAN`.
+- 1 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2017.
+- 1 in picture 1, of those 48: the number of rows of `tables/money_homework_table.tsv` whose `day` is in 2017 and whose `from` is `EPSTEIN`.
+
+Every quotation in `money_homework_post.txt`, with its document, page and the sha256 of the page image it was read on, is a row of `tables/money_homework_post_excerpts.tsv` whose `used_in` names `text`.
+
+Every number written in figures in `money_homework_post.txt` is a row of `tables/money_homework_post_numbers.tsv`, in order; each count there was recounted from the file its source names. A count recounted from the rows of a table of documents or of messages, or from the days of the documents of such a table, or a count of `tables/counts.tsv` that the text gives as a number of days, has "at least" before it where the text first prints it; a part, a share of such a count printed before it with "at least" (its line above says "of those"), is recounted the same way and has no "at least" before it. A count taken from `tables/counts.tsv` is the number of its row there, and that row says what it counts.
+
+Every number of `tables/money_homework_picture_numbers.tsv` was recounted from the file its source names. The figures inside a picture are not read by the program that builds this entry: that the table holds the counts the pictures print is a statement made by hand, and its bytes were approved before the build.
+
+No document of the tables of the post `money_homework` is on the lists of documents flagged for a victim, a minor or explicit content, or held back for a faulty text, that the post was built against (3 lists).
+
+The pages of the rows of `tables/money_homework_post_excerpts.tsv`:
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA00979879 | 1 | DataSet9 |
+| EFTA00979884 | 1 | DataSet9 |
+| EFTA00849488 | 1 | DataSet9 |
+| EFTA00670575 | 1 | DataSet9 |
+| EFTA00825773 | 1 | DataSet9 |
+| EFTA00825775 | 1 | DataSet9 |
+| EFTA02460635 | 1 | DataSet11 |
+| EFTA00823366 | 1 | DataSet9 |
+| EFTA00820371 | 1 | DataSet9 |
+| EFTA01783709 | 1 | DataSet10 |
+| EFTA01055617 | 1 | DataSet9 |
+
+<!-- end post: money_homework -->
