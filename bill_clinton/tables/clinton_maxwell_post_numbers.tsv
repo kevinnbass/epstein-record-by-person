@@ -1,0 +1,9 @@
+seq	token	kind	source
+1	2,173	count	counts.tsv:C_NAME
+2	2002	year	other:February 2002: the first flight leg on which the pilot's log EFTA01335688 enters Bill Clinton, flight 57 of 9 Feb 2002, on page 53 of the log
+3	2003	year	other:November 2003: the last such leg, flight 231 of 9 Nov 2003, on page 68 of the log EFTA01335688
+4	26	count	counts.tsv:C_ENTERED
+5	2001	year	table_first_day
+6	10	date	table_first_day:year=2002
+7	2002	year	table_first_day:year=2002
+8	2009	year	table_last_day

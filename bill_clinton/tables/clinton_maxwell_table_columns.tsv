@@ -1,0 +1,11 @@
+column	means
+document	the document's number in the public dataset
+day	the day the message's own date line prints (Sent or Date), as YYYY-MM-DD
+date_as_printed	the date line of the message as its page prints it
+page	the pages of the document that were read on their images
+dataset	the data set of the public release that holds the document
+from	the sender as the From line prints it
+to	the addressees as the To line prints them, other people's names left out
+copied	those copied as the Cc line prints them, other people's names left out
+in_the_post	where the message stands in the post: quoted, or told without a quotation
+how_the_page_ties_the_names	the lines of the page that tie the message to Bill Clinton and to Ghislaine Maxwell or Jeffrey Epstein
