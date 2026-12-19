@@ -1,0 +1,15 @@
+seq	token	kind	source
+1	2013	year	documents_last_day:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31
+2	54	count	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31
+3	188	count	documents:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31
+4	333	count	counts.tsv:C_DAYS
+5	11	date	excerpt:1
+6	17	date	table_first_day:document=EFTA00387435
+7	19	date	excerpt:2
+8	18	date	other:Dec. 18, 2013, the date the first page of EFTA01941670 prints for the message it quotes (Sent: Wednesday, December 18, 2013 9:38 PM)
+9	26	date	other:Dec. 26, 2013, the day Epstein's message of Dec. 24, 2013, quoted on the first page of EFTA01945276, names as the 26th
+10	27	date	excerpt:6
+11	2013	year	table_first_day:afterwards_fun_or_thanks=yes
+12	2016	year	table_last_day:afterwards_fun_or_thanks=yes
+13	54	count	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31
+14	188	count	documents:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31

@@ -1,0 +1,11 @@
+column	means
+document	the document's number in the public dataset
+day	the day the document's own top header prints, as printed; for a document of the entry's table of documents whose top message is to or from him it is that table's message_day
+dataset	the data set of the public release that holds the document
+row_of_the_entry_table	yes where the document is a row of the entry's table of documents, no where it is a page of a scene that the table does not hold
+writer	who wrote the message the row stands for, by the page: Jeffrey Epstein (also where the From line prints jeffrey E. with his address), Reid Hoffman, Joi Ito, or an assistant
+date_as_printed	the date and time the page prints for the message the row stands for, which may be a message quoted lower on the page
+what_the_row_is	a plan written before the day, a message written afterwards, or a page of a scene of the text; where one document holds both, the row stands for the message written afterwards
+panel_row	the label of the row of the second picture under which the message is drawn; empty for a page of a scene that the picture does not draw
+afterwards_fun_or_thanks	yes where the message, written afterwards, says it was fun or thanks for a dinner; these are the messages of the count, one row a message
+label_dates_from	where the dates of the label of the picture's row come from

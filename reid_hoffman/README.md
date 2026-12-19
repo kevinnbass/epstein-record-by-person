@@ -448,3 +448,107 @@ The pages of the rows of `tables/direct_messages_post_excerpts.tsv`:
 | EFTA00826209 | 1 | DataSet9 |
 
 <!-- end post: direct_messages -->
+
+<!-- post: first_six_months -->
+<!-- post form: 2; table -->
+## A further post: first six months
+
+![Picture 1 of the further post on Reid Hoffman: first six months](first_six_months_picture_1.png)
+
+![Picture 2 of the further post on Reid Hoffman: first six months](first_six_months_picture_2.png)
+
+![Picture 3 of the further post on Reid Hoffman: first six months](first_six_months_picture_3.png)
+
+![Picture 4 of the further post on Reid Hoffman: first six months](first_six_months_picture_4.png)
+
+- `first_six_months_post.txt`: the text written for this post.
+- `first_six_months_picture_1.png`: picture 1 of this post; `first_six_months_picture_1.txt` says what it shows.
+- `first_six_months_picture_2.png`: picture 2 of this post; `first_six_months_picture_2.txt` says what it shows.
+- `first_six_months_picture_3.png`: picture 3 of this post; `first_six_months_picture_3.txt` says what it shows.
+- `first_six_months_picture_4.png`: picture 4 of this post; `first_six_months_picture_4.txt` says what it shows.
+- `tables/first_six_months_table.tsv`: the table of the post's documents (below); 15 rows: `document`, `day`, `dataset`, `row_of_the_entry_table`, `writer`, `date_as_printed`, `what_the_row_is`, `panel_row`, `afterwards_fun_or_thanks`, `label_dates_from`.
+- `tables/first_six_months_table_columns.tsv`: what each column of `tables/first_six_months_table.tsv` means.
+- `tables/first_six_months_post_excerpts.tsv`: one row a quotation of the text or of a picture (`used_in` says which): its document, page, data set and words, the sha256 of the page image it was read on, and how the page ties the names.
+- `tables/first_six_months_post_numbers.tsv`: every number written in figures in `first_six_months_post.txt`, in order, and what it is; a count names where it is recounted from.
+- `tables/first_six_months_picture_numbers.tsv`: the counts printed in figures in the pictures, and where each is recounted from.
+- `tables/first_six_months_rule.txt`: the rule of the count.
+
+The rule of the count of the post `first_six_months`, as `tables/first_six_months_rule.txt` has it:
+
+> A document is counted in the text and in the first picture only when it is a row of this entry's table of documents whose top message prints him on an address line (From, To, Cc or Bcc), with a day from July 1 to Dec. 31, 2013. Its day is the day its own top header prints, as printed; a date that stands lower in the text, in a message it quotes, is not its day. Copies of one message in two files are not joined, so the count is of documents, and the days are the different days among them, each counted once; both numbers are floors. The table of this post has one row for each message drawn in the second picture, the plan written before the day and the message written afterwards, and one row for each page of a scene of the text on the Friday of July 19, 2013; its count is of the rows whose message, written afterwards, says it was fun or thanks for a dinner, one row a message, and the scene pages that are not rows of the entry's table of documents enter no count.
+
+The table of the post `first_six_months`, `tables/first_six_months_table.tsv`:
+
+- What one row is: one message drawn in the second picture, a plan written before the day or a message written afterwards, or one page of a scene of the text on the Friday of July 19, 2013
+- How the rows were made: the page images of the documents: the writer and the date as the page prints them, the day the document's own top header prints, and the words drawn; 15 of the 15 were read on the page image
+- `document`: the document's number in the public dataset
+- `day`: the day the document's own top header prints, as printed; for a document of the entry's table of documents whose top message is to or from him it is that table's message_day
+- `dataset`: the data set of the public release that holds the document
+- `row_of_the_entry_table`: yes where the document is a row of the entry's table of documents, no where it is a page of a scene that the table does not hold
+- `writer`: who wrote the message the row stands for, by the page: Jeffrey Epstein (also where the From line prints jeffrey E. with his address), Reid Hoffman, Joi Ito, or an assistant
+- `date_as_printed`: the date and time the page prints for the message the row stands for, which may be a message quoted lower on the page
+- `what_the_row_is`: a plan written before the day, a message written afterwards, or a page of a scene of the text; where one document holds both, the row stands for the message written afterwards
+- `panel_row`: the label of the row of the second picture under which the message is drawn; empty for a page of a scene that the picture does not draw
+- `afterwards_fun_or_thanks`: yes where the message, written afterwards, says it was fun or thanks for a dinner; these are the messages of the count, one row a message
+- `label_dates_from`: where the dates of the label of the picture's row come from
+
+`tables/first_six_months_table.tsv` is the statement of those who made it, not a reading by the program that builds this entry: its bytes were approved before the build, and that program recounts from its rows every count of the post that names it, and does not read the documents.
+
+2 rows of `tables/first_six_months_table.tsv` give a day to a document to which `tables/documents.tsv` gives none (its `message_day` is empty); the column `day` says which day it gives.
+
+Each count in figures of the post `first_six_months`, each date of `tables/first_six_months_picture_numbers.tsv`, and where it is recounted from:
+
+- 54 in `first_six_months_post.txt` and picture 1: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier.
+- 188 in `first_six_months_post.txt` and picture 1: the number of rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier.
+- 333 in `first_six_months_post.txt` and picture 1: the number of the row `C_DAYS` of `tables/counts.tsv` (The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. A day is the day a document's own top header prints).
+- 2 in picture 1, of those 54: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier and whose `message_day` is 2013-07-31 or earlier.
+- 4 in picture 1, of those 54: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier and whose `message_day` is 2013-08-01 or later and whose `message_day` is 2013-08-31 or earlier.
+- 11 in picture 1, of those 54: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier and whose `message_day` is 2013-09-01 or later and whose `message_day` is 2013-09-30 or earlier.
+- 11 in picture 1, of those 54: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier and whose `message_day` is 2013-10-01 or later and whose `message_day` is 2013-10-31 or earlier.
+- 9 in picture 1, of those 54: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier and whose `message_day` is 2013-11-01 or later and whose `message_day` is 2013-11-30 or earlier.
+- 17 in picture 1, of those 54: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier and whose `message_day` is 2013-12-01 or later.
+- 2013 in picture 1: the first day (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2013-07-01 or later and whose `message_day` is 2013-12-31 or earlier.
+- 2019 in picture 1: the last day (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes`.
+- 7 in picture 2: the number of rows of `tables/first_six_months_table.tsv` whose `afterwards_fun_or_thanks` is `yes`.
+- 2013 in picture 2: the first day (`day`) of the rows of `tables/first_six_months_table.tsv` whose `afterwards_fun_or_thanks` is `yes`.
+- 2016 in picture 2: the last day (`day`) of the rows of `tables/first_six_months_table.tsv` whose `afterwards_fun_or_thanks` is `yes`.
+- July 19, 2013 in picture 2: the date of row 2 of `tables/first_six_months_post_excerpts.tsv`.
+- 2013 in picture 2: the date of row 10 of `tables/first_six_months_post_excerpts.tsv`.
+- March 18, 2014 in picture 2: the date of row 11 of `tables/first_six_months_post_excerpts.tsv`.
+- 2014 in picture 2: the date of row 12 of `tables/first_six_months_post_excerpts.tsv`.
+- 2014 in picture 2: the date of row 13 of `tables/first_six_months_post_excerpts.tsv`.
+- 2015 in picture 2: the date of row 14 of `tables/first_six_months_post_excerpts.tsv`.
+- April 9, 2016 in picture 2: the date of row 15 of `tables/first_six_months_post_excerpts.tsv`.
+- April 30, 2016 in picture 2: the date of row 16 of `tables/first_six_months_post_excerpts.tsv`.
+- 2013 in picture 3: the date of row 8 of `tables/first_six_months_post_excerpts.tsv`.
+- December 23, 2013 in picture 3: the date of row 8 of `tables/first_six_months_post_excerpts.tsv`.
+- 2013-12-25 in picture 3: the date of row 9 of `tables/first_six_months_post_excerpts.tsv`.
+- Dec. 27, 2013 in picture 4: the date of row 6 of `tables/first_six_months_post_excerpts.tsv`.
+- 2013-12-28 in picture 4: the date of row 7 of `tables/first_six_months_post_excerpts.tsv`.
+
+Every quotation in `first_six_months_post.txt`, with its document, page and the sha256 of the page image it was read on, is a row of `tables/first_six_months_post_excerpts.tsv` whose `used_in` names `text`.
+
+Every number written in figures in `first_six_months_post.txt` is a row of `tables/first_six_months_post_numbers.tsv`, in order; each count there was recounted from the file its source names. A count recounted from the rows of a table of documents or of messages, or from the days of the documents of such a table, or a count of `tables/counts.tsv` that the text gives as a number of days, has "at least" before it where the text first prints it. A count taken from `tables/counts.tsv` is the number of its row there, and that row says what it counts.
+
+Every number of `tables/first_six_months_picture_numbers.tsv` was recounted from the file its source names. The figures inside a picture are not read by the program that builds this entry: that the table holds the counts the pictures print is a statement made by hand, and its bytes were approved before the build.
+
+No document of the tables of the post `first_six_months` is on the lists of documents flagged for a victim, a minor or explicit content, or held back for a faulty text, that the post was built against (3 lists).
+
+The pages of the rows of `tables/first_six_months_post_excerpts.tsv`:
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA01758113 | 1 | DataSet10 |
+| EFTA01966900 | 1 | DataSet10 |
+| EFTA00965473 | 1 | DataSet9 |
+| EFTA02578807 | 1 | DataSet11 |
+| EFTA00377501 | 1 | DataSet9 |
+| EFTA01943049 | 1 | DataSet10 |
+| EFTA01931550 | 1 | DataSet10 |
+| EFTA01933518 | 1 | DataSet10 |
+| EFTA01002152 | 1 | DataSet9 |
+| EFTA00849572 | 1 | DataSet9 |
+| EFTA01186695 | 1 | DataSet9 |
+| EFTA00643567 | 1 | DataSet9 |
+
+<!-- end post: first_six_months -->

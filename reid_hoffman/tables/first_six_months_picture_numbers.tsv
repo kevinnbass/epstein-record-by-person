@@ -1,0 +1,28 @@
+picture	number	source	kind
+1	at least 54	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31	count
+1	at least 188	documents:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31	count
+1	at least 333	counts.tsv:C_DAYS	count
+1	2	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31;message_day<=2013-07-31	part
+1	4	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31;message_day>=2013-08-01;message_day<=2013-08-31	part
+1	11	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31;message_day>=2013-09-01;message_day<=2013-09-30	part
+1	11	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31;message_day>=2013-10-01;message_day<=2013-10-31	part
+1	9	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31;message_day>=2013-11-01;message_day<=2013-11-30	part
+1	17	document_days:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31;message_day>=2013-12-01	part
+1	2013	documents_first_day:message_to_from_both_counts=yes;message_day>=2013-07-01;message_day<=2013-12-31	count
+1	2019	documents_last_day:message_to_from_both_counts=yes	count
+2	at least 7	table:afterwards_fun_or_thanks=yes	count
+2	2013	table_first_day:afterwards_fun_or_thanks=yes	count
+2	2016	table_last_day:afterwards_fun_or_thanks=yes	count
+2	July 19, 2013	excerpt:2	count
+2	2013	excerpt:10	count
+2	March 18, 2014	excerpt:11	count
+2	2014	excerpt:12	count
+2	2014	excerpt:13	count
+2	2015	excerpt:14	count
+2	April 9, 2016	excerpt:15	count
+2	April 30, 2016	excerpt:16	count
+3	2013	excerpt:8	count
+3	December 23, 2013	excerpt:8	count
+3	2013-12-25	excerpt:9	count
+4	Dec. 27, 2013	excerpt:6	count
+4	2013-12-28	excerpt:7	count
