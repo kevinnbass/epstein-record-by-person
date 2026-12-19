@@ -1,0 +1,17 @@
+seq	token	kind	source
+1	2016	year	documents_first_day:message_to_from_both_counts=yes;message_day>=2016-01-01
+2	2019	year	documents_last_day:message_to_from_both_counts=yes;message_day>=2016-01-01
+3	116	count	document_days:message_to_from_both_counts=yes;message_day>=2016-01-01
+4	399	count	documents:message_to_from_both_counts=yes;message_day>=2016-01-01
+5	333	count	counts.tsv:C_DAYS
+6	2015	year	other:the year before the first year counted
+7	9	date	excerpt:1
+8	2016	year	excerpt:1
+9	27	date	excerpt:3
+10	1	date	excerpt:4
+11	2017	year	excerpt:4
+12	14	date	excerpt:5
+13	2018	year	excerpt:5
+14	6	date	excerpt:7
+15	2019	year	excerpt:7
+16	116	count	document_days:message_to_from_both_counts=yes;message_day>=2016-01-01

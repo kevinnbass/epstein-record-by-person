@@ -1,0 +1,4 @@
+column	means
+document	the document's number in the public dataset
+day	the day the entry's table of documents gives for the document's message (its column message_day)
+writer	who wrote the document's top message by its From line: HOFFMAN for Reid Hoffman, EPSTEIN for Jeffrey Epstein or his address, OTHER for another writer or a From line that was not read

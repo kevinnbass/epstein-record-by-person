@@ -273,3 +273,76 @@ The pages of the rows of `tables/money_homework_post_excerpts.tsv`:
 | EFTA01055617 | 1 | DataSet9 |
 
 <!-- end post: money_homework -->
+
+<!-- post: after_2015 -->
+<!-- post form: 2; table -->
+## A further post: after 2015
+
+![Picture 1 of the further post on Reid Hoffman: after 2015](after_2015_picture_1.png)
+
+![Picture 2 of the further post on Reid Hoffman: after 2015](after_2015_picture_2.png)
+
+![Picture 3 of the further post on Reid Hoffman: after 2015](after_2015_picture_3.png)
+
+- `after_2015_post.txt`: the text written for this post.
+- `after_2015_picture_1.png`: picture 1 of this post; `after_2015_picture_1.txt` says what it shows.
+- `after_2015_picture_2.png`: picture 2 of this post; `after_2015_picture_2.txt` says what it shows.
+- `after_2015_picture_3.png`: picture 3 of this post; `after_2015_picture_3.txt` says what it shows.
+- `tables/after_2015_table.tsv`: the table of the post's documents (below); 399 rows: `document`, `day`, `writer`.
+- `tables/after_2015_table_columns.tsv`: what each column of `tables/after_2015_table.tsv` means.
+- `tables/after_2015_post_excerpts.tsv`: one row a quotation of the text or of a picture (`used_in` says which): its document, page, data set and words, the sha256 of the page image it was read on, and how the page ties the names.
+- `tables/after_2015_post_numbers.tsv`: every number written in figures in `after_2015_post.txt`, in order, and what it is; a count names where it is recounted from.
+- `tables/after_2015_picture_numbers.tsv`: the counts printed in figures in the pictures, and where each is recounted from.
+- `tables/after_2015_rule.txt`: the rule of the count.
+
+The rule of the count of the post `after_2015`, as `tables/after_2015_rule.txt` has it:
+
+> One document is one row of this entry's table of documents whose column message_to_from_both_counts is yes (the document's top message prints him on an address line: From, To, Cc or Bcc) and whose message_day is Jan. 1, 2016 or later. The day of a document is the day its own top header prints, as printed; a date that stands lower in the text, in a message it quotes, is not its day. The count is of documents: copies of one message in two files are not joined, so one message may count more than once. Days are the different values of message_day, each counted once. The writer of a document is the name on the From line of its top message: Reid Hoffman, Jeffrey Epstein, or other, which also takes a From line that could not be read. Two of the messages quoted, both of May 14, 2018, are not among the documents counted, because the table of documents has them as messages between others. The number of documents and the number of days are floors.
+
+The table of the post `after_2015`, `tables/after_2015_table.tsv`:
+
+- What one row is: one document counted by the rule above, a document whose top message prints him on an address line (From, To, Cc or Bcc) and whose own top header the entry's table of documents dates Jan. 1, 2016 or later
+- How the rows were made: the documents and days from the entry's table of documents (the day its own top header prints); the writer from the From line of the top message in the public text, read by two separate programs that agree on every document; 10 of the 399 were also read on the page image
+- `document`: the document's number in the public dataset
+- `day`: the day the entry's table of documents gives for the document's message (its column message_day)
+- `writer`: who wrote the document's top message by its From line: HOFFMAN for Reid Hoffman, EPSTEIN for Jeffrey Epstein or his address, OTHER for another writer or a From line that was not read
+
+`tables/after_2015_table.tsv` is the statement of those who made it, not a reading by the program that builds this entry: its bytes were approved before the build, and that program recounts from its rows every count of the post that names it, and does not read the documents.
+
+Each count in figures of the post `after_2015`, each date of `tables/after_2015_picture_numbers.tsv`, and where it is recounted from:
+
+- 116 in `after_2015_post.txt` and picture 1: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2016-01-01 or later.
+- 399 in `after_2015_post.txt` and picture 1: the number of rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2016-01-01 or later.
+- 333 in `after_2015_post.txt`: the number of the row `C_DAYS` of `tables/counts.tsv` (The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. A day is the day a document's own top header prints).
+- 73 in picture 1, of those 116: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2016-01-01 or later and whose `message_year` is `2016`.
+- 18 in picture 1, of those 116: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2016-01-01 or later and whose `message_year` is `2017`.
+- 23 in picture 1, of those 116: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2016-01-01 or later and whose `message_year` is `2018`.
+- 2 in picture 1, of those 116: the number of different days (`message_day`) of the rows of `tables/documents.tsv` whose `message_to_from_both_counts` is `yes` and whose `message_day` is 2016-01-01 or later and whose `message_year` is `2019`.
+- 399 in picture 1: the number of rows of `tables/after_2015_table.tsv`.
+- 134 in picture 1, of those 399: the number of rows of `tables/after_2015_table.tsv` whose `writer` is `HOFFMAN`.
+- 231 in picture 1, of those 399: the number of rows of `tables/after_2015_table.tsv` whose `writer` is `EPSTEIN`.
+- 34 in picture 1, of those 399: the number of rows of `tables/after_2015_table.tsv` whose `writer` is `OTHER`.
+- April 9, 2016 in picture 2: the date of row 1 of `tables/after_2015_post_excerpts.tsv`.
+- 2017 in picture 3: the date of row 4 of `tables/after_2015_post_excerpts.tsv`.
+- 2019 in picture 3: the date of row 7 of `tables/after_2015_post_excerpts.tsv`.
+
+Every quotation in `after_2015_post.txt`, with its document, page and the sha256 of the page image it was read on, is a row of `tables/after_2015_post_excerpts.tsv` whose `used_in` names `text`.
+
+Every number written in figures in `after_2015_post.txt` is a row of `tables/after_2015_post_numbers.tsv`, in order; each count there was recounted from the file its source names. A count recounted from the rows of a table of documents or of messages, or from the days of the documents of such a table, or a count of `tables/counts.tsv` that the text gives as a number of days, has "at least" before it where the text first prints it. A count taken from `tables/counts.tsv` is the number of its row there, and that row says what it counts.
+
+Every number of `tables/after_2015_picture_numbers.tsv` was recounted from the file its source names. The figures inside a picture are not read by the program that builds this entry: that the table holds the counts the pictures print is a statement made by hand, and its bytes were approved before the build.
+
+No document of the tables of the post `after_2015` is on the lists of documents flagged for a victim, a minor or explicit content, or held back for a faulty text, that the post was built against (3 lists).
+
+The pages of the rows of `tables/after_2015_post_excerpts.tsv`:
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA01186695 | 1 | DataSet9 |
+| EFTA00326134 | 1 | DataSet9 |
+| EFTA02646647 | 1 | DataSet11 |
+| EFTA02661852 | 1 | DataSet11 |
+| EFTA02663427 | 1 | DataSet11 |
+| EFTA01029072 | 1 | DataSet9 |
+
+<!-- end post: after_2015 -->
