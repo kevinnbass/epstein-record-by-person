@@ -45,7 +45,8 @@ or held back for a faulty text, that the entry was built against (3 lists).
 - Being named in a document is not contact with Jeffrey Epstein.
 - A document counts toward the person when it prints the surname and ties it to the person; one that prints only a
   first name, a nickname or initials counts when the same document ties them to the person.
-- Names stand as the page prints them. Victims and minors are not named.
+- Names stand as the page prints them. The texts and pictures name no victim and no minor; a file key is the document's
+  name in its release, court docket or source collection.
 - Nothing under or beside a redaction bar is supplied or guessed. Bars stay in the crop as they are.
 
 ## The excerpt
