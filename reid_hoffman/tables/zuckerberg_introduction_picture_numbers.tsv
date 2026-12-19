@@ -1,0 +1,7 @@
+picture	number	source	kind
+1	at least 7	rows	count
+1	7	rows	count
+1	3	rows:writer=Hoffman	part
+1	3	rows:name_form=surname or Zuck	part
+1	2	rows:name_form=Mark Z	part
+1	2	rows:name_form=mark	part

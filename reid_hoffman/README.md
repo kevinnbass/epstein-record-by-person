@@ -124,3 +124,66 @@ No document of `tables/deception_messages.tsv` or `tables/deception_post_excerpt
 | EFTA01931257 | 1 | DataSet10 |
 
 <!-- end post: deception -->
+
+<!-- post: zuckerberg_introduction -->
+<!-- post form: 2 -->
+## A further post: zuckerberg introduction
+
+![Picture 1 of the further post on Reid Hoffman: zuckerberg introduction](zuckerberg_introduction_picture_1.png)
+
+![Picture 2 of the further post on Reid Hoffman: zuckerberg introduction](zuckerberg_introduction_picture_2.png)
+
+![Picture 3 of the further post on Reid Hoffman: zuckerberg introduction](zuckerberg_introduction_picture_3.png)
+
+![Picture 4 of the further post on Reid Hoffman: zuckerberg introduction](zuckerberg_introduction_picture_4.png)
+
+- `zuckerberg_introduction_post.txt`: the text written for this post.
+- `zuckerberg_introduction_picture_1.png`: picture 1 of this post; `zuckerberg_introduction_picture_1.txt` says what it shows.
+- `zuckerberg_introduction_picture_2.png`: picture 2 of this post; `zuckerberg_introduction_picture_2.txt` says what it shows.
+- `zuckerberg_introduction_picture_3.png`: picture 3 of this post; `zuckerberg_introduction_picture_3.txt` says what it shows.
+- `zuckerberg_introduction_picture_4.png`: picture 4 of this post; `zuckerberg_introduction_picture_4.txt` says what it shows.
+- `tables/zuckerberg_introduction_messages.tsv`: one row a message; 7 rows: `row`, `date_as_printed`, `day`, `from`, `to`, `document`, `page`, `dataset`, `page_image_sha256`, `writer`, `name_form`.
+- `tables/zuckerberg_introduction_post_excerpts.tsv`: one row a quotation of the text or of a picture (`used_in` says which): its document, page, data set and words, the sha256 of the page image it was read on, and how the page ties the names.
+- `tables/zuckerberg_introduction_post_numbers.tsv`: every number written in figures in `zuckerberg_introduction_post.txt`, in order, and what it is; a count names where it is recounted from.
+- `tables/zuckerberg_introduction_picture_numbers.tsv`: the counts printed in figures in the pictures, and where each is recounted from.
+- `tables/zuckerberg_introduction_rule.txt`: the rule of the count.
+
+The rule of the count of the post `zuckerberg_introduction`, as `tables/zuckerberg_introduction_rule.txt` has it:
+
+> A message is counted when it is one sent message between Reid Hoffman and Jeffrey Epstein, with both of them on its From and To lines, dated by its own top header from July 25 to Aug. 11, 2015, and when its writer's own words, not an earlier message quoted below them and not its subject line, are about Mark Zuckerberg in one of three forms: the surname or Zuck; Mark Z; or mark, where a page of the same exchange ties that name (the reply that quotes it, or the introduction of Aug. 5). One sent message is counted once, however many documents hold it, and each counted message was read on its page image. The counted messages run from July 26 to Aug. 11, 2015. The message of Aug. 5 in which an assistant to Epstein writes to Mark Zuckerberg's address is not counted: neither Hoffman nor Epstein stands on its From and To lines. Nor are Epstein's messages of those days to Joi Ito or to an assistant, which have Hoffman on neither line.
+
+Each count in figures of the post `zuckerberg_introduction`, and where it is recounted from:
+
+- 333 in `zuckerberg_introduction_post.txt`: the number of the row `C_DAYS` of `tables/counts.tsv` (The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. A day is the day a document's own top header prints).
+- 7 in `zuckerberg_introduction_post.txt` and picture 1: the number of rows of `tables/zuckerberg_introduction_messages.tsv`.
+- 3 in `zuckerberg_introduction_post.txt` and picture 1, of those 7: the number of rows of `tables/zuckerberg_introduction_messages.tsv` whose `writer` is `Hoffman`.
+- 4 in `zuckerberg_introduction_post.txt`, of those 7: the number of rows of `tables/zuckerberg_introduction_messages.tsv` whose `writer` is `Epstein`.
+- 3 in picture 1, of those 7: the number of rows of `tables/zuckerberg_introduction_messages.tsv` whose `name_form` is `surname or Zuck`.
+- 2 in picture 1, of those 7: the number of rows of `tables/zuckerberg_introduction_messages.tsv` whose `name_form` is `Mark Z`.
+- 2 in picture 1, of those 7: the number of rows of `tables/zuckerberg_introduction_messages.tsv` whose `name_form` is `mark`.
+
+Every quotation in `zuckerberg_introduction_post.txt`, with its document, page and the sha256 of the page image it was read on, is a row of `tables/zuckerberg_introduction_post_excerpts.tsv` whose `used_in` names `text`.
+
+Every number written in figures in `zuckerberg_introduction_post.txt` is a row of `tables/zuckerberg_introduction_post_numbers.tsv`, in order; each count there was recounted from the file its source names, and a count of rows of a table, or of the days of documents, has "at least" before it where the text first prints it; a part, a share of such a count printed before it with "at least" (its line above says "of those"), is recounted the same way and has no "at least" before it.
+
+Every number of `tables/zuckerberg_introduction_picture_numbers.tsv` was recounted from the file its source names. The figures inside a picture are not read by the program that builds this entry: that the table holds the counts the pictures print is a statement made by hand, and its bytes were approved before the build.
+
+No document of the tables of the post `zuckerberg_introduction` is on the lists of documents flagged for a victim, a minor or explicit content, or held back for a faulty text, that the post was built against (3 lists).
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA00850438 | 1 | DataSet9 |
+| EFTA02493008 | 1 | DataSet11 |
+| EFTA00850338 | 1 | DataSet9 |
+| EFTA00344566 | 1 | DataSet9 |
+| EFTA02493011 | 1 | DataSet11 |
+| EFTA02074070 | 1 | DataSet10 |
+| EFTA00691059 | 1 | DataSet9 |
+| EFTA00849572 | 1 | DataSet9 |
+| EFTA00849464 | 1 | DataSet9 |
+| EFTA00849467 | 1 | DataSet9 |
+| EFTA02493506 | 1 | DataSet11 |
+| EFTA01789503 | 1 | DataSet10 |
+| EFTA00848939 | 1 | DataSet9 |
+
+<!-- end post: zuckerberg_introduction -->
