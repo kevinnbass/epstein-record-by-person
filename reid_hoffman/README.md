@@ -13,20 +13,19 @@ Every count printed in figures on the overview card, on the excerpt card or in `
 
 | Where | Number | What it counts |
 |---|---:|---|
-| overview | 351 | The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. |
-| overview | 1330 | At least this many documents in the Epstein files are messages with Reid Hoffman as sender or recipient, counted as files, not distinct papers. |
+| overview | 333 | The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. A day is the day a document's own top header prints. |
+| overview | 1217 | At least this many documents in the Epstein files are messages with Reid Hoffman as sender or recipient, counted as files, not distinct papers. A document is counted only when its top message prints him on its From, To, Cc or Bcc line. |
 | overview | 2687 | At least this many documents in the Epstein files name Reid Hoffman, counted as files, not distinct papers. Being named is not contact. |
-| overview | 5 | The number of documents that are messages with Reid Hoffman as sender or recipient and carry no readable date. |
-| overview | 60 | The number of distinct days in 2013 on which the messages with Reid Hoffman as sender or recipient are dated. |
-| overview | 113 | The number of distinct days in 2014 on which the messages with Reid Hoffman as sender or recipient are dated. |
-| overview | 56 | The number of distinct days in 2015 on which the messages with Reid Hoffman as sender or recipient are dated. |
-| overview | 76 | The number of distinct days in 2016 on which the messages with Reid Hoffman as sender or recipient are dated. |
+| overview | 54 | The number of distinct days in 2013 on which the messages with Reid Hoffman as sender or recipient are dated. |
+| overview | 109 | The number of distinct days in 2014 on which the messages with Reid Hoffman as sender or recipient are dated. |
+| overview | 54 | The number of distinct days in 2015 on which the messages with Reid Hoffman as sender or recipient are dated. |
+| overview | 73 | The number of distinct days in 2016 on which the messages with Reid Hoffman as sender or recipient are dated. |
 | overview | 18 | The number of distinct days in 2017 on which the messages with Reid Hoffman as sender or recipient are dated. |
-| overview | 26 | The number of distinct days in 2018 on which the messages with Reid Hoffman as sender or recipient are dated. |
+| overview | 23 | The number of distinct days in 2018 on which the messages with Reid Hoffman as sender or recipient are dated. |
 | overview | 2 | The number of distinct days in 2019 on which the messages with Reid Hoffman as sender or recipient are dated. |
-| post | 351 | The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. |
+| post | 333 | The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. A day is the day a document's own top header prints. |
 | post | 2687 | At least this many documents in the Epstein files name Reid Hoffman, counted as files, not distinct papers. Being named is not contact. |
-| post | 1330 | At least this many documents in the Epstein files are messages with Reid Hoffman as sender or recipient, counted as files, not distinct papers. |
+| post | 1217 | At least this many documents in the Epstein files are messages with Reid Hoffman as sender or recipient, counted as files, not distinct papers. A document is counted only when its top message prints him on its From, To, Cc or Bcc line. |
 | post | 39 | The number of days from the Nov. 30, 2014 flight out of St. Thomas to Reid Hoffman's message to Jeffrey Epstein of Jan. 8, 2015. |
 
 ## The set
@@ -43,7 +42,8 @@ or held back for a faulty text, that the entry was built against (3 lists).
 - Being named in a document is not contact with Jeffrey Epstein.
 - A document counts toward the person when it prints the surname and ties it to the person; one that prints only a
   first name, a nickname or initials counts when the same document ties them to the person.
-- Names stand as the page prints them. Victims and minors are not named.
+- Names stand as the page prints them. The texts and pictures name no victim and no minor; a file key is the document's
+  name in its release, court docket or source collection.
 - Nothing under or beside a redaction bar is supplied or guessed. Bars stay in the crop as they are.
 
 ## The excerpt
@@ -101,7 +101,7 @@ Every quotation on this card, with its document, page and the sha256 of the page
 
 A message of `tables/deception_messages.tsv` is counted by this rule:
 
-> A message is counted when all of this holds. (1) One sent message is one message, however many documents hold it (a copy in another data set or a forward); copies are joined by sender, date and the message's words, and each row of the table names one document that holds the message. (2) Reid Hoffman stands plainly in its From, To or Cc line as printed on the page image (not only under a redaction bar or a strike-through, and not another person of that surname), and at least one of Jeffrey Epstein, Joi Ito or Kevin Slavin does too. (3) A form of the word (deception, deceptive, self-deception) stands in the message's own text, its own subject line or the name of its attachment; a reply that only quotes an earlier message, and whose own text, subject line and attachments lack the word, is not counted. (4) A message held only as a quotation inside another message is counted only when it is itself a message among those four persons. (5) Some documents that touch the exchange are left out of the table for other reasons, among them every document on this repository's list of documents not used; the count is a floor, which is why it is printed with "at least". Every message counted was read on the image of its page.
+> A message is counted when all of this holds. (1) One sent message is one message, however many documents hold it (a copy in another data set or a forward); copies are joined by sender, date and the message's words, and each row of the table names one document that holds the message. (2) Reid Hoffman stands plainly in its From, To or Cc line as printed on the page image (not only under a redaction bar or a strike-through, and not another person of that surname), and at least one of Jeffrey Epstein, Joi Ito or Kevin Slavin does too. (3) A form of the word (deception, deceptive, self-deception) stands in the message's own text, its own subject line or the name of its attachment; a reply that only quotes an earlier message, and whose own text, subject line and attachments lack the word, is not counted. (4) A message held only as a quotation inside another message is counted only when it is itself a message among those four persons. (5) Some documents that touch the exchange are left out of the table for other reasons, among them every document on the lists of documents that this repository keeps out of its tables; the count is a floor, which is why it is printed with "at least". Every message counted was read on the image of its page.
 
 Every quotation in `deception_post.txt`, with its document, page and the sha256 of the page image it was read on, is a row of `tables/deception_post_excerpts.tsv` or of the excerpts of a card of this entry.
 

@@ -10,7 +10,7 @@ seq	token	kind	source
 9	22	date	excerpt:1
 10	2	date	excerpt:3
 11	7	date	day:T17
-12	351	count	counts.tsv:C_DAYS
+12	333	count	counts.tsv:C_DAYS
 13	13	date	day:T24
 14	27	date	day:T30
 15	22	date	day:T31
