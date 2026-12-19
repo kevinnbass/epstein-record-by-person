@@ -1,0 +1,33 @@
+picture	number	source	kind
+1	2013	table_first_day:counted_document=yes	count
+1	2019	table_last_day:counted_document=yes	count
+1	at least 233	table_days:counted_document=yes	count
+1	at least 428	table:counted_document=yes	count
+1	at least 81	table_days:counted_document=yes;from=Reid Hoffman	count
+1	32	table_days:counted_document=yes;year=2013	part
+1	9	table_days:counted_document=yes;from=Reid Hoffman;year=2013	part
+1	55	table_days:counted_document=yes;year=2014	part
+1	14	table_days:counted_document=yes;from=Reid Hoffman;year=2014	part
+1	47	table_days:counted_document=yes;year=2015	part
+1	22	table_days:counted_document=yes;from=Reid Hoffman;year=2015	part
+1	61	table_days:counted_document=yes;year=2016	part
+1	24	table_days:counted_document=yes;from=Reid Hoffman;year=2016	part
+1	16	table_days:counted_document=yes;year=2017	part
+1	3	table_days:counted_document=yes;from=Reid Hoffman;year=2017	part
+1	20	table_days:counted_document=yes;year=2018	part
+1	8	table_days:counted_document=yes;from=Reid Hoffman;year=2018	part
+1	2	table_days:counted_document=yes;year=2019	part
+1	1	table_days:counted_document=yes;from=Reid Hoffman;year=2019	part
+1	at least 47	table_days:side_of_the_message=ito_on_a_line	count
+1	13	table_days:side_of_the_message=ito_on_a_line;year=2013	part
+1	19	table_days:side_of_the_message=ito_on_a_line;year=2014	part
+1	6	table_days:side_of_the_message=ito_on_a_line;year=2015	part
+1	5	table_days:side_of_the_message=ito_on_a_line;year=2016	part
+1	3	table_days:side_of_the_message=ito_on_a_line;year=2017	part
+1	1	table_days:side_of_the_message=ito_on_a_line;year=2018	part
+1	0	table_days:side_of_the_message=ito_on_a_line;year=2019	part
+2	2013-09-12	excerpt:1	count
+2	2014-03-23	excerpt:2	count
+3	2014-03-23	excerpt:3	count
+3	2014-03-24	excerpt:4	count
+3	2016-06-04	excerpt:8	count

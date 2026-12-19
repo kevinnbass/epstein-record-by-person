@@ -1,0 +1,17 @@
+seq	token	kind	source
+1	2013	year	table_first_day:counted_document=yes
+2	2019	year	table_last_day:counted_document=yes
+3	233	count	table_days:counted_document=yes
+4	428	count	table:counted_document=yes
+5	81	count	table_days:counted_document=yes;from=Reid Hoffman
+6	333	count	counts.tsv:C_DAYS
+7	2013	year	table_first_day:document=EFTA01758113
+8	12	date	excerpt:1
+9	22	date	other:March 22, 2014, a Saturday: the reply line above these words on page 2 of EFTA01933518 prints On Sat, Mar 22, 2014 at 7:07 PM; the message's own header on page 1 of EFTA01930770 prints Sun 3/23/2014 1:07:35 AM
+10	2014	year	other:the year of that same message, 2014
+11	24	date	other:Sept. 24, 2014, the day of Epstein's introducing message, printed as Wednesday, September 24, 2014 in the header quoted below Hoffman's reply on page 1 of EFTA02590752
+12	8	date	excerpt:7
+13	4	date	excerpt:8
+14	2016	year	excerpt:8
+15	2008	year	other:2008, the year of Epstein's conviction, public court record
+16	233	count	table_days:counted_document=yes

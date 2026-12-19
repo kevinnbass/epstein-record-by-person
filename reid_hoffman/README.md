@@ -346,3 +346,105 @@ The pages of the rows of `tables/after_2015_post_excerpts.tsv`:
 | EFTA01029072 | 1 | DataSet9 |
 
 <!-- end post: after_2015 -->
+
+<!-- post: direct_messages -->
+<!-- post form: 2; table -->
+## A further post: direct messages
+
+![Picture 1 of the further post on Reid Hoffman: direct messages](direct_messages_picture_1.png)
+
+![Picture 2 of the further post on Reid Hoffman: direct messages](direct_messages_picture_2.png)
+
+![Picture 3 of the further post on Reid Hoffman: direct messages](direct_messages_picture_3.png)
+
+- `direct_messages_post.txt`: the text written for this post.
+- `direct_messages_picture_1.png`: picture 1 of this post; `direct_messages_picture_1.txt` says what it shows.
+- `direct_messages_picture_2.png`: picture 2 of this post; `direct_messages_picture_2.txt` says what it shows.
+- `direct_messages_picture_3.png`: picture 3 of this post; `direct_messages_picture_3.txt` says what it shows.
+- `tables/direct_messages_table.tsv`: the table of the post's documents (below); 1,314 rows: `document`, `day`, `dataset`, `message_to_or_from_him`, `copy_group`, `from`, `side_of_this_document`, `side_of_the_message`, `counted_document`, `in_the_wider_figure`, `how_it_entered`.
+- `tables/direct_messages_table_columns.tsv`: what each column of `tables/direct_messages_table.tsv` means.
+- `tables/direct_messages_post_excerpts.tsv`: one row a quotation of the text or of a picture (`used_in` says which): its document, page, data set and words, the sha256 of the page image it was read on, and how the page ties the names.
+- `tables/direct_messages_post_numbers.tsv`: every number written in figures in `direct_messages_post.txt`, in order, and what it is; a count names where it is recounted from.
+- `tables/direct_messages_picture_numbers.tsv`: the counts printed in figures in the pictures, and where each is recounted from.
+- `tables/direct_messages_rule.txt`: the rule of the count.
+
+The rule of the count of the post `direct_messages`, as `tables/direct_messages_rule.txt` has it:
+
+> The set is the documents of the Reid Hoffman entry's documents table, less the documents the entry keeps out. A document is a message to or from Reid Hoffman when its top message prints him on an address line (From, To, Cc or Bcc), and every document counted here is one. Of each document only the top message is read, from the public text, in every layout; a label owns every line under it, so a second name on its own line under To is an addressee. A message is between the two when Reid Hoffman is its sender and Jeffrey Epstein stands on To, Cc or Bcc, or Epstein is its sender and Hoffman stands there, in any spelling of the name the header prints; a From line printed empty counts for neither. Its side is "Ito on a line" when any form of Joi Ito's name or address (joi, joichi, ito) is printed on From, To, Cc or Bcc; "cannot tell" when an address on one of those lines is wholly under a redaction bar or a name stands loose in the header under no label; otherwise "Ito on no line". Copies of one message are joined (same sender, same opening words, printed times within one minute, a whole-hour zone shift allowed), and the message takes the strictest side of any copy. The count takes a message on the side "Ito on no line" only when it has a copy in DataSet9, whose text marks every redaction bar, standing on that side by itself; the text of the other data sets drops bars without a mark. Documents whose own words concern a matter this entry does not yet cover are left out of the table and of every count. A message's day is the day its own top header prints, as printed; where two copies of one message print two days, the figure is the number of days that holds whichever copy is taken. Days are counted, and the documents that hold those messages (the DataSet9 copies). No number of messages is printed. In the table, counted_document is yes for exactly the documents counted, the column day gives each document's day, and message_to_or_from_him says whether its top message prints him on an address line.
+
+The table of the post `direct_messages`, `tables/direct_messages_table.tsv`:
+
+- What one row is: one document of this entry's table of documents whose top message was read by the rule above; the column message_to_or_from_him says whether that message prints him on an address line
+- How the rows were made: from the header of the top message in each document's text in the public dataset, read by two programs that agree on every document; 11 of the 1,314 rows, 4 of them among the 428 counted, were also read on the page image
+- `document`: the document's number in the public dataset
+- `day`: the day the header of the document's own top message prints, as printed there (the corrected day of this entry's table of documents)
+- `dataset`: the data set of the public release that holds the document
+- `message_to_or_from_him`: yes when the document's top message prints him on an address line (From, To, Cc or Bcc), as this entry's table of documents has it; no when it names him elsewhere
+- `copy_group`: a label shared by the documents that hold one and the same message
+- `from`: who sent the top message, as its header prints the name; a bracket stands for a name not printed or not one of the three men
+- `side_of_this_document`: whether this document's header prints Joi Ito on From, To, Cc or Bcc (ito_on_a_line), prints him on none (ito_on_no_line), cannot show it (cannot_tell), or holds no message between Hoffman and Epstein (not_pair)
+- `side_of_the_message`: the same, for the message as a whole: the strictest side among all its copies
+- `counted_document`: yes for exactly the documents counted: the DataSet9 copy of a message between the two men with Ito on no address line
+- `in_the_wider_figure`: yes when the message is between the two men with Ito on no address line of any copy, whichever data set holds it
+- `how_it_entered`: in plain words, why the document has its side
+
+`tables/direct_messages_table.tsv` is the statement of those who made it, not a reading by the program that builds this entry: its bytes were approved before the build, and that program recounts from its rows every count of the post that names it, and does not read the documents.
+
+113 rows of `tables/direct_messages_table.tsv` give a day to a document to which `tables/documents.tsv` gives none (its `message_day` is empty); the column `day` says which day it gives.
+
+Each count in figures of the post `direct_messages`, each date of `tables/direct_messages_picture_numbers.tsv`, and where it is recounted from:
+
+- 233 in `direct_messages_post.txt` and picture 1: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes`.
+- 428 in `direct_messages_post.txt` and picture 1: the number of rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes`.
+- 81 in `direct_messages_post.txt` and picture 1: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman`.
+- 333 in `direct_messages_post.txt`: the number of the row `C_DAYS` of `tables/counts.tsv` (The number of distinct days, from July 11, 2013 to March 4, 2019, on which the messages with Reid Hoffman as sender or recipient are dated. A day is the day a document's own top header prints).
+- 2013 in picture 1: the first day (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes`.
+- 2019 in picture 1: the last day (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes`.
+- 32 in picture 1, of those 233: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `day` is in 2013.
+- 9 in picture 1, of those 81: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman` and whose `day` is in 2013.
+- 55 in picture 1, of those 233: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `day` is in 2014.
+- 14 in picture 1, of those 81: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman` and whose `day` is in 2014.
+- 47 in picture 1, of those 233: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `day` is in 2015.
+- 22 in picture 1, of those 81: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman` and whose `day` is in 2015.
+- 61 in picture 1, of those 233: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `day` is in 2016.
+- 24 in picture 1, of those 81: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman` and whose `day` is in 2016.
+- 16 in picture 1, of those 233: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `day` is in 2017.
+- 3 in picture 1, of those 81: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman` and whose `day` is in 2017.
+- 20 in picture 1, of those 233: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `day` is in 2018.
+- 8 in picture 1, of those 81: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman` and whose `day` is in 2018.
+- 2 in picture 1, of those 233: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `day` is in 2019.
+- 1 in picture 1, of those 81: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `counted_document` is `yes` and whose `from` is `Reid Hoffman` and whose `day` is in 2019.
+- 47 in picture 1: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line`.
+- 13 in picture 1, of those 47: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line` and whose `day` is in 2013.
+- 19 in picture 1, of those 47: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line` and whose `day` is in 2014.
+- 6 in picture 1, of those 47: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line` and whose `day` is in 2015.
+- 5 in picture 1, of those 47: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line` and whose `day` is in 2016.
+- 3 in picture 1, of those 47: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line` and whose `day` is in 2017.
+- 1 in picture 1, of those 47: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line` and whose `day` is in 2018.
+- 0 in picture 1, of those 47: the number of different days (`day`) of the rows of `tables/direct_messages_table.tsv` whose `side_of_the_message` is `ito_on_a_line` and whose `day` is in 2019.
+- 2013-09-12 in picture 2: the date of row 1 of `tables/direct_messages_post_excerpts.tsv`.
+- 2014-03-23 in picture 2: the date of row 2 of `tables/direct_messages_post_excerpts.tsv`.
+- 2014-03-23 in picture 3: the date of row 3 of `tables/direct_messages_post_excerpts.tsv`.
+- 2014-03-24 in picture 3: the date of row 4 of `tables/direct_messages_post_excerpts.tsv`.
+- 2016-06-04 in picture 3: the date of row 8 of `tables/direct_messages_post_excerpts.tsv`.
+
+Every quotation in `direct_messages_post.txt`, with its document, page and the sha256 of the page image it was read on, is a row of `tables/direct_messages_post_excerpts.tsv` whose `used_in` names `text`.
+
+Every number written in figures in `direct_messages_post.txt` is a row of `tables/direct_messages_post_numbers.tsv`, in order; each count there was recounted from the file its source names. A count recounted from the rows of a table of documents or of messages, or from the days of the documents of such a table, or a count of `tables/counts.tsv` that the text gives as a number of days, has "at least" before it where the text first prints it. A count taken from `tables/counts.tsv` is the number of its row there, and that row says what it counts.
+
+Every number of `tables/direct_messages_picture_numbers.tsv` was recounted from the file its source names. The figures inside a picture are not read by the program that builds this entry: that the table holds the counts the pictures print is a statement made by hand, and its bytes were approved before the build.
+
+No document of the tables of the post `direct_messages` is on the lists of documents flagged for a victim, a minor or explicit content, or held back for a faulty text, that the post was built against (3 lists).
+
+The pages of the rows of `tables/direct_messages_post_excerpts.tsv`:
+
+| Document | Page | Data set |
+|---|---:|---|
+| EFTA01955616 | 1 | DataSet10 |
+| EFTA01930770 | 1 | DataSet10 |
+| EFTA01933518 | 1 | DataSet10 |
+| EFTA02590752 | 1 | DataSet11 |
+| EFTA01747292 | 1 | DataSet10 |
+| EFTA00826209 | 1 | DataSet9 |
+
+<!-- end post: direct_messages -->

@@ -1,0 +1,12 @@
+column	means
+document	the document's number in the public dataset
+day	the day the header of the document's own top message prints, as printed there (the corrected day of this entry's table of documents)
+dataset	the data set of the public release that holds the document
+message_to_or_from_him	yes when the document's top message prints him on an address line (From, To, Cc or Bcc), as this entry's table of documents has it; no when it names him elsewhere
+copy_group	a label shared by the documents that hold one and the same message
+from	who sent the top message, as its header prints the name; a bracket stands for a name not printed or not one of the three men
+side_of_this_document	whether this document's header prints Joi Ito on From, To, Cc or Bcc (ito_on_a_line), prints him on none (ito_on_no_line), cannot show it (cannot_tell), or holds no message between Hoffman and Epstein (not_pair)
+side_of_the_message	the same, for the message as a whole: the strictest side among all its copies
+counted_document	yes for exactly the documents counted: the DataSet9 copy of a message between the two men with Ito on no address line
+in_the_wider_figure	yes when the message is between the two men with Ito on no address line of any copy, whichever data set holds it
+how_it_entered	in plain words, why the document has its side
