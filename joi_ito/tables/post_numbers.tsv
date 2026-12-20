@@ -1,0 +1,12 @@
+seq	token	kind	counts_id
+1	2013	year	
+2	2019	year	
+3	902	count	C_DAYS
+4	5,738	count	C_MSG
+5	8,131	count	C_NAME
+6	28	date	
+7	2013	year	
+8	8	date	
+9	2014	year	
+10	29	date	
+11	500	other	Amount in Ito's report of a notice on page 1 of EFTA02584438.

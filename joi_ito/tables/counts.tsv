@@ -1,0 +1,12 @@
+id	number	what_it_counts	rule
+C_NAME	8131	At least this many documents in the Epstein files name Joi Ito. A document is counted only when its text prints a full form of his name. Copies count separately.	names_joi_ito=yes
+C_MSG	5738	At least this many documents list Joi Ito as sender or recipient in the machine-read text. A document is counted only when its top message prints his full name on a From, To, Cc or Bcc line. Copies count separately.	message_to_from_both_counts=yes
+C_NODAY	100	Counted message documents with no date included in the day count.	message_to_from_both_counts=yes;message_day=
+C_DAYS	902	At least this many distinct dates appear in the counted message documents. A date is counted only when the top message prints it in the Date or Sent field. Dates are read as printed, without time zone conversion.	
+C_D2013	155	At least this many distinct dates in 2013 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2014	207	At least this many distinct dates in 2014 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2015	173	At least this many distinct dates in 2015 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2016	168	At least this many distinct dates in 2016 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2017	97	At least this many distinct dates in 2017 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2018	95	At least this many distinct dates in 2018 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2019	7	At least this many distinct dates in 2019 appear in the Date or Sent field of the top message in the counted documents.	

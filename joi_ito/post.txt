@@ -1,0 +1,51 @@
+THE JOI ITO FILES
+
+From February 2013 to March 2019, I count at least 902 different dates on message headers in a set of at least 5,738 documents listing Joi Ito as sender or recipient.
+
+I found Joi Ito's full name in at least 8,131 documents in the Epstein files, counting copies separately.
+
+What did Ito want to know from Jeffrey Epstein?
+
+On December 28, 2013, Ito wrote to Epstein about the Massachusetts Institute of Technology.
+
+"I'm checking with MIT about how to set up a slush fund."
+
+Ito wanted to talk over the size of the fund with Epstein.
+
+And Ito asked what terms Epstein wanted for spending the money.
+
+Now, on May 8, 2014, Ito emailed Epstein a sample letter.
+
+In the same email Ito sent instructions for getting money to MIT by check or wire transfer for what Ito called his discretionary account.
+
+But in the next paragraph Ito told Epstein the sample letter could be changed.
+
+"It was written assuming that it would be coming from Leon Black, but please have someone edit it if necessary."
+
+And on May 29, Ito sent Epstein the email in the second picture.
+
+"I just got notice that $500K came into my slush fund account. Thanks!"
+
+"Should I thank Leon Black?"
+
+Epstein answered the question about thanking Black in one word.
+
+"Yes"
+
+Ito next asked Epstein for an email address.
+
+In the same email Ito asked Epstein a different question.
+
+"Does he think he gave the money on your behalf or is it from him?"
+
+Epstein sent back two different phone numbers in separate replies.
+
+Neither reply said who sent the money.
+
+Why did Ito ask Epstein how big the proposed fund should be?
+
+What would you look for in thousands of documents listing Joi Ito as sender or recipient, with hundreds of different dates on the emails?
+
+And what will we find in the next batch of Epstein files?
+
+Check the repo for the list of documents and the counting rules in tables/counts.tsv or paste the link into a chatbot and ask it which year has the most distinct dates on those email headers.

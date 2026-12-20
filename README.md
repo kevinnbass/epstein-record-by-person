@@ -17,4 +17,5 @@ Each folder but `the_document_set/` is one entry: a person named in the Epstein 
 - `bill_clinton/`: Bill Clinton.
 - `hillary_clinton/`: Hillary Clinton.
 - `larry_summers/`: Larry Summers.
+- `joi_ito/`: Joi Ito.
 - `the_document_set/`: a card of the public dataset `kabasshouse/epstein-data` at commit `31b06cc4`.
