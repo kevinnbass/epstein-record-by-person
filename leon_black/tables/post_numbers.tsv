@@ -1,0 +1,12 @@
+seq	token	kind	counts_id
+1	7,601	count	C_NAME
+2	409	count	C_MSG
+3	133	count	C_DAYS
+4	2010	year	
+5	2017	year	
+6	2017	year	
+7	2020	year	
+8	2021	year	
+9	2026	year	
+10	24	date	
+11	2017	year	

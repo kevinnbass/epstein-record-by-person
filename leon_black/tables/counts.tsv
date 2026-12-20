@@ -1,0 +1,10 @@
+id	number	what_it_counts	rule
+C_NAME	7601	At least this many documents in the Epstein files name Leon Black. A document is counted only when its text prints a full form of his name. Copies count separately.	names_leon_black=yes
+C_MSG	409	At least this many documents list Leon Black as sender or recipient in the machine-read text. A document is counted only when its top message prints his full name on a From, To, Cc or Bcc line. Copies count separately.	message_to_from_both_counts=yes
+C_NODAY	16	Counted message documents with no date included in the day count.	message_to_from_both_counts=yes;message_day=
+C_DAYS	133	At least this many distinct dates appear in the counted message documents. A date is counted only when the top message prints it in the Date or Sent field. Dates are read as printed, without time zone conversion.	
+C_D2010	4	At least this many distinct dates in 2010 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2012	1	At least this many distinct dates in 2012 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2015	1	At least this many distinct dates in 2015 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2016	31	At least this many distinct dates in 2016 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2017	96	At least this many distinct dates in 2017 appear in the Date or Sent field of the top message in the counted documents.	

@@ -1,0 +1,67 @@
+I searched the Epstein files and found Leon Black's full name in at least 7,601 documents.
+
+Copies count separately.
+
+In at least 409 of those documents, the top message lists Black as sender or recipient.
+
+I counted at least 133 distinct dates on those headers, from March 2010 through November 2017.
+
+Leon Black co-founded the investment firm Apollo.
+
+Pension funds were among its clients.
+
+In 2017 Black was chairman and CEO of Apollo Global Management.
+
+In October 2020 Black asked a committee of Apollo's board to have outside lawyers review his professional ties to Jeffrey Epstein.
+
+The committee hired the law firm Dechert.
+
+In January 2021 Apollo made the findings public.
+
+Dechert found that Epstein advised Black on taxes and estate planning.
+
+It also found that Apollo itself had never hired Epstein.
+
+When Black stepped down as chairman and CEO that March, he cited his family and his health.
+
+And in February 2026 Apollo told clients that some employees had given Epstein information for his work on Black's taxes.
+
+Today the Melanoma Research Alliance lists Black on its board of directors.
+
+Now, what did Jeffrey Epstein write to Leon Black?
+
+On August 24, 2017, Epstein wrote to Barry J. Cohen and Leon Black about repainting a plane.
+
+"if you are going to repaint the plane. they might want to put the internet in first as the panels need to be removed"
+
+Cohen's reply lists the recipient as jeffrey E.
+
+"Good point. So far just the tail (because of the tail number). But I will highlight to them. Thank you."
+
+That same day, in a separate email, Cohen asked Lee Rohde and Tom Mitchell about an internet upgrade.
+
+Would mounting something on the tail mean having to repaint it?
+
+Rohde answered Cohen.
+
+"The antenna for the KA-Band goes on the top of the tail cone and will not impact the registration paint change we discussed today."
+
+He said the wiring through the tail would have little effect on the paint.
+
+Cohen forwarded that exchange to a recipient listed as jeffrey E.
+
+Now, where do you see Leon Black's name in the second picture?
+
+At the top you see Cohen's reply.
+
+Black is on the To line of the earlier email Cohen quoted below it.
+
+But the files also contain Epstein's email on its own.
+
+And in that document, Leon Black's name is on the first To line.
+
+Why was Jeffrey Epstein writing to Leon Black and Barry Cohen about when to repaint a plane?
+
+And what will we find in the next batch of Epstein files?
+
+Check the repo for the list of documents and the rules in tables/counts.tsv, or paste the link into a chatbot and ask which year has the most distinct dates on the message headers.
