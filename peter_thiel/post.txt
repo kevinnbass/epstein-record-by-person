@@ -1,0 +1,64 @@
+THE PETER THIEL FILES
+I searched the Epstein files and found Peter Thiel's full name in at least 1,687 documents.
+
+Copies count separately.
+
+In at least 1,099 of those documents, the top message lists Thiel as sender or recipient.
+
+The Date or Sent lines in those headers carry at least 327 distinct dates.
+
+Who is Peter Thiel?
+
+Peter Thiel was PayPal's chief executive when the company went public in February 2002.
+
+In 2003, Thiel co-founded Palantir Technologies.
+
+Palantir says it began by building software to help the U.S. intelligence community investigate terrorism.
+
+Thiel chairs Palantir's board and is a partner at Founders Fund, a venture capital firm.
+
+Now look at two documents that contain the same offer.
+
+In one, Peter Thiel's name is on the To line.
+
+In the other, his name is on the From line.
+
+How can that be?
+
+Start with the email addressed to Thiel on September 24, 2014.
+
+The From line gives Jeffrey Epstein's email address.
+
+Here is the offer in full.
+
+"Im happy to give you 50-100m to invest."
+
+Now look at the second picture.
+
+You can read that same sentence at the bottom.
+
+But start at the top of the page and you get Peter Thiel's reply, dated September 25.
+
+"General rule: Whenever someone offers you money out of the blue, you should always take it :)"
+
+"Thanks for the vote of confidence -- let's talk about how to best do this when we meet next (I have some ideas)."
+
+Thiel signed his first name.
+
+And right under his signature is the offer he was answering.
+
+That is how the same offer appears on a page addressed to Peter Thiel and again on a page addressed to Jeffrey Epstein.
+
+Look closely at the wording.
+
+The offer gives a range without naming a currency or a fund.
+
+Thiel suggests talking it over the next time they meet.
+
+The files also contain separate investment correspondence from later that year.
+
+So what prompted the September offer to Peter Thiel from Jeffrey Epstein's address, and what became of it?
+
+And what will we find in the next batch of Epstein files?
+
+Check the repo for the list of documents and the rules in tables/counts.tsv, or paste the link into a chatbot and ask which year has the most distinct dates on the message headers.

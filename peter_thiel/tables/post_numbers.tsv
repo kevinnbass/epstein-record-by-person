@@ -1,0 +1,11 @@
+seq	token	kind	counts_id
+1	1,687	count	C_NAME
+2	1,099	count	C_MSG
+3	327	count	C_DAYS
+4	2002	year	
+5	2003	year	
+6	24	date	
+7	2014	year	
+8	50	other	First endpoint of the quoted September proposal in EFTA00997319. No currency is specified.
+9	100	other	Second endpoint of the quoted September proposal in EFTA00997319. No currency is specified.
+10	25	date	

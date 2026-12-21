@@ -19,4 +19,5 @@ Each folder but `the_document_set/` is one entry: a person named in the Epstein 
 - `larry_summers/`: Larry Summers.
 - `joi_ito/`: Joi Ito.
 - `leon_black/`: Leon Black.
+- `peter_thiel/`: Peter Thiel.
 - `the_document_set/`: a card of the public dataset `kabasshouse/epstein-data` at commit `31b06cc4`.

@@ -1,0 +1,11 @@
+id	number	what_it_counts	rule
+C_NAME	1687	At least this many documents in the Epstein files name Peter Thiel. A document is counted only when its text prints a full form of his name. Copies count separately.	names_peter_thiel=yes
+C_MSG	1099	At least this many documents list Peter Thiel as sender or recipient in the machine-read text. A document is counted only when its top message prints his full name on a From, To, Cc or Bcc line. Copies count separately.	message_to_from_both_counts=yes
+C_NODAY	31	Counted message documents with no date included in the day count.	message_to_from_both_counts=yes;message_day=
+C_DAYS	327	At least this many distinct dates appear in the counted message documents. A date is counted only when the top message prints it in the Date or Sent field. Dates are read as printed, without time zone conversion.	
+C_D2014	84	At least this many distinct dates in 2014 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2015	83	At least this many distinct dates in 2015 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2016	71	At least this many distinct dates in 2016 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2017	51	At least this many distinct dates in 2017 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2018	34	At least this many distinct dates in 2018 appear in the Date or Sent field of the top message in the counted documents.	
+C_D2019	4	At least this many distinct dates in 2019 appear in the Date or Sent field of the top message in the counted documents.	
