@@ -1,0 +1,417 @@
+{
+ "blocks": [
+  {
+   "after": 56,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    104,
+    96
+   ],
+   "text": "Of every 100 dated emails in the Epstein files",
+   "weight": "regular"
+  },
+  {
+   "after": 56,
+   "bars": false,
+   "kind": "pair",
+   "sides": [
+    {
+     "color": "ink",
+     "label": "Up to June 30, 2008",
+     "note": "5,679 emails",
+     "parts": [],
+     "value": "1"
+    },
+    {
+     "color": "emphasis",
+     "label": "After it",
+     "note": "983,048 emails",
+     "parts": [],
+     "value": "99"
+    }
+   ],
+   "size": 520
+  },
+  {
+   "after": 56,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    84,
+    80
+   ],
+   "text": "Mail from his Gmail account begins in earnest in these files in July 2008, the month after the plea.",
+   "weight": "bold"
+  },
+  {
+   "after": 50,
+   "kind": "rule"
+  },
+  {
+   "after": 70,
+   "halves": [
+    761,
+    1112
+   ],
+   "height": 600,
+   "kind": "eras",
+   "line": "June 30, 2008:\nEpstein pleads guilty",
+   "marks": {
+    "2012": "123,965"
+   },
+   "ticks": [
+    "2001",
+    "2005",
+    "2008",
+    "2012",
+    "2015",
+    "2019"
+   ],
+   "year": "2008",
+   "years": {
+    "2001": 639,
+    "2002": 1269,
+    "2003": 1003,
+    "2004": 1005,
+    "2005": 121,
+    "2006": 78,
+    "2007": 788,
+    "2008": 1873,
+    "2009": 31849,
+    "2010": 64061,
+    "2011": 107395,
+    "2012": 123965,
+    "2013": 124595,
+    "2014": 109228,
+    "2015": 93643,
+    "2016": 94199,
+    "2017": 98089,
+    "2018": 87018,
+    "2019": 37877
+   }
+  },
+  {
+   "after": 60,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    124,
+    112
+   ],
+   "text": "At least 169,000 of these emails have the sender or the recipient blacked out.",
+   "weight": "bold"
+  },
+  {
+   "after": 50,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    80,
+    74
+   ],
+   "text": "The law allows bars that protect victims. A bar does not say who is behind it.",
+   "weight": "regular"
+  },
+  {
+   "after": 46,
+   "kind": "rule"
+  },
+  {
+   "after": 26,
+   "color": "body",
+   "face": "serif",
+   "kind": "text",
+   "lines": 3,
+   "sizes": [
+    84,
+    78
+   ],
+   "text": "“No record shall be withheld, delayed, or redacted on the basis of embarrassment, reputational harm, or political sensitivity ...”",
+   "weight": "regular"
+  },
+  {
+   "after": 44,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    72,
+    68
+   ],
+   "text": "Public Law 119-38, section 2(b)(1)",
+   "weight": "regular"
+  },
+  {
+   "after": 22,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    70,
+    66
+   ],
+   "text": "Emails with a readable date in the public text dataset, copies counted once.",
+   "weight": "regular"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    70,
+    66
+   ],
+   "text": "One column a year. By days with mail it is 86%.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2147,
+    224
+   ],
+   "text": "Of every 100 dated emails in the Epstein files"
+  },
+  {
+   "box": [
+    130,
+    280,
+    1216,
+    390
+   ],
+   "text": "Up to June 30, 2008"
+  },
+  {
+   "box": [
+    130,
+    446,
+    470,
+    821
+   ],
+   "text": "1"
+  },
+  {
+   "box": [
+    130,
+    877,
+    566,
+    947
+   ],
+   "text": "5,679 emails"
+  },
+  {
+   "box": [
+    1565,
+    281,
+    1931,
+    367
+   ],
+   "text": "After it"
+  },
+  {
+   "box": [
+    1565,
+    442,
+    2245,
+    836
+   ],
+   "text": "99"
+  },
+  {
+   "box": [
+    1565,
+    877,
+    2107,
+    947
+   ],
+   "text": "983,048 emails"
+  },
+  {
+   "box": [
+    130,
+    1003,
+    1976,
+    1083
+   ],
+   "text": "Mail from his Gmail account begins in earnest in"
+  },
+  {
+   "box": [
+    130,
+    1111,
+    2011,
+    1190
+   ],
+   "text": "these files in July 2008, the month after the plea."
+  },
+  {
+   "box": [
+    130,
+    2032,
+    300,
+    2082
+   ],
+   "text": "2001"
+  },
+  {
+   "box": [
+    694,
+    2032,
+    864,
+    2082
+   ],
+   "text": "2005"
+  },
+  {
+   "box": [
+    588,
+    1300,
+    1171,
+    1375
+   ],
+   "text": "June 30, 2008:"
+  },
+  {
+   "box": [
+    362,
+    1405,
+    1171,
+    1485
+   ],
+   "text": "Epstein pleads guilty"
+  },
+  {
+   "box": [
+    1126,
+    2032,
+    1296,
+    2083
+   ],
+   "text": "2008"
+  },
+  {
+   "box": [
+    1652,
+    1329,
+    1925,
+    1387
+   ],
+   "text": "123,965"
+  },
+  {
+   "box": [
+    1703,
+    2032,
+    1873,
+    2082
+   ],
+   "text": "2012"
+  },
+  {
+   "box": [
+    2136,
+    2032,
+    2306,
+    2082
+   ],
+   "text": "2015"
+  },
+  {
+   "box": [
+    2700,
+    2032,
+    2870,
+    2082
+   ],
+   "text": "2019"
+  },
+  {
+   "box": [
+    130,
+    2151,
+    2254,
+    2263
+   ],
+   "text": "At least 169,000 of these emails have"
+  },
+  {
+   "box": [
+    130,
+    2311,
+    2359,
+    2429
+   ],
+   "text": "the sender or the recipient blacked out."
+  },
+  {
+   "box": [
+    130,
+    2489,
+    2761,
+    2563
+   ],
+   "text": "The law allows bars that protect victims. A bar does not say who is behind it."
+  },
+  {
+   "box": [
+    130,
+    2663,
+    2607,
+    2745
+   ],
+   "text": "“No record shall be withheld, delayed, or redacted on the basis"
+  },
+  {
+   "box": [
+    130,
+    2771,
+    2677,
+    2853
+   ],
+   "text": "of embarrassment, reputational harm, or political sensitivity ...”"
+  },
+  {
+   "box": [
+    130,
+    2879,
+    1166,
+    2945
+   ],
+   "text": "Public Law 119-38, section 2(b)(1)"
+  },
+  {
+   "box": [
+    130,
+    2989,
+    2406,
+    3054
+   ],
+   "text": "Emails with a readable date in the public text dataset, copies counted once."
+  },
+  {
+   "box": [
+    130,
+    3076,
+    1551,
+    3142
+   ],
+   "text": "One column a year. By days with mail it is 86%."
+  }
+ ]
+}

@@ -1,6 +1,17 @@
 # What the Epstein files say, person by person
 
-Each folder but `the_document_set/` is one entry: a person named in the Epstein files, with an overview card (counts), an excerpt card (one passage as a crop of the original page or pages), the text of a post, a table of the documents counted and a table of every count. `the_document_set/` holds one card of a public dataset of the files in text form, and the table of its numbers.
+This repository holds two kinds of entries: counts of the whole set of files, and one folder for each person.
+
+## The whole set of files
+
+![Of every 100 dated emails in the Epstein files, 1 is dated up to June 30, 2008 and 99 after it](emails_after_the_conviction/CARD.png)
+
+- [99 of every 100 dated emails in the Epstein files were sent after he was convicted](emails_after_the_conviction/) · All the dated mail in the public text of the files, by day and by year, before and after Jeffrey Epstein's guilty plea of June 30, 2008. In at least 169,000 of the emails the name of the sender or the recipient is blacked out. "At least" here is the lowest of the ways of counting copies once. A bar does not say who is behind it, and the law allows bars that protect victims.
+- [The Epstein files in one dataset](the_document_set/) · What the public dataset holds: documents for each data set, and how many were read again from the images of their pages.
+
+## Person by person
+
+Each folder but `the_document_set/` and `emails_after_the_conviction/` is one entry: a person named in the Epstein files, with an overview card (counts), an excerpt card (one passage as a crop of the original page or pages), the text of a post, a table of the documents counted and a table of every count. `the_document_set/` holds one card of a public dataset of the files in text form, and the table of its numbers.
 
 ## How these entries are made
 - **Being named is not contact.** A count of documents that name a person says only that the name is printed in them. Messages to or from the person, and the days they are dated, are counted apart and said to be what they are.
@@ -13,11 +24,12 @@ Each folder but `the_document_set/` is one entry: a person named in the Epstein 
 `overview_card.png`, `excerpt_card.png`, `post.txt`, and `tables/`: `documents.tsv` (the documents counted, one row each), `counts.tsv` (each count and what it counts), `card_numbers.tsv` (the counts printed in figures on the two cards or in `post.txt`), `post_numbers.tsv` (every number written in figures in `post.txt`, in order, and what it is), `excerpt.tsv` (the passage, its document, page and the sha256 of the page image it was read on). An entry can hold a further card, with its text and its own table of excerpts, or a further post, with its picture and its tables. `SHA256SUMS` lists every other file of the entry. Each entry's `README.md` says the same of its own files.
 
 ## Entries
-- `reid_hoffman/`: Reid Hoffman.
-- `bill_clinton/`: Bill Clinton.
-- `hillary_clinton/`: Hillary Clinton.
-- `larry_summers/`: Larry Summers.
-- `joi_ito/`: Joi Ito.
-- `leon_black/`: Leon Black.
-- `peter_thiel/`: Peter Thiel.
-- `the_document_set/`: a card of the public dataset `kabasshouse/epstein-data` at commit `31b06cc4`.
+- [Reid Hoffman](reid_hoffman/)
+- [Bill Clinton](bill_clinton/)
+- [Hillary Clinton](hillary_clinton/)
+- [Larry Summers](larry_summers/)
+- [Joi Ito](joi_ito/)
+- [Leon Black](leon_black/)
+- [Peter Thiel](peter_thiel/)
+- [The document set](the_document_set/), a card of the public dataset `kabasshouse/epstein-data` at commit `31b06cc4`.
+- [The emails after the conviction](emails_after_the_conviction/), all the dated mail counted.

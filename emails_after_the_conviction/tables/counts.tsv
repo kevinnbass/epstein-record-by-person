@@ -1,0 +1,10 @@
+cut	messages	before_2008_07_01	2008_07_01_to_2019_08_10	after_2019_08_10	after_the_conviction_pct	of_those_up_to_his_death_pct	reread_from_the_image	name_gone	name_gone_pct_of_reread	both_gone
+every file	1083695	6594	1062722	14379	99.39	99.38	461684	198753	42.9	25112
+without automated mail	1053651	6541	1032891	14219	99.38	99.37	448544	191727	42.6	25005
+without automated mail and officials	1044110	5868	1030044	8198	99.44	99.43	442733	189063	42.6	24099
+once per message (day, minute, sender, subject)	988727	5679	968909	14139	99.43	99.42	430772	180659	41.8	24385
+once per message, loosest (day, minute, subject)	959565	5367	940290	13908	99.44	99.43	424276	169080	39.7	23492
+once per message, without automated mail and officials	949907	5001	936861	8045	99.47	99.47	411954	171071	41.4	23416
+only officials	9638	673	2887	6078	93.02	81.10	5863	2679	44.8	909
+only automated mail	30044	53	29831	160	99.82	99.82	13140	7026	53.4	107
+July 1, 2008 to Aug. 10, 2019	1062722	0	1062722	0	100.00	100.00	450723	191414	42.4	21262
