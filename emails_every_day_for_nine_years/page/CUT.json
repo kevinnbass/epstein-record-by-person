@@ -1,0 +1,24 @@
+{
+ "sha256": "2f5c326125d3415686edb9b8ee303e23b4862c41c14c25e01abdf5689db4d84f",
+ "document": "EFTA00076028",
+ "page": 1,
+ "box": [
+  119,
+  95,
+  625,
+  247
+ ],
+ "pdf_sha256": "c5f2420e493e121fc726d8adb4d7ac45e2e824e418275de1cbf14ec6580178e3",
+ "scan_sha256": "77b9e4908096a70bba0609dadccf611672b1d24f6398b0c29c209f825ee99f3a",
+ "words": "VIRGIN ISLANDS SEXUAL OFFENDER REGISTRY Notification of Duty to Report Travel Name of recipient: Jeffrey Epstein On this 15th day of Mar, 2019, I have been advised, and I understand,",
+ "marked_words": "VIRGIN ISLANDS SEXUAL OFFENDER REGISTRY",
+ "marks": [
+  [
+   103,
+   1,
+   459,
+   19
+  ]
+ ],
+ "how": "Four lines from the head of the first page of the form (the scan inside the file, 812 by 1055 pixels), nothing redrawn. At the left edge stands the lower part of the seal."
+}

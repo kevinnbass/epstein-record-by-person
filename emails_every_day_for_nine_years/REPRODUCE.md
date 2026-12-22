@@ -1,0 +1,11 @@
+# The rules behind the card
+
+- A day counts when at least one email in the files has his Gmail address on the From line (`tables/by_day.tsv`, column `files`, more than 0). It counts once, whether the files hold one email for it or fifty copies. It does not say who typed the email.
+- "3,554 days in a row" is the longest run of such days: 2009-07-22 to 2019-04-14. It is the same run in 5 ways of setting the clock (`tables/other_rules.tsv`). Stricter rules, two or three different minutes a day, end it earlier. They are in the same table and in `LIMITS.md`.
+- Each brick is one day, 3,636 from 2009-07-22 to 2019-07-05, the day before the arrest. A filled brick is a day with an email, an open one a day without: 2019-04-15, 2019-04-29, 2019-05-18, 2019-06-04, 2019-06-06, 2019-06-19, 2019-06-20, 2019-06-23, 2019-06-29, 2019-07-01.
+- A year has five rows of 73 bricks, 365 days. In 2012 and 2016 December 31 is the 366th day and stands out by one brick. 2009 begins with July 22, 2019 ends with July 5.
+- "He was a registered sex offender on every one of these days" rests on `tables/the_registry.tsv`. The day he left jail he registered. A federal judge's order of July 18, 2019, after the run, calls him a registered sex offender in New York, Florida and the Virgin Islands. For the time between, the government of the Virgin Islands says in its statement of facts, on sworn testimony: "Epstein never failed to register as a sex offender." `LIMITS.md` says what he is reported not to have done in New York.
+- `page/CUT.png` is a cut from the Virgin Islands registry form, EFTA00076028, page 1. Four lines from the head of the first page of the form (the scan inside the file, 812 by 1055 pixels), nothing redrawn. At the left edge stands the lower part of the seal. The tint marks: "VIRGIN ISLANDS SEXUAL OFFENDER REGISTRY". The form is dated March 15, 2019, his signature stands on its second page (EFTA00076029) and is not shown. The hash of the file and the place of the cut are in `page/CUT.json`, where the file comes from is in `sources.tsv`.
+- The mark "July 6, 2019, arrested" stands one brick after the last day of the table.
+
+`build/count.py --check` adds up the tables against each other. `build/redraw.py` counts them again with the rules in `build/count_card.py`, draws the card and compares.
