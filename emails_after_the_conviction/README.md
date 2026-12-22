@@ -2,24 +2,36 @@
 
 ![The emails in the Epstein files by year, before and after June 30, 2008](CARD.png)
 
-**Correction in progress, Dec. 21, 2026.** Many emails stand in two data sets with the time written in two ways, and this count took those copies for separate emails. The totals on this page and on the card (988,727 emails, 5,679 before and 983,048 after, and 169,000 with a name blacked out) are too high. The share dated after June 30, 2008, about 99 of every 100, holds in every recount so far. Please do not cite the totals until this notice is gone.
+The public text dataset of the Epstein files holds 1,083,695 email files with a readable date, copies included. 99.4% of them are dated after June 30, 2008, the day Jeffrey Epstein pleaded guilty in a Florida court to solicitation of prostitution and to procuring a person under 18 for prostitution. In more than 50,000 emails, by the strictest reading of all files, the name of the sender or of the recipient is blacked out.
 
-The public text dataset of the Epstein files holds about a million emails with a readable date. 99.4% of them are dated after June 30, 2008, the day Jeffrey Epstein pleaded guilty in a Florida court to solicitation of prostitution and to procuring a person under 18 for prostitution. In at least 169,000 of them the name of the sender or of the recipient is blacked out.
-
-- **The tables behind the card:** [every way of counting](tables/counts.tsv), [by year](tables/by_year.tsv), [by day](tables/by_day.tsv), [without the busiest days](tables/without_the_busiest_days.tsv), [by data set](tables/by_dataset.tsv), [his Gmail address by month](tables/gmail_address_by_month.tsv), [what was read](tables/documents_read.tsv) and [the numbers on this page](tables/summary.tsv).
+- **The tables behind the card:** [every way of counting](tables/counts.tsv), [by year](tables/by_year.tsv), [by day](tables/by_day.tsv), [without the busiest days](tables/without_the_busiest_days.tsv), [by data set](tables/by_dataset.tsv), [his Gmail address by month](tables/gmail_address_by_month.tsv), [what was read](tables/documents_read.tsv), [the third count](tables/third_count.tsv), [the check of the joining](tables/join_check.tsv) and [the numbers on this page](tables/summary.tsv).
 - **The source:** [kabasshouse/epstein-data](https://huggingface.co/datasets/kabasshouse/epstein-data), the files as text. The addresses of the dataset, the plea and the two laws are in [sources.tsv](sources.tsv).
 - **What it does not show:** who stands behind a bar, or why it is there. The law allows a bar that protects a victim. See [LIMITS.md](LIMITS.md).
 
 ## Counted several ways
 
-| How the mail is counted | Dated emails | Up to June 30, 2008 | After it | Sender or recipient blacked out |
-| --- | ---: | ---: | ---: | ---: |
-| Every file | 1,083,695 | 6,594 | 99.39% | 198,753 |
-| Once per message: same day, minute, sender and subject | 988,727 | 5,679 | 99.43% | 180,659 |
-| Once per message, loosest: same day, minute and subject | 959,565 | 5,367 | 99.44% | 169,080 |
-| Every file without automated mail and officials | 1,044,110 | 5,868 | 99.44% | 189,063 |
+The same email often stands in several files, and nobody can join all the copies without a mistake. So the share was counted in every way that can matter. It is always 99 of 100.
 
-Without the 1,000 busiest days the share is still 98.9%. A second program with simpler rules, written apart from this one, gives 988,138 messages, 99.46% after June 30, 2008, and 187,695 messages with a blacked-out name.
+| What is counted | Counted | Dated after June 30, 2008 |
+| --- | ---: | ---: |
+| Every file, copies included | 1,083,695 | 99.39% |
+| Every file without automated mail and the mail of officials | 1,044,110 | 99.44% |
+| Copies joined on the minute and the subject or first words | 931,241 | 99.39% |
+| All mail of one minute counted as one | 612,548 | 99.28% |
+| Files in universal time alone, all mail of one minute as one | 339,889 | 99.17% |
+| A third program: files in universal time alone | 339,843 | 99.22% |
+| A third program: files with a.m. or p.m. alone | 250,599 | 99.51% |
+| A third program: universal time, and what cannot be a copy of it at any whole hour up to 14 | 346,919 | 99.07% |
+
+The third program shares no code with the first and never joins two forms of time ([third_count.tsv](tables/third_count.tsv)).
+
+**Blacked-out names.** 197,180 files have the sender or the recipient blacked out, copies included. Counted as emails the floor is 54,051. An email counts only if the bar holds under every rule for joining files.
+
+## Corrected on December 21, 2026
+
+The first version of this page, published earlier the same evening, gave 988,727 and 959,565 emails and "at least 169,000" with a blacked-out name. These numbers are withdrawn. They counted copies twice, because the files write the time of one email in different forms, for example 19:00:31 +0000 and 7:01 PM. The share of 99 of 100 did not change.
+
+**Why no total is given.** Copies stand under clocks that differ by whole hours, some without a zone. Depending on how they are joined the files hold between about 340,000 and 930,000 different emails. No number in between can be proven, so the page gives none, and nobody should cite one.
 
 ## The two laws
 
@@ -30,13 +42,15 @@ Without the 1,000 busiest days the share is still 98.9%. A second program with s
 
 ```sh
 python3 -IB build/count.py --check
+python3 -IB build/controls.py
 ```
 
-The last line is `count: PASS`. To start from the dataset (Python with `duckdb`, about a minute once it is downloaded):
+The last lines are `count: PASS` and `controls: PASS` (the second needs `duckdb`). To start from the dataset (Python with `duckdb`, about a minute once it is downloaded):
 
 ```sh
 hf download kabasshouse/epstein-data --repo-type dataset --local-dir epstein-data
 python3 build/extract.py --data epstein-data/data
+python3 build/third_count.py --data epstein-data/data
 python3 -IB build/count.py --check
 ```
 

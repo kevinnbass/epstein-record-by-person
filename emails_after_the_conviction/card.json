@@ -21,14 +21,14 @@
     {
      "color": "ink",
      "label": "Up to June 30, 2008",
-     "note": "5,679 emails",
+     "note": "6,594 email files, copies included",
      "parts": [],
      "value": "1"
     },
     {
      "color": "emphasis",
      "label": "After it",
-     "note": "983,048 emails",
+     "note": "1,077,101 email files, copies included",
      "parts": [],
      "value": "99"
     }
@@ -55,14 +55,14 @@
   {
    "after": 70,
    "halves": [
-    761,
-    1112
+    900,
+    1328
    ],
    "height": 600,
    "kind": "eras",
    "line": "June 30, 2008:\nEpstein pleads guilty",
    "marks": {
-    "2012": "123,965"
+    "2012": "142,083 files"
    },
    "ticks": [
     "2001",
@@ -74,25 +74,25 @@
    ],
    "year": "2008",
    "years": {
-    "2001": 639,
-    "2002": 1269,
-    "2003": 1003,
-    "2004": 1005,
-    "2005": 121,
-    "2006": 78,
-    "2007": 788,
-    "2008": 1873,
-    "2009": 31849,
-    "2010": 64061,
-    "2011": 107395,
-    "2012": 123965,
-    "2013": 124595,
-    "2014": 109228,
-    "2015": 93643,
-    "2016": 94199,
-    "2017": 98089,
-    "2018": 87018,
-    "2019": 37877
+    "2001": 733,
+    "2002": 1621,
+    "2003": 1153,
+    "2004": 1078,
+    "2005": 134,
+    "2006": 104,
+    "2007": 856,
+    "2008": 2228,
+    "2009": 37455,
+    "2010": 75307,
+    "2011": 125611,
+    "2012": 142083,
+    "2013": 136959,
+    "2014": 118681,
+    "2015": 100197,
+    "2016": 99100,
+    "2017": 101858,
+    "2018": 89487,
+    "2019": 38877
    }
   },
   {
@@ -105,7 +105,7 @@
     124,
     112
    ],
-   "text": "At least 169,000 of these emails have the sender or the recipient blacked out.",
+   "text": "More than 50,000 of these emails have the sender or the recipient blacked out.",
    "weight": "bold"
   },
   {
@@ -161,7 +161,20 @@
     70,
     66
    ],
-   "text": "Emails with a readable date in the public text dataset, copies counted once.",
+   "text": "Files with a readable date in the public text dataset. Every file counted, copies included.",
+   "weight": "regular"
+  },
+  {
+   "after": 22,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    70,
+    66
+   ],
+   "text": "Counted once each it is 99 of 100 too.",
    "weight": "regular"
   },
   {
@@ -174,7 +187,7 @@
     70,
     66
    ],
-   "text": "One column a year. By days with mail it is 86%.",
+   "text": "By days with mail it is 86%.",
    "weight": "regular"
   }
  ],
@@ -210,10 +223,10 @@
    "box": [
     130,
     877,
-    566,
-    947
+    1278,
+    952
    ],
-   "text": "5,679 emails"
+   "text": "6,594 email files, copies included"
   },
   {
    "box": [
@@ -237,181 +250,190 @@
    "box": [
     1565,
     877,
-    2107,
-    947
+    2792,
+    952
    ],
-   "text": "983,048 emails"
+   "text": "1,077,101 email files, copies included"
   },
   {
    "box": [
     130,
-    1003,
+    1008,
     1976,
-    1083
+    1088
    ],
    "text": "Mail from his Gmail account begins in earnest in"
   },
   {
    "box": [
     130,
-    1111,
+    1116,
     2011,
-    1190
+    1195
    ],
    "text": "these files in July 2008, the month after the plea."
   },
   {
    "box": [
     130,
-    2032,
+    2037,
     300,
-    2082
+    2087
    ],
    "text": "2001"
   },
   {
    "box": [
     694,
-    2032,
+    2037,
     864,
-    2082
+    2087
    ],
    "text": "2005"
   },
   {
    "box": [
     588,
-    1300,
+    1305,
     1171,
-    1375
+    1380
    ],
    "text": "June 30, 2008:"
   },
   {
    "box": [
     362,
-    1405,
+    1410,
     1171,
-    1485
+    1490
    ],
    "text": "Epstein pleads guilty"
   },
   {
    "box": [
     1126,
-    2032,
+    2037,
     1296,
-    2083
+    2088
    ],
    "text": "2008"
   },
   {
    "box": [
-    1652,
-    1329,
-    1925,
-    1387
+    1579,
+    1331,
+    1998,
+    1389
    ],
-   "text": "123,965"
+   "text": "142,083 files"
   },
   {
    "box": [
     1703,
-    2032,
+    2037,
     1873,
-    2082
+    2087
    ],
    "text": "2012"
   },
   {
    "box": [
     2136,
-    2032,
+    2037,
     2306,
-    2082
+    2087
    ],
    "text": "2015"
   },
   {
    "box": [
     2700,
-    2032,
+    2037,
     2870,
-    2082
+    2087
    ],
    "text": "2019"
   },
   {
    "box": [
     130,
-    2151,
-    2254,
-    2263
+    2156,
+    2355,
+    2268
    ],
-   "text": "At least 169,000 of these emails have"
+   "text": "More than 50,000 of these emails have"
   },
   {
    "box": [
     130,
-    2311,
+    2316,
     2359,
-    2429
+    2434
    ],
    "text": "the sender or the recipient blacked out."
   },
   {
    "box": [
     130,
-    2489,
+    2494,
     2761,
-    2563
+    2568
    ],
    "text": "The law allows bars that protect victims. A bar does not say who is behind it."
   },
   {
    "box": [
     130,
-    2663,
+    2668,
     2607,
-    2745
+    2750
    ],
    "text": "“No record shall be withheld, delayed, or redacted on the basis"
   },
   {
    "box": [
     130,
-    2771,
+    2776,
     2677,
-    2853
+    2858
    ],
    "text": "of embarrassment, reputational harm, or political sensitivity ...”"
   },
   {
    "box": [
     130,
-    2879,
+    2884,
     1166,
-    2945
+    2950
    ],
    "text": "Public Law 119-38, section 2(b)(1)"
   },
   {
    "box": [
     130,
-    2989,
-    2406,
-    3054
+    2994,
+    2764,
+    3059
    ],
-   "text": "Emails with a readable date in the public text dataset, copies counted once."
+   "text": "Files with a readable date in the public text dataset. Every file counted, copies included."
   },
   {
    "box": [
     130,
-    3076,
-    1551,
-    3142
+    3081,
+    1284,
+    3134
    ],
-   "text": "One column a year. By days with mail it is 86%."
+   "text": "Counted once each it is 99 of 100 too."
+  },
+  {
+   "box": [
+    130,
+    3156,
+    950,
+    3222
+   ],
+   "text": "By days with mail it is 86%."
   }
  ]
 }

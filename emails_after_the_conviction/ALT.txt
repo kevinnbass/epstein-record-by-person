@@ -1,13 +1,14 @@
 Two very large numbers side by side, then one column a year from 2001 to 2019 with a line at June 30, 2008. The columns before the line are almost too low to see.
 
 Of every 100 dated emails in the Epstein files
-Up to June 30, 2008: 1. 5,679 emails
-After it: 99. 983,048 emails
+Up to June 30, 2008: 1. 6,594 email files, copies included
+After it: 99. 1,077,101 email files, copies included
 Mail from his Gmail account begins in earnest in these files in July 2008, the month after the plea.
-One column a year from 2001 to 2019, with a line in 2008: June 30, 2008: Epstein pleads guilty. 2001 639, 2002 1,269, 2003 1,003, 2004 1,005, 2005 121, 2006 78, 2007 788, 2008 1,873, 2009 31,849, 2010 64,061, 2011 107,395, 2012 123,965, 2013 124,595, 2014 109,228, 2015 93,643, 2016 94,199, 2017 98,089, 2018 87,018, 2019 37,877. In 2008 761 before the line and 1,112 after it.
-At least 169,000 of these emails have the sender or the recipient blacked out.
+One column a year from 2001 to 2019, with a line in 2008: June 30, 2008: Epstein pleads guilty. 2001 733, 2002 1,621, 2003 1,153, 2004 1,078, 2005 134, 2006 104, 2007 856, 2008 2,228, 2009 37,455, 2010 75,307, 2011 125,611, 2012 142,083, 2013 136,959, 2014 118,681, 2015 100,197, 2016 99,100, 2017 101,858, 2018 89,487, 2019 38,877. In 2008 900 before the line and 1,328 after it.
+More than 50,000 of these emails have the sender or the recipient blacked out.
 The law allows bars that protect victims. A bar does not say who is behind it.
 “No record shall be withheld, delayed, or redacted on the basis of embarrassment, reputational harm, or political sensitivity ...”
 Public Law 119-38, section 2(b)(1)
-Emails with a readable date in the public text dataset, copies counted once.
-One column a year. By days with mail it is 86%.
+Files with a readable date in the public text dataset. Every file counted, copies included.
+Counted once each it is 99 of 100 too.
+By days with mail it is 86%.

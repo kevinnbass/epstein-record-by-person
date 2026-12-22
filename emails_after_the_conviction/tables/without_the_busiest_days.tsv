@@ -1,5 +1,5 @@
-busiest_days_left_out	files	files_before	files_after_pct	once_per_message	once_before	once_after_pct
-0	1083695	6594	99.39	988727	5679	99.43
-100	1017380	6594	99.35	929497	5679	99.39
-500	815617	6594	99.19	747427	5679	99.24
-1000	617220	6594	98.93	564945	5679	98.99
+busiest_days_left_out	files	files_after_pct	copies_joined	copies_joined_after_pct	one_per_minute	one_per_minute_after_pct
+0	1083695	99.39	931241	99.39	612548	99.28
+100	1017380	99.35	876796	99.35	580474	99.24
+500	815617	99.19	709001	99.19	475114	99.07
+1000	617220	98.93	539646	98.94	363881	98.78
