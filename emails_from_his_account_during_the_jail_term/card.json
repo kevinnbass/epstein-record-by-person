@@ -1,0 +1,401 @@
+{
+ "blocks": [
+  {
+   "after": 60,
+   "color": "emphasis",
+   "face": "serif",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    440,
+    300
+   ],
+   "text": "More than 1,500",
+   "weight": "regular"
+  },
+  {
+   "after": 50,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    112,
+    98
+   ],
+   "text": "emails went out from Jeffrey Epstein's account while he was serving his jail sentence.",
+   "weight": "bold"
+  },
+  {
+   "after": 54,
+   "kind": "rule"
+  },
+  {
+   "after": 64,
+   "events": [
+    {
+     "at": 3.2903225806451615,
+     "lines": [
+      "Oct. 10, 2008:",
+      "work release begins,",
+      "10 AM to 10 PM,",
+      "six days a week"
+     ],
+     "side": "left"
+    },
+    {
+     "at": 4.766666666666667,
+     "lines": [
+      "Nov. 24, 2008:",
+      "prosecutors give notice",
+      "that he “has violated”",
+      "his agreement"
+     ],
+     "side": "right"
+    }
+   ],
+   "height": 640,
+   "kind": "months",
+   "marks": {
+    "2008-07": "7",
+    "2009-04": "319",
+    "2009-06": "560"
+   },
+   "months": {
+    "2008-07": 7,
+    "2008-08": 7,
+    "2008-09": 11,
+    "2008-10": 8,
+    "2008-11": 14,
+    "2008-12": 18,
+    "2009-01": 38,
+    "2009-02": 51,
+    "2009-03": 113,
+    "2009-04": 319,
+    "2009-05": 525,
+    "2009-06": 560,
+    "2009-07": 368
+   },
+   "ticks": {
+    "2008-07": "July 2008",
+    "2008-10": "Oct.",
+    "2009-01": "Jan. 2009",
+    "2009-04": "April",
+    "2009-07": "July"
+   }
+  },
+  {
+   "after": 60,
+   "file": "CUT.png",
+   "kind": "picture",
+   "marks": [
+    [
+     134,
+     28,
+     632,
+     50
+    ],
+    [
+     6,
+     48,
+     474,
+     70
+    ]
+   ],
+   "where": "Letter of the U.S. Attorney's Office, Nov. 24, 2008",
+   "words": "hereby gives notice that Mr. Epstein has violated the Non-Prosecution Agreement by failing to remain incarcerated twenty-four hours a day"
+  },
+  {
+   "after": 28,
+   "color": "ink",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    112,
+    98
+   ],
+   "text": "The prosecutors' office “ultimately took no further action.”",
+   "weight": "bold"
+  },
+  {
+   "after": 44,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    76,
+    70
+   ],
+   "text": "Justice Department review, November 2020",
+   "weight": "regular"
+  },
+  {
+   "after": 40,
+   "kind": "rule"
+  },
+  {
+   "after": 22,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 2,
+   "sizes": [
+    70,
+    64
+   ],
+   "text": "Emails with his Gmail address on the From line. Only files that print universal time, one email a minute, so that no copy counts twice: 2,039.",
+   "weight": "regular"
+  },
+  {
+   "after": 0,
+   "color": "body",
+   "face": "sans",
+   "kind": "text",
+   "lines": 1,
+   "sizes": [
+    70,
+    64
+   ],
+   "text": "July 21, 2009 is the last day counted. An assistant can have typed some of them.",
+   "weight": "regular"
+  }
+ ],
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2864,
+    430
+   ],
+   "text": "More than 1,500"
+  },
+  {
+   "box": [
+    130,
+    490,
+    2105,
+    595
+   ],
+   "text": "emails went out from Jeffrey Epstein's"
+  },
+  {
+   "box": [
+    130,
+    633,
+    2527,
+    739
+   ],
+   "text": "account while he was serving his jail sentence."
+  },
+  {
+   "box": [
+    214,
+    1515,
+    257,
+    1563
+   ],
+   "text": "7"
+  },
+  {
+   "box": [
+    130,
+    1619,
+    437,
+    1682
+   ],
+   "text": "July 2008"
+  },
+  {
+   "box": [
+    806,
+    1619,
+    928,
+    1669
+   ],
+   "text": "Oct."
+  },
+  {
+   "box": [
+    1345,
+    1619,
+    1656,
+    1669
+   ],
+   "text": "Jan. 2009"
+  },
+  {
+   "box": [
+    2068,
+    1156,
+    2196,
+    1206
+   ],
+   "text": "319"
+  },
+  {
+   "box": [
+    2068,
+    1619,
+    2197,
+    1681
+   ],
+   "text": "April"
+  },
+  {
+   "box": [
+    2489,
+    881,
+    2617,
+    931
+   ],
+   "text": "560"
+  },
+  {
+   "box": [
+    2705,
+    1619,
+    2824,
+    1681
+   ],
+   "text": "July"
+  },
+  {
+   "box": [
+    330,
+    847,
+    783,
+    910
+   ],
+   "text": "Oct. 10, 2008:"
+  },
+  {
+   "box": [
+    146,
+    938,
+    783,
+    1005
+   ],
+   "text": "work release begins,"
+  },
+  {
+   "box": [
+    279,
+    1028,
+    783,
+    1091
+   ],
+   "text": "10 AM to 10 PM,"
+  },
+  {
+   "box": [
+    293,
+    1120,
+    783,
+    1187
+   ],
+   "text": "six days a week"
+  },
+  {
+   "box": [
+    1175,
+    847,
+    1650,
+    910
+   ],
+   "text": "Nov. 24, 2008:"
+  },
+  {
+   "box": [
+    1175,
+    938,
+    1904,
+    1005
+   ],
+   "text": "prosecutors give notice"
+  },
+  {
+   "box": [
+    1175,
+    1029,
+    1832,
+    1082
+   ],
+   "text": "that he “has violated”"
+  },
+  {
+   "box": [
+    1175,
+    1120,
+    1620,
+    1187
+   ],
+   "text": "his agreement"
+  },
+  {
+   "box": [
+    130,
+    1732,
+    1746,
+    1803
+   ],
+   "text": "Letter of the U.S. Attorney's Office, Nov. 24, 2008"
+  },
+  {
+   "box": [
+    130,
+    2235,
+    1328,
+    2340
+   ],
+   "text": "The prosecutors' office"
+  },
+  {
+   "box": [
+    130,
+    2378,
+    1905,
+    2483
+   ],
+   "text": "“ultimately took no further action.”"
+  },
+  {
+   "box": [
+    130,
+    2511,
+    1588,
+    2582
+   ],
+   "text": "Justice Department review, November 2020"
+  },
+  {
+   "box": [
+    130,
+    2670,
+    2136,
+    2736
+   ],
+   "text": "Emails with his Gmail address on the From line. Only files that print"
+  },
+  {
+   "box": [
+    130,
+    2760,
+    2286,
+    2826
+   ],
+   "text": "universal time, one email a minute, so that no copy counts twice: 2,039."
+  },
+  {
+   "box": [
+    130,
+    2848,
+    2578,
+    2914
+   ],
+   "text": "July 21, 2009 is the last day counted. An assistant can have typed some of them."
+  }
+ ]
+}

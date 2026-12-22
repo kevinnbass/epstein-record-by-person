@@ -1,0 +1,6 @@
+source_id	what	address	sha256	what_it_says
+S1	kabasshouse/epstein-data on Hugging Face, the Epstein files as text, version of December 19, 2026 (commit e47ceec37bb2bcb393a38d43d5887d71a5c8c461)	https://huggingface.co/datasets/kabasshouse/epstein-data		Every email counted here, and the documents below under their file numbers
+S2	EFTA00223149, letter of the U.S. Attorney's Office, November 24, 2008	https://huggingface.co/datasets/kabasshouse/epstein-data		Notice that he "has violated the Non-Prosecution Agreement"
+S3	EFTA00180921, page 56, letter of the Palm Beach County Sheriff's Office, August 12, 2010	https://huggingface.co/datasets/kabasshouse/epstein-data		Work release from 10/10/08 to 07/22/09
+S4	EFTA00098507, page 18, record of the Florida Department of Law Enforcement, December 15, 2008	https://huggingface.co/datasets/kabasshouse/epstein-data		"work release from 10 AM to 10 PM, six day per week"
+S5	Justice Department, Office of Professional Responsibility, report of November 2020, as filed in United States v. Maxwell, 20-cr-330, document 204-3	https://huggingface.co/datasets/kabasshouse/epstein-data		Pages 138, 140 and 207 of 348

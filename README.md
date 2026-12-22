@@ -7,11 +7,12 @@ This repository holds two kinds of entries: counts of the whole set of files, an
 ![Of every 100 dated emails in the Epstein files, 1 is dated up to June 30, 2008 and 99 after it](emails_after_the_conviction/CARD.png)
 
 - [99 of every 100 dated emails in the Epstein files were sent after he was convicted](emails_after_the_conviction/) · All the dated mail in the public text of the files, by day and by year, before and after Jeffrey Epstein's guilty plea of June 30, 2008. In more than 50,000 of the emails the name of the sender or the recipient is blacked out. Many emails stand in several files, so the page gives numbers that hold in every way of counting. A bar does not say who is behind it, and the law allows bars that protect victims. Corrected on December 21, 2026.
+- [More than 1,500 emails went out from Jeffrey Epstein's account while he was serving his jail sentence](emails_from_his_account_during_the_jail_term/) · The mail from his Gmail account from July 2008 to July 2009, month by month, beside what the prosecutors and the Sheriff's Office wrote about his work release. "From his account" does not say who typed an email, or where.
 - [The Epstein files in one dataset](the_document_set/) · What the public dataset holds: documents for each data set, and how many were read again from the images of their pages.
 
 ## Person by person
 
-Each folder but `the_document_set/` and `emails_after_the_conviction/` is one entry: a person named in the Epstein files, with an overview card (counts), an excerpt card (one passage as a crop of the original page or pages), the text of a post, a table of the documents counted and a table of every count. `the_document_set/` holds one card of a public dataset of the files in text form, and the table of its numbers.
+Each folder but `the_document_set/`, `emails_after_the_conviction/` and `emails_from_his_account_during_the_jail_term/` is one entry: a person named in the Epstein files, with an overview card (counts), an excerpt card (one passage as a crop of the original page or pages), the text of a post, a table of the documents counted and a table of every count. `the_document_set/` holds one card of a public dataset of the files in text form, and the table of its numbers.
 
 ## How these entries are made
 - **Being named is not contact.** A count of documents that name a person says only that the name is printed in them. Messages to or from the person, and the days they are dated, are counted apart and said to be what they are.
@@ -33,3 +34,4 @@ Each folder but `the_document_set/` and `emails_after_the_conviction/` is one en
 - [Peter Thiel](peter_thiel/)
 - [The document set](the_document_set/), a card of the public dataset `kabasshouse/epstein-data` at commit `31b06cc4`.
 - [The emails after the conviction](emails_after_the_conviction/), all the dated mail counted.
+- [The emails during the jail term](emails_from_his_account_during_the_jail_term/), the mail from his account counted.

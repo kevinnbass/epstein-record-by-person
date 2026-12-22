@@ -1,0 +1,30 @@
+{
+ "sha256": "7a583692cadd0cfdccbe8e274792218d86f0204a1048de9f1bfd74b128248289",
+ "document": "EFTA00223149",
+ "page": 4,
+ "box": [
+  90,
+  797,
+  728,
+  862
+ ],
+ "pdf_sha256": "c8ae168cd0c09f70f3c70f60b9bd5b3bfc4f4433fef6dcec6529a6a6cfa7bab2",
+ "scan_sha256": "fd4cb8ebb97be7dbe81a95f55b08a45d1209cac8d82eef62224938b63607b463",
+ "words": "was sufficient to satisfy the federal interest in Mr. Epstein's crimes. Accordingly, the U.S. Attorney's Office hereby gives notice that Mr. Epstein has violated the Non-Prosecution Agreement by failing to remain incarcerated twenty-four hours a day for the eighteen-month",
+ "marked_words": "hereby gives notice that Mr. Epstein has violated the Non-Prosecution Agreement by failing to remain incarcerated twenty-four hours a day",
+ "marks": [
+  [
+   134,
+   28,
+   632,
+   50
+  ],
+  [
+   6,
+   48,
+   474,
+   70
+  ]
+ ],
+ "how": "Three whole lines of the scan inside the file (817 by 1056 pixels), nothing redrawn, with a few blank rows added above and below."
+}

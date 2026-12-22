@@ -1,0 +1,13 @@
+# The rules behind the card
+
+- "Went out from Jeffrey Epstein's account" means that the From line of the email shows the address of his Gmail account. It does not say who typed it, or where.
+- "While he was serving his jail sentence" is July 1, 2008 to July 21, 2009. He was sentenced on June 30, 2008 and released on July 22, 2009.
+- The columns are the emails of each month on one scale (`tables/by_month.tsv`, column `floor_of_different_emails`): 2008-07 7, 2008-08 7, 2008-09 11, 2008-10 8, 2008-11 14, 2008-12 18, 2009-01 38, 2009-02 51, 2009-03 113, 2009-04 319, 2009-05 525, 2009-06 560, 2009-07 368. They add up to 2,039, 1,997 of it after November 24, 2008. July 2009 ends on the 21st.
+- One email often stands in several files, with its time written under different clocks. So only the files that print universal time (+0000) are counted, all mail of one minute as one. They share one clock, and files in any other form are left out, so no copy can count twice. With all copies and all forms of time there are 4,049 files (`tables/counts.tsv`).
+- "More than 1,500" is a round number below that count of 2,039. By other rules for copies the count is lower or higher, `LIMITS.md` names both ends.
+- The line at October 10, 2008 is the day on which work release began, in the words of the Sheriff's Office. The hours are in a record of the Florida Department of Law Enforcement of December 15, 2008. Both are in `tables/the_documents.tsv`.
+- The line at November 24, 2008 is the date of the letter. The letter gives notice that he "has violated the Non-Prosecution Agreement".
+- `page/CUT.png` is the letter's own passage, EFTA00223149, page 4. Three whole lines of the scan inside the file (817 by 1056 pixels), nothing redrawn, with a few blank rows added above and below. The tint marks: "hereby gives notice that Mr. Epstein has violated the Non-Prosecution Agreement by failing to remain incarcerated twenty-four hours a day". The sentence ends on the next page: "term of imprisonment." The hash of the file and the place of the cut are in `page/CUT.json`, where the file comes from is in `sources.tsv`.
+- "The prosecutors' office “ultimately took no further action.”" is the review of the Justice Department's Office of Professional Responsibility. The whole clause: "on November 24, 2008, the USAO gave notice that it deemed Epstein's participation in work release to be a breach of the agreement but ultimately took no further action."
+
+`build/count.py --check` adds up the tables against each other. `build/redraw.py` counts them again with the rules in `build/count_card.py`, draws the card and compares.
