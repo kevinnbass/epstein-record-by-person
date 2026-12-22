@@ -1,0 +1,3 @@
+source_id	what	address	sha256
+S1	The page on every day from July 22, 2009 to April 14, 2019 in this repository, its table by day	../emails_every_day_for_nine_years/tables/by_day.tsv	b3b83a649316a343c75b3e9482423267591dfc7e123f568be258c6e86b9778ef
+S2	The same page, what the records say about the registry	../emails_every_day_for_nine_years/tables/the_registry.tsv	848cb341290d269148d079ac9588167d824e00290e1895ce49bd18cbb35dc65c

@@ -1,0 +1,27 @@
+{
+ "card": {
+  "title": [
+   "Every Christmas Day, an email",
+   "from Jeffrey Epstein's account"
+  ],
+  "foot": [
+   "The Epstein files, by date. The table is in the repository."
+  ]
+ },
+ "picture": {
+  "kind": "days",
+  "table": "ten_christmas_days",
+  "tables": [
+   "ten_christmas_days"
+  ],
+  "high": 2360,
+  "day": "christmas_day",
+  "yes": [
+   "mail_from_his_account",
+   "also_in_universal_time_alone",
+   "also_by_the_date_as_printed",
+   "registered_sex_offender"
+  ],
+  "line": "He was a registered sex offender on all ten."
+ }
+}

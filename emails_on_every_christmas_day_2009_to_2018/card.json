@@ -1,0 +1,248 @@
+{
+ "card": {
+  "foot": [
+   "The Epstein files, by date. The table is in the repository."
+  ],
+  "high": 2360,
+  "kind": "days",
+  "line": "He was a registered sex offender on all ten.",
+  "title": [
+   "Every Christmas Day, an email",
+   "from Jeffrey Epstein’s account"
+  ],
+  "under": "",
+  "years": [
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018
+  ]
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2069,
+    258
+   ],
+   "text": "Every Christmas Day, an email"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2096,
+    424
+   ],
+   "text": "from Jeffrey Epstein’s account"
+  },
+  {
+   "box": [
+    130,
+    2178,
+    1839,
+    2245
+   ],
+   "text": "The Epstein files, by date. The table is in the repository."
+  },
+  {
+   "box": [
+    184,
+    803,
+    576,
+    917
+   ],
+   "text": "2009"
+  },
+  {
+   "box": [
+    744,
+    803,
+    1136,
+    916
+   ],
+   "text": "2010"
+  },
+  {
+   "box": [
+    1304,
+    803,
+    1696,
+    916
+   ],
+   "text": "2011"
+  },
+  {
+   "box": [
+    1864,
+    803,
+    2256,
+    916
+   ],
+   "text": "2012"
+  },
+  {
+   "box": [
+    2424,
+    803,
+    2816,
+    916
+   ],
+   "text": "2013"
+  },
+  {
+   "box": [
+    184,
+    1363,
+    576,
+    1476
+   ],
+   "text": "2014"
+  },
+  {
+   "box": [
+    744,
+    1363,
+    1136,
+    1477
+   ],
+   "text": "2015"
+  },
+  {
+   "box": [
+    1304,
+    1362,
+    1696,
+    1477
+   ],
+   "text": "2016"
+  },
+  {
+   "box": [
+    1864,
+    1361,
+    2256,
+    1479
+   ],
+   "text": "2017"
+  },
+  {
+   "box": [
+    2424,
+    1363,
+    2816,
+    1476
+   ],
+   "text": "2018"
+  },
+  {
+   "box": [
+    130,
+    1822,
+    2530,
+    1938
+   ],
+   "text": "He was a registered sex offender on all ten."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    610,
+    630,
+    1110
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    690,
+    610,
+    1190,
+    1110
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    1250,
+    610,
+    1750,
+    1110
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    1810,
+    610,
+    2310,
+    1110
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    2370,
+    610,
+    2870,
+    1110
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    130,
+    1170,
+    630,
+    1670
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    690,
+    1170,
+    1190,
+    1670
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    1250,
+    1170,
+    1750,
+    1670
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    1810,
+    1170,
+    2310,
+    1670
+   ],
+   "name": "a day"
+  },
+  {
+   "box": [
+    2370,
+    1170,
+    2870,
+    1670
+   ],
+   "name": "a day"
+  }
+ ],
+ "size": 1
+}
