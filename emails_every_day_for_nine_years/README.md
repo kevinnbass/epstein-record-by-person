@@ -22,7 +22,7 @@ The same email often stands in several files, and nobody can say how many differ
 
 A second program with its own way of reading the pages gives the same 3,554 days. On the median day of the run there are 34 different minutes with mail.
 
-**The thinnest days were read on the images of the pages.** 91 emails of the 18 thinnest days were read. All of them are personal messages, none is an automatic answer or a calendar notice. One of the 91 is a mail to him and not from him, and its day stands without it.
+**The thinnest days were read on the images of the pages.** An AI model (Claude) read 91 emails of the 18 thinnest days. All of them are personal messages, none is an automatic answer or a calendar notice. One of the 91 is a mail to him and not from him, and its day stands without it.
 
 ## Somebody answered
 

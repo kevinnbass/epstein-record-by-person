@@ -6,6 +6,6 @@
 - The agreement not to prosecute him did not mention work release. The Justice Department's report says that it "was silent on the issue". Prosecutors held that it meant confinement "twenty-four hours a day". His lawyers held that work release was part of confinement under Florida law and that the Sheriff's Office could grant it.
 - The state's record gives 10 AM to 10 PM, six days a week. The Palm Beach Daily News wrote on July 21, 2009 of 16 hours a day.
 - Times are put on one clock and then on Florida summer time, so a mail near midnight in winter can stand under the day before or after.
-- 60 emails drawn at random were read on the images of the pages. All 60 were mail from his account with a date inside the term, and none was junk mail with a false sender.
+- An AI model (Claude) read 60 emails, drawn at random, on the images of the pages. All 60 were mail from his account with a date inside the term, and none was junk mail with a false sender.
 - He was released on July 22, 2009. The count ends on July 21. Mail before work release is rare in universal time, so its floor of 32 is far below the 129 files.
 - Corrected on December 21, 2026: 2,030 and not 2,039, the first version took the hour of some emails from a quoted line.
