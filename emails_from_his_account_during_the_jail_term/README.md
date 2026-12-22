@@ -14,8 +14,8 @@ Jeffrey Epstein pleaded guilty on June 30, 2008 to solicitation of prostitution 
 | --- | ---: | ---: |
 | Before work release, July 1 to October 9, 2008 | 129 | 32 |
 | On work release, up to the prosecutors' letter of November 24, 2008 | 33 | 10 |
-| On work release, after the letter | 3,887 | 1,997 |
-| **The whole term** | **4,049** | **2,039** |
+| On work release, after the letter | 3,884 | 1,988 |
+| **The whole term** | **4,046** | **2,030** |
 
 **The floor.** The same email often stands in several files, with its time written under different clocks. So the floor counts only the files that print universal time (+0000), all mail of one minute as one. These files share one clock, and files in any other form are left out, so a copy under another clock cannot count twice. A second program with its own reader gives 2,031.
 

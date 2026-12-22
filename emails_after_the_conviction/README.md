@@ -16,20 +16,22 @@ The same email often stands in several files, and nobody can join all the copies
 | --- | ---: | ---: |
 | Every file, copies included | 1,083,695 | 99.39% |
 | Every file without automated mail and the mail of officials | 1,044,110 | 99.44% |
-| Copies joined on the minute and the subject or first words | 931,241 | 99.39% |
-| All mail of one minute counted as one | 612,548 | 99.28% |
-| Files in universal time alone, all mail of one minute as one | 339,889 | 99.17% |
+| Copies joined on the minute and the subject or first words | 922,595 | 99.39% |
+| All mail of one minute counted as one | 582,771 | 99.27% |
+| Files in universal time alone, all mail of one minute as one | 338,902 | 99.18% |
 | A third program: files in universal time alone | 339,843 | 99.22% |
 | A third program: files with a.m. or p.m. alone | 250,599 | 99.51% |
 | A third program: universal time, and what cannot be a copy of it at any whole hour up to 14 | 346,919 | 99.07% |
 
 The third program shares no code with the first and never joins two forms of time ([third_count.tsv](tables/third_count.tsv)).
 
-**Blacked-out names.** 197,180 files have the sender or the recipient blacked out, copies included. Counted as emails the floor is 54,051. An email counts only if the bar holds under every rule for joining files.
+**Blacked-out names.** 197,180 files have the sender or the recipient blacked out, copies included. Counted as emails the floor is 53,573. An email counts only if the bar holds under every rule for joining files.
 
 ## Corrected on December 21, 2026
 
 The first version of this page, published earlier the same evening, gave 988,727 and 959,565 emails and "at least 169,000" with a blacked-out name. These numbers are withdrawn. They counted copies twice, because the files write the time of one email in different forms, for example 19:00:31 +0000 and 7:01 PM. The share of 99 of 100 did not change.
+
+Later the same evening three rows of the table above and the floor of blacked-out names changed a little (931,241, 612,548, 339,889 and 54,051 before), because the program took the hour of some emails from a quoted line. `build/controls.py` now tests for this.
 
 **Why no total is given.** Copies stand under clocks that differ by whole hours, some without a zone. Depending on how they are joined the files hold between about 340,000 and 930,000 different emails. No number in between can be proven, so the page gives none, and nobody should cite one.
 

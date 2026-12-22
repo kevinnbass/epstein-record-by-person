@@ -8,6 +8,7 @@ No recipient, subject or document number is written to any table."""
 import argparse,duckdb,os,sys,tempfile
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from clock import clock
+from printed_time import time_sql
 p=argparse.ArgumentParser();p.add_argument('--data',required=True);p.add_argument('--out',default=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','tables'));a=p.parse_args()
 DATA=a.data.rstrip('/');OUT=a.out;TMP=tempfile.mkdtemp(prefix='epstein_mail_')
 c=duckdb.connect();c.sql("set memory_limit='3GB'");c.sql("set threads=3");c.sql("set preserve_insertion_order=false")
@@ -19,7 +20,7 @@ MO='(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*';DT=f"(?i)(\\b\\d{
 c.sql(f"""copy (with x as (select d.file_key,d.dataset,coalesce(case when r.all_pages_valid then nullif(r.full_text,'') end,d.full_text) tx,coalesce(r.all_pages_valid and nullif(r.full_text,'') is not null,false) rr from '{DATA}/documents/*.parquet' d left join (select file_key,all_pages_valid,full_text from '{DATA}/reread_documents/*.parquet') r using(file_key)),
 y as (select file_key,dataset,rr,left(tx,1600) s,regexp_matches(tx,'(?i)unsubscribe|view (this|it) (e-?mail|message|newsletter)?.{{0,12}}(in|with) (your|a) (web )?browser|manage (your )?(e-?mail )?preferences|you (are receiving|received) this (e-?mail|message|newsletter) because|to stop receiving') bulk,regexp_replace(lower(regexp_replace(left(tx,2600),'(?is)^.*?subject[ *]*:[^\\n]*','')),'[^a-z0-9]','','g') bd,regexp_matches(tx,'(?i)^\\s*BEGIN:VCALENDAR|(?im)^\\s*(invitation|updated invitation|canceled event|cancelled event|accepted|declined|tentative)\\s*:') cal from x where regexp_matches(left(tx,1600),'(?im)^[ >*]*from[ *]*:')),
 z as (select *,regexp_extract(s,'(?ims)^[ >*]*(?:sent|date)[ *]*:(.{{0,420}})',1) a from y)
-select file_key,dataset,rr,bulk,cal,{V('from')} f,{V('to')} o,{V('subject')} su,regexp_extract(a,'{DT}',1) d,regexp_extract(a,'(\\d{{1,2}}:\\d\\d(?::\\d\\d)?)',1) hm,upper(regexp_extract(a,'\\d{{1,2}}:\\d\\d(?::\\d\\d)?\\s*([AaPp])\\.?[Mm]',1)) ap,regexp_extract(a,'\\d{{1,2}}:\\d\\d(?::\\d\\d)?\\s*(?:[AaPp]\\.?[Mm]\\.?)?\\s*\\(?(?:UTC|GMT)?\\s*([+-]\\d\\d:?\\d\\d|Z\\b|UTC|GMT|E[SD]T)',1) tz,left(bd,30) b30,regexp_matches(s,'(?i)@[a-z.]*(usdoj|justice|fbi|bop|dhs|ice|nypd|flsd|uscourts)[a-z.]*\\.?(gov|org)?|\\(USANYS\\)|\\(USAFLS\\)|\\(FBI\\)|\\(OIG\\)|\\(BOP\\)|\\(OPR\\)|\\(USMS\\)|\\((CRM|ODAG|OLA|OIP|PAO)\\)') gov,regexp_matches(s,'(?im)^[ >*]*from[ *]*:') hf,regexp_matches(s,'(?im)^[ >*]*to[ *]*:') ho from z) to '{TMP}/headers.parquet' (format parquet)""")
+select file_key,dataset,rr,bulk,cal,{V('from')} f,{V('to')} o,{V('subject')} su,regexp_extract(a,'{DT}',1) d,{time_sql('a')},left(bd,30) b30,regexp_matches(s,'(?i)@[a-z.]*(usdoj|justice|fbi|bop|dhs|ice|nypd|flsd|uscourts)[a-z.]*\\.?(gov|org)?|\\(USANYS\\)|\\(USAFLS\\)|\\(FBI\\)|\\(OIG\\)|\\(BOP\\)|\\(OPR\\)|\\(USMS\\)|\\((CRM|ODAG|OLA|OIP|PAO)\\)') gov,regexp_matches(s,'(?im)^[ >*]*from[ *]*:') hf,regexp_matches(s,'(?im)^[ >*]*to[ *]*:') ho from z) to '{TMP}/headers.parquet' (format parquet)""")
 
 # 2. dates and flags
 MO="'janfebmaraprmayjunjulaugsepoctnovdec'"

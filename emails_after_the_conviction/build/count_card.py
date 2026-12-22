@@ -5,7 +5,7 @@ from words import fixed, need, rows, rule, text
 TABLES = ("by_day", "by_year", "counts", "gmail_address_by_month", "third_count", "by_dataset")
 PLEA = "2008-06-30"
 FILES = "every file"
-MORE_THAN, FLOOR = 50_000, 54_051                       # README.md, "Blacked-out names": its program is not part of this page
+MORE_THAN, FLOOR = 50_000, 53_573                       # README.md, "Blacked-out names": its program is not part of this page
 LAW = "No record shall be withheld, delayed, or redacted on the basis of embarrassment, reputational harm, or political sensitivity"
 
 
