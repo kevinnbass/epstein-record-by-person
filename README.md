@@ -6,7 +6,7 @@ This repository holds two kinds of entries: counts of the whole set of files, an
 
 ![Of every 100 dated emails in the Epstein files, 1 is dated up to June 30, 2008 and 99 after it](emails_after_the_conviction/CARD.png)
 
-- [99 of every 100 dated emails in the Epstein files were sent after he was convicted](emails_after_the_conviction/) · All the dated mail in the public text of the files, by day and by year, before and after Jeffrey Epstein's guilty plea of June 30, 2008. In at least 169,000 of the emails the name of the sender or the recipient is blacked out. "At least" here is the lowest of the ways of counting copies once. A bar does not say who is behind it, and the law allows bars that protect victims.
+- [99 of every 100 dated emails in the Epstein files were sent after he was convicted](emails_after_the_conviction/) · All the dated mail in the public text of the files, by day and by year, before and after Jeffrey Epstein's guilty plea of June 30, 2008. In at least 169,000 of the emails the name of the sender or the recipient is blacked out. "At least" here is the lowest of the ways of counting copies once. A bar does not say who is behind it, and the law allows bars that protect victims. **Correction in progress: the totals are too high because copies were counted twice. The share holds.**
 - [The Epstein files in one dataset](the_document_set/) · What the public dataset holds: documents for each data set, and how many were read again from the images of their pages.
 
 ## Person by person

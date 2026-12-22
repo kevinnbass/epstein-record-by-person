@@ -2,6 +2,8 @@
 
 ![The emails in the Epstein files by year, before and after June 30, 2008](CARD.png)
 
+**Correction in progress, Dec. 21, 2026.** Many emails stand in two data sets with the time written in two ways, and this count took those copies for separate emails. The totals on this page and on the card (988,727 emails, 5,679 before and 983,048 after, and 169,000 with a name blacked out) are too high. The share dated after June 30, 2008, about 99 of every 100, holds in every recount so far. Please do not cite the totals until this notice is gone.
+
 The public text dataset of the Epstein files holds about a million emails with a readable date. 99.4% of them are dated after June 30, 2008, the day Jeffrey Epstein pleaded guilty in a Florida court to solicitation of prostitution and to procuring a person under 18 for prostitution. In at least 169,000 of them the name of the sender or of the recipient is blacked out.
 
 - **The tables behind the card:** [every way of counting](tables/counts.tsv), [by year](tables/by_year.tsv), [by day](tables/by_day.tsv), [without the busiest days](tables/without_the_busiest_days.tsv), [by data set](tables/by_dataset.tsv), [his Gmail address by month](tables/gmail_address_by_month.tsv), [what was read](tables/documents_read.tsv) and [the numbers on this page](tables/summary.tsv).
