@@ -1,0 +1,31 @@
+{
+ "card": {
+  "title": [
+   "Start the Epstein files on New Year's Day,",
+   "and you'll still be reading in"
+  ],
+  "foot": [
+   "The twelve data sets of the Justice Department. The pace is ours."
+  ]
+ },
+ "picture": {
+  "kind": "months",
+  "table": "by_month",
+  "tables": [
+   "by_month"
+  ],
+  "state": "on_the_card",
+  "sum": "pages_read",
+  "filled": "filled",
+  "accent": "summer of 2042",
+  "open": "open",
+  "high": 3030,
+  "big": "the summer of 2042",
+  "beside": [
+   "2,731,789 pages.",
+   "One page a minute,",
+   "eight hours a day,",
+   "every single day."
+  ]
+ }
+}

@@ -1,0 +1,4 @@
+source_id	what	address	sha256
+S1	Justice Department, Epstein Library, DOJ Disclosures, the page with the twelve data sets, saved December 22, 2026	https://www.justice.gov/epstein/doj-disclosures	3e3f31fefbbcd780bc77e1a639c38c6cf5e6f7573f89d15bc8abf31169d9b35b
+S2	The two page lists in the download of each data set, VOL00001 to VOL00012, OPT and DAT	https://www.justice.gov/epstein/doj-disclosures	one hash for each list in tables/by_data_set.tsv
+S3	kabasshouse/epstein-data on Hugging Face, the Epstein files as text, version of December 19, 2026 (commit e47ceec37bb2bcb393a38d43d5887d71a5c8c461), used only for the stricter counts	https://huggingface.co/datasets/kabasshouse/epstein-data	
