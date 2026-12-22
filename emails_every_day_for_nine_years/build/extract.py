@@ -60,4 +60,4 @@ if __name__=='__main__':
     rows(c,a.data.rstrip('/'))
     with open(a.out+'/by_day.tsv','w') as o:o.write('\t'.join(COLS)+'\n'+''.join('\t'.join(map(str,r))+'\n' for r in table(c)))
     with open(a.out+'/other_rules.tsv','w') as o:o.write('a_day_counts_when\tlongest_run_days\tfrom\tto\tdays_without_mail_before_his_arrest\n'+''.join(n+'\t'+'\t'.join(map(str,r))+'\n' for n,r in rules(c)))
-    print('mails with his address',c.sql('select count(*),count(*) filter(his),count(*) filter(ans) from m').fetchone(),'table written')
+    print('mails with his address',c.sql('select count(*),count(*) filter(his),count(*) filter(ans) from m').fetchall()[0],'table written')

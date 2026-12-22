@@ -49,7 +49,7 @@ AG="count(*),sum(pre::int),sum(mid::int),sum(late::int),sum(rr::int)"
 def join(k,w='true'):return f"(select bool_or(pre) pre,bool_and(not pre) and bool_or(mid) mid,bool_and(not pre and not mid) late,bool_or(rr) rr,bool_or(sf) sf,bool_or(so) so,bool_or(vf) vf,bool_or(vo) vo,min(dt) dt from g where {w} group by {k})"
 A='tk,k';D='tk';R=[]
 def row(n,src):
-    r=c.sql(f"select {AG} from {src}").fetchone();R.append((n,*r[:4],f'{100-100*r[1]/r[0]:.2f}',f'{100*r[2]/(r[1]+r[2]):.2f}',*r[4:]))
+    r=c.sql(f"select {AG} from {src}").fetchall()[0];R.append((n,*r[:4],f'{100-100*r[1]/r[0]:.2f}',f'{100*r[2]/(r[1]+r[2]):.2f}',*r[4:]))
 row('every file','g');row('every file without automated mail','(select * from g where not auto_)');row('every file without automated mail and officials','(select * from g where not auto_ and not gov)')
 row('copies joined: same minute and subject, or first words where no subject is read',join(A));row('all mail of one minute counted as one, every form of time put on one clock',join(D));row('files in universal time alone, all mail of one minute counted as one',join(D,"tz in('+0000','+00:00','UTC','GMT','Z')"))
 row('only officials, files','(select * from g where gov)');row('only automated mail, files','(select * from g where auto_)')
@@ -65,11 +65,11 @@ out('by_dataset',['dataset','files','files_up_to_june_30_2008','name_blacked_out
 r=[]
 for k in(0,100,500,1000):
     x=[k]
-    for q in('g',JA,JD):x+=c.sql(f"with d as (select dt,count(*) n from {q} group by 1 order by 2 desc,1 limit {k}) select count(*),round(100-100.0*sum(pre::int)/count(*),2) from {q} where dt not in (select dt from d)").fetchone()
+    for q in('g',JA,JD):x+=c.sql(f"with d as (select dt,count(*) n from {q} group by 1 order by 2 desc,1 limit {k}) select count(*),round(100-100.0*sum(pre::int)/count(*),2) from {q} where dt not in (select dt from d)").fetchall()[0]
     r.append(x)
 out('without_the_busiest_days',['busiest_days_left_out','files','files_after_pct','copies_joined','copies_joined_after_pct','one_per_minute','one_per_minute_after_pct'],r)
 J="regexp_matches(f||' '||o,'(?i)jeevacation')"
 out('gmail_address_by_month',['month','files'],c.sql(f"select strftime(dt,'%Y-%m') m,count(*) from g where {J} and dt<'2010-01-01' group by 1 order by 1").fetchall())
-n=c.sql(f"select count(*),sum((d<>'')::int) from '{TMP}/headers.parquet'").fetchone();g=c.sql('select count(*) from g').fetchone()[0];t=c.sql(f"select (select count(*) from '{DATA}/documents/*.parquet'),(select count(*) from '{DATA}/reread_documents/*.parquet' where all_pages_valid)").fetchone()
+n=c.sql(f"select count(*),sum((d<>'')::int) from '{TMP}/headers.parquet'").fetchall()[0];g=c.sql('select count(*) from g').fetchall()[0][0];t=c.sql(f"select (select count(*) from '{DATA}/documents/*.parquet'),(select count(*) from '{DATA}/reread_documents/*.parquet' where all_pages_valid)").fetchall()[0]
 out('documents_read',['what','documents'],[('rows in the layer documents',t[0]),('rows in reread_documents with all pages valid',t[1]),('with a From line near the top',n[0]),('of these, with a readable date',g),('without a readable date',n[0]-n[1]),('with a date outside 1990 to 2026',n[1]-g)])
 print('tables written to',OUT,'| working file left in',TMP)

@@ -8,7 +8,7 @@ from whole_hours import possible_copy
 c=duckdb.connect()
 def run(rows):
     c.sql("create or replace table p(dt date,hh int,mi int,se int,ap varchar,tz varchar,sk varchar,b30 varchar,hm varchar)");c.executemany("insert into p values(?,?,?,?,?,?,?,?,?)",rows)
-    return c.sql(f"select count(distinct (tk,k)),count(distinct tk),count(distinct (dt,hm,sk)) from ({clock('p')})").fetchone()
+    return c.sql(f"select count(distinct (tk,k)),count(distinct tk),count(distinct (dt,hm,sk)) from ({clock('p')})").fetchall()[0]
 A=('2008-07-01',19,0,31,'','+0000','lunch','seeyouatone','19:00:31');ok=True
 for name,b,want in(
  ('19:00:31 +0000 and 7:01 PM, one email',('2008-07-01',7,1,None,'P','','lunch','seeyouatone','7:01'),(1,1)),
@@ -27,5 +27,5 @@ for name,t,want in(('a file with an unshifted clock, 19:00, can be the copy','19
     g=possible_copy(h(t),U)==want;ok&=g;print('right' if g else 'WRONG','whole hours:',name)
 from printed_time import time_sql
 for a,want in(('Sat, 13 Apr 2019 12:08:33 +0000\nyes\nOn Sat, Apr 13, 2019 at 7:47 AM wrote',('12:08:33','','+0000')),('Fri, 12 Apr 2019 09:47:23 +0000\nOn Apr 12, 2019 at 5:22 PM -0400',('09:47:23','','+0000')),('Friday, May 6, 2016 10:03 AM\nTo: x\nDate: Fri, 6 May 2016 09:58:01 -0400',('10:03','A','')),('Sun 8/19/2012 3:31:56 PM',('3:31:56','P','')),('June 9, 2009 7:42 AM EDT',('7:42','A','EDT'))):
-    r=c.execute(f"select {time_sql('a')} from (select ? a)",[a]).fetchone();g=r==want;ok&=g;print('right' if g else 'WRONG','printed time:',a.split(chr(10))[0],'with a quoted line below' if chr(10) in a else '','|',r)
+    r=c.execute(f"select {time_sql('a')} from (select ? a)",[a]).fetchall()[0];g=r==want;ok&=g;print('right' if g else 'WRONG','printed time:',a.split(chr(10))[0],'with a quoted line below' if chr(10) in a else '','|',r)
 print('controls: PASS' if ok else 'controls: FAIL');sys.exit(not ok)
