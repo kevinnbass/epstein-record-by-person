@@ -1,0 +1,250 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       2
+      ],
+      "cut": "CUT_EACH",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        97,
+        0,
+        1238,
+        39
+       ],
+       [
+        0,
+        39,
+        522,
+        77
+       ],
+       [
+        522,
+        39,
+        1033,
+        77
+       ]
+      ],
+      "says": "Each Trustee acting hereunder shall be entitled to annual compensation for services performed hereunder in the amount of Two Hundred Fifty Thousand Dollars",
+      "source": ""
+     },
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_YEAR",
+      "ground": null,
+      "marks": [
+       [
+        1040,
+        1,
+        1238,
+        37
+       ],
+       [
+        4,
+        39,
+        73,
+        73
+       ]
+      ],
+      "pieces": [
+       [
+        1036,
+        0,
+        1242,
+        38
+       ],
+       [
+        0,
+        38,
+        76,
+        74
+       ]
+      ],
+      "says": "($250,000) per year,",
+      "source": ""
+     }
+    ],
+    "label": "What the trust says about its trustees",
+    "own": {
+     "CUT_EACH": 2.3,
+     "CUT_YEAR": 5.0
+    },
+    "scale": 9,
+    "size": 88,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_SIGNED",
+      "ground": null,
+      "marks": [
+       [
+        12,
+        334,
+        998,
+        422
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        1006,
+        428
+       ]
+      ],
+      "says": "Jeffrey E. Epstein, Grantor Date 5/8/18 Darren K. Indyke, Trustee Date 5/8/18 Richard D. Kahn, Trustee Date 5/8/18 Kathryn H. Ruemmler, Trustee Date 5/21/18",
+      "source": ""
+     }
+    ],
+    "label": "Signed by Epstein and three trustees, May 2018",
+    "own": {
+     "CUT_SIGNED": 2.6
+    },
+    "scale": 9,
+    "size": 88,
+    "then": []
+   }
+  ],
+  "foot": [
+   "The trust held $100 when it was signed. Epstein revoked it in January 2019.",
+   "Nothing in the files shows that she was ever paid for it."
+  ],
+  "foot_size": 72,
+  "high": 3300,
+  "kind": "papers",
+  "title": [
+   "Obama’s former White House counsel",
+   "signed Epstein’s 2018 trust as a trustee"
+  ],
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2558,
+    231
+   ],
+   "text": "Obama’s former White House counsel"
+  },
+  {
+   "box": [
+    130,
+    265,
+    2647,
+    399
+   ],
+   "text": "signed Epstein’s 2018 trust as a trustee"
+  },
+  {
+   "box": [
+    130,
+    3118,
+    1820,
+    3185
+   ],
+   "text": "Nothing in the files shows that she was ever paid for it."
+  },
+  {
+   "box": [
+    130,
+    3017,
+    2471,
+    3092
+   ],
+   "text": "The trust held $100 when it was signed. Epstein revoked it in January 2019."
+  },
+  {
+   "box": [
+    130,
+    575,
+    1655,
+    659
+   ],
+   "text": "What the trust says about its trustees"
+  },
+  {
+   "box": [
+    130,
+    1513,
+    2053,
+    1598
+   ],
+   "text": "Signed by Epstein and three trustees, May 2018"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    697,
+    2821,
+    826
+   ],
+   "name": "CUT_EACH"
+  },
+  {
+   "box": [
+    130,
+    849,
+    1398,
+    975
+   ],
+   "name": "CUT_EACH"
+  },
+  {
+   "box": [
+    1421,
+    849,
+    2663,
+    975
+   ],
+   "name": "CUT_EACH"
+  },
+  {
+   "box": [
+    130,
+    998,
+    1227,
+    1227
+   ],
+   "name": "CUT_YEAR"
+  },
+  {
+   "box": [
+    1250,
+    1003,
+    1697,
+    1222
+   ],
+   "name": "CUT_YEAR"
+  },
+  {
+   "box": [
+    130,
+    1635,
+    2813,
+    2787
+   ],
+   "name": "CUT_SIGNED"
+  }
+ ],
+ "size": 1
+}

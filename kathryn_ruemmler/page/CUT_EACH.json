@@ -1,0 +1,46 @@
+{
+ "sha256": "e4f46b62f41706e317d840cd58b9f51e1a7ef9ebd1807fff99d61eef77dfe6a5",
+ "document": "The Epstein files, EFTA01266457, page 18 (stamped EFTA01266474), the Jeffrey E. Epstein 2018 Trust, section 6.2",
+ "box": [
+  223,
+  361,
+  1461,
+  438
+ ],
+ "page": 18,
+ "words": "Each Trustee acting hereunder shall be entitled to annual compensation for services performed hereunder in the amount of Two Hundred Fifty Thousand Dollars",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "8d99329cdfca8a1df3908b29adecf4c8f4d01de45b896abf6183773827a4621c",
+ "picture_sha256": "5948a02566d03d3c154c7dbbb01aac20237d9c69aff1cc9ac90df35dabc3eada",
+ "how": "The page is a picture, 1700 by 2250 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   97,
+   0,
+   1238,
+   39
+  ],
+  [
+   0,
+   39,
+   522,
+   77
+  ],
+  [
+   522,
+   39,
+   1033,
+   77
+  ]
+ ],
+ "row_words": [
+  "Each Trustee acting hereunder shall be entitled to annual compensation for services",
+  "performed hereunder in the amount of",
+  "Two Hundred Fifty Thousand Dollars"
+ ],
+ "beside": [
+  2
+ ]
+}

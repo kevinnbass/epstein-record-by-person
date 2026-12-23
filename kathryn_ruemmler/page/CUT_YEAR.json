@@ -1,0 +1,52 @@
+{
+ "sha256": "71b8b6716dd8b6bc55f516d66864efdaa38350752bb31adf14ecb15470665bb7",
+ "document": "The Epstein files, EFTA01266457, page 18 (stamped EFTA01266474), the Jeffrey E. Epstein 2018 Trust, section 6.2",
+ "box": [
+  221,
+  400,
+  1463,
+  474
+ ],
+ "page": 18,
+ "words": "($250,000) per year,",
+ "marked_words": "($250,000) per year,",
+ "marks": [
+  [
+   1040,
+   1,
+   1238,
+   37
+  ],
+  [
+   4,
+   39,
+   73,
+   73
+  ]
+ ],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "8d99329cdfca8a1df3908b29adecf4c8f4d01de45b896abf6183773827a4621c",
+ "picture_sha256": "5948a02566d03d3c154c7dbbb01aac20237d9c69aff1cc9ac90df35dabc3eada",
+ "how": "The page is a picture, 1700 by 2250 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   1036,
+   0,
+   1242,
+   38
+  ],
+  [
+   0,
+   38,
+   76,
+   74
+  ]
+ ],
+ "row_words": [
+  "($250,000) per",
+  "year,"
+ ],
+ "beside": [
+  1
+ ]
+}

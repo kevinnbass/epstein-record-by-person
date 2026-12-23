@@ -1,0 +1,36 @@
+{
+ "sha256": "6f9492f5cac10e81e59b6c2d852db7332335224bd7345e8920ea90f1bffd695e",
+ "document": "The Epstein files, EFTA02676404, page 1, a message of December 31, 2015",
+ "box": [
+  96,
+  412,
+  1414,
+  451
+ ],
+ "page": 1,
+ "words": "In the Swiss Air first class lounge drinking good red wine (only one glass!) and am thinking of you and am",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "287cb3f498223053f4d64163abd3d2ffd4b9d60b3c9a905cd69272aa368e3056",
+ "picture_sha256": "fc2e340ef88d49006fe664036b7c83cdfc8b9f1f126be19a0b4355020752d4c9",
+ "how": "The page is a picture, 1700 by 2286 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown. The scan prints an equals sign after 'glass!)'.",
+ "rows": [
+  [
+   0,
+   0,
+   702,
+   39
+  ],
+  [
+   702,
+   0,
+   1318,
+   39
+  ]
+ ],
+ "row_words": [
+  "In the Swiss Air first class lounge drinking good red wine",
+  "(only one glass!) and am thinking of you and am"
+ ]
+}

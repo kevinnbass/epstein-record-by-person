@@ -1,0 +1,62 @@
+{
+ "card": {
+  "title": [
+   "Obama's former White House counsel",
+   "signed Epstein's 2018 trust as a trustee"
+  ],
+  "foot": [
+   "The trust held $100 when it was signed. Epstein revoked it in January 2019.",
+   "Nothing in the files shows that she was ever paid for it."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations"
+  ],
+  "words": "words",
+  "high": 3300,
+  "row_of": {
+   "CUT_EACH": [
+    "quotations",
+    "Q03"
+   ],
+   "CUT_YEAR": [
+    "quotations",
+    "Q03"
+   ],
+   "CUT_SIGNED": [
+    "quotations",
+    "Q04"
+   ]
+  },
+  "blocks": [
+   {
+    "label": "What the trust says about its trustees",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_EACH": 2.3,
+     "CUT_YEAR": 5.0
+    },
+    "cuts": [
+     "CUT_EACH",
+     "CUT_YEAR"
+    ]
+   },
+   {
+    "label": "Signed by Epstein and three trustees, May 2018",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_SIGNED": 2.6
+    },
+    "cuts": [
+     "CUT_SIGNED"
+    ]
+   }
+  ]
+ }
+}

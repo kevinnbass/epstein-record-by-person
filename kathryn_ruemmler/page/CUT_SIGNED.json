@@ -1,0 +1,36 @@
+{
+ "sha256": "b8d3c6411bc1d6d321e7fbd034d9bf4fa48c08f5d783e76b86289723f98f6df0",
+ "document": "The Epstein files, EFTA01266457, page 27 (stamped EFTA01266483), the Jeffrey E. Epstein 2018 Trust, the four signature lines",
+ "box": [
+  200,
+  92,
+  1206,
+  520
+ ],
+ "page": 27,
+ "words": "Jeffrey E. Epstein, Grantor Date 5/8/18 Darren K. Indyke, Trustee Date 5/8/18 Richard D. Kahn, Trustee Date 5/8/18 Kathryn H. Ruemmler, Trustee Date 5/21/18",
+ "marked_words": "Kathryn H. Ruemmler, Trustee Date 5/21/18",
+ "marks": [
+  [
+   12,
+   334,
+   998,
+   422
+  ]
+ ],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "8d99329cdfca8a1df3908b29adecf4c8f4d01de45b896abf6183773827a4621c",
+ "picture_sha256": "725165725559ca3f7898712bc673fdd67b5f32fa958279b386da56eea1dd843e",
+ "how": "The page is a picture, 1700 by 2250 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   0,
+   0,
+   1006,
+   428
+  ]
+ ],
+ "row_words": [
+  "Jeffrey E. Epstein, Grantor Date 5/8/18 Darren K. Indyke, Trustee Date 5/8/18 Richard D. Kahn, Trustee Date 5/8/18 Kathryn H. Ruemmler, Trustee Date 5/21/18"
+ ]
+}

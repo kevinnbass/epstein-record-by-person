@@ -1,0 +1,29 @@
+{
+ "sha256": "8ae4dd44e519ab75279bfd0c5ebc61ccfa4b73c20589899d6e416d79dffff9b7",
+ "document": "House Oversight Committee, transcribed interview of Kathryn Ruemmler, July 15, 2026, page 57",
+ "box": [
+  2310,
+  1897,
+  6477,
+  2090
+ ],
+ "pad": 58,
+ "page": 57,
+ "words": "I knew him professionally, and I was friendly with him in that context.",
+ "marked_words": "",
+ "marks": [],
+ "rows": [
+  [
+   23,
+   58,
+   4145,
+   251
+  ]
+ ],
+ "row_words": [
+  "I knew him professionally, and I was friendly with him in that context."
+ ],
+ "address": "https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf",
+ "page_sha256": "8f095889a791c6e3f420f349160c0ea95f23074de21e1d0c2cf7dfd167a8cba7",
+ "how": "Whole words of page 57, rendered from the PDF at 864 dots an inch, with blank paper above and below, nothing set anew."
+}

@@ -1,0 +1,52 @@
+{
+ "sha256": "f88f7076e9c7b2cde616bafc5a9527736986166b12f97857533efa35a5fb319d",
+ "document": "The Epstein files, EFTA02676404, page 1, a message of December 31, 2015",
+ "box": [
+  92,
+  412,
+  1514,
+  489
+ ],
+ "page": 1,
+ "words": "so very grateful for your friendship.",
+ "marked_words": "so very grateful for your friendship.",
+ "marks": [
+  [
+   1324,
+   2,
+   1418,
+   37
+  ],
+  [
+   5,
+   40,
+   354,
+   75
+  ]
+ ],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "287cb3f498223053f4d64163abd3d2ffd4b9d60b3c9a905cd69272aa368e3056",
+ "picture_sha256": "fc2e340ef88d49006fe664036b7c83cdfc8b9f1f126be19a0b4355020752d4c9",
+ "how": "The page is a picture, 1700 by 2286 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   1322,
+   0,
+   1422,
+   39
+  ],
+  [
+   0,
+   39,
+   362,
+   77
+  ]
+ ],
+ "row_words": [
+  "so very",
+  "grateful for your friendship."
+ ],
+ "beside": [
+  1
+ ]
+}

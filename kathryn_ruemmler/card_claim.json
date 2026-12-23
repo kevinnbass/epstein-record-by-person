@@ -1,0 +1,343 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_KNEW",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        23,
+        58,
+        4145,
+        251
+       ]
+      ],
+      "says": "I knew him professionally, and I was friendly with him in that context.",
+      "source": ""
+     },
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_SOCIAL",
+      "ground": null,
+      "marks": [
+       [
+        1145,
+        365,
+        2741,
+        569
+       ]
+      ],
+      "pieces": [
+       [
+        5966,
+        58,
+        6234,
+        251
+       ],
+       [
+        445,
+        369,
+        2758,
+        562
+       ]
+      ],
+      "says": "We were not -- we were not social friends.",
+      "source": ""
+     }
+    ],
+    "label": "She told the House, July 2026",
+    "own": {
+     "CUT_KNEW": 0.62,
+     "CUT_SOCIAL": 1.0
+    },
+    "scale": 9,
+    "size": 88,
+    "then": []
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_LOUNGE",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        702,
+        39
+       ],
+       [
+        702,
+        0,
+        1318,
+        39
+       ]
+      ],
+      "says": "In the Swiss Air first class lounge drinking good red wine (only one glass!) and am thinking of you and am",
+      "source": ""
+     },
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_FRIEND",
+      "ground": null,
+      "marks": [
+       [
+        1324,
+        2,
+        1418,
+        37
+       ],
+       [
+        5,
+        40,
+        354,
+        75
+       ]
+      ],
+      "pieces": [
+       [
+        1322,
+        0,
+        1422,
+        39
+       ],
+       [
+        0,
+        39,
+        362,
+        77
+       ]
+      ],
+      "says": "so very grateful for your friendship.",
+      "source": ""
+     }
+    ],
+    "label": "She wrote to him, December 2015",
+    "own": {
+     "CUT_FRIEND": 5.4,
+     "CUT_LOUNGE": 2.35
+    },
+    "scale": 9,
+    "size": 88,
+    "then": []
+   }
+  ],
+  "foot": [
+   "She said that they had a client in common. The messages are from",
+   "July 2014 to June 2019, in the public Epstein files."
+  ],
+  "foot_size": 72,
+  "high": 3000,
+  "kind": "papers",
+  "title": [
+   "Kathryn Ruemmler, Obama’s former",
+   "White House counsel, and Epstein"
+  ],
+  "two": [
+   {
+    "after": "messages between them",
+    "before": "At least",
+    "number": "5,268"
+   },
+   {
+    "after": "different days",
+    "before": "on",
+    "number": "1,258"
+   }
+  ],
+  "two_size": 330,
+  "under": ""
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2424,
+    258
+   ],
+   "text": "Kathryn Ruemmler, Obama’s former"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2322,
+    424
+   ],
+   "text": "White House counsel, and Epstein"
+  },
+  {
+   "box": [
+    130,
+    2817,
+    1676,
+    2885
+   ],
+   "text": "July 2014 to June 2019, in the public Epstein files."
+  },
+  {
+   "box": [
+    130,
+    2723,
+    2205,
+    2791
+   ],
+   "text": "She said that they had a client in common. The messages are from"
+  },
+  {
+   "box": [
+    130,
+    520,
+    389,
+    579
+   ],
+   "text": "At least"
+  },
+  {
+   "box": [
+    126,
+    613,
+    1074,
+    914
+   ],
+   "text": "5,268"
+  },
+  {
+   "box": [
+    130,
+    921,
+    1152,
+    1005
+   ],
+   "text": "messages between them"
+  },
+  {
+   "box": [
+    1922,
+    536,
+    2010,
+    579
+   ],
+   "text": "on"
+  },
+  {
+   "box": [
+    1918,
+    615,
+    2866,
+    914
+   ],
+   "text": "1,258"
+  },
+  {
+   "box": [
+    1922,
+    920,
+    2483,
+    1004
+   ],
+   "text": "different days"
+  },
+  {
+   "box": [
+    130,
+    1116,
+    1342,
+    1200
+   ],
+   "text": "She told the House, July 2026"
+  },
+  {
+   "box": [
+    130,
+    1854,
+    1491,
+    1934
+   ],
+   "text": "She wrote to him, December 2015"
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    1238,
+    2753,
+    1397
+   ],
+   "name": "CUT_KNEW"
+  },
+  {
+   "box": [
+    130,
+    1420,
+    465,
+    1652
+   ],
+   "name": "CUT_SOCIAL"
+  },
+  {
+   "box": [
+    488,
+    1420,
+    2868,
+    1652
+   ],
+   "name": "CUT_SOCIAL"
+  },
+  {
+   "box": [
+    130,
+    1976,
+    1847,
+    2107
+   ],
+   "name": "CUT_LOUNGE"
+  },
+  {
+   "box": [
+    130,
+    2130,
+    1645,
+    2261
+   ],
+   "name": "CUT_LOUNGE"
+  },
+  {
+   "box": [
+    130,
+    2284,
+    737,
+    2534
+   ],
+   "name": "CUT_FRIEND"
+  },
+  {
+   "box": [
+    760,
+    2287,
+    2782,
+    2531
+   ],
+   "name": "CUT_FRIEND"
+  }
+ ],
+ "size": 1
+}

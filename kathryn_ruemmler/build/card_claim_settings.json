@@ -1,0 +1,83 @@
+{
+ "card": {
+  "title": [
+   "Kathryn Ruemmler, Obama's former",
+   "White House counsel, and Epstein"
+  ],
+  "foot": [
+   "She said that they had a client in common. The messages are from",
+   "July 2014 to June 2019, in the public Epstein files."
+  ],
+  "foot_size": 72
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "messages_with_epstein"
+  ],
+  "words": "words",
+  "high": 3000,
+  "row_of": {
+   "CUT_KNEW": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_SOCIAL": [
+    "quotations",
+    "Q01"
+   ],
+   "CUT_LOUNGE": [
+    "quotations",
+    "Q02"
+   ],
+   "CUT_FRIEND": [
+    "quotations",
+    "Q02"
+   ]
+  },
+  "two": {
+   "table": "messages_with_epstein",
+   "day": "message_day",
+   "said": [
+    [
+     "At least",
+     "messages between them"
+    ],
+    [
+     "on",
+     "different days"
+    ]
+   ]
+  },
+  "blocks": [
+   {
+    "label": "She told the House, July 2026",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_KNEW": 0.62,
+     "CUT_SOCIAL": 1.0
+    },
+    "cuts": [
+     "CUT_KNEW",
+     "CUT_SOCIAL"
+    ]
+   },
+   {
+    "label": "She wrote to him, December 2015",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_LOUNGE": 2.35,
+     "CUT_FRIEND": 5.4
+    },
+    "cuts": [
+     "CUT_LOUNGE",
+     "CUT_FRIEND"
+    ]
+   }
+  ]
+ }
+}
