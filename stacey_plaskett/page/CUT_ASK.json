@@ -1,0 +1,39 @@
+{
+ "sha256": "d085b1c6e5417b37fc4a316797aa11b2e4be23a930c8530b4fa64ea1c35c7293",
+ "document": "The Epstein files, EFTA00992152, page 1, the emails of June 19, 2014",
+ "box": [
+  146,
+  1391,
+  1545,
+  1483
+ ],
+ "page": 1,
+ "words": "Do you think any of your friends would give to her campaign?",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "59d2e40df370f466fef040c77edc93888642004a98fae079f70248b6d03448be",
+ "how": "The page is a picture, 1700 by 2250 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   1274,
+   0,
+   1399,
+   45
+  ],
+  [
+   0,
+   46,
+   936,
+   92
+  ]
+ ],
+ "row_words": [
+  "Do you",
+  "think any of your friends would give to her campaign?"
+ ],
+ "picture_sha256": "117802a0c126eed5ebd6646d67d9971bf85e5f5e66f30f15657a830640b3740b",
+ "beside": [
+  1
+ ]
+}

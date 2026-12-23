@@ -1,0 +1,263 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_THANKS",
+      "ground": null,
+      "marks": [
+       [
+        3,
+        3,
+        451,
+        36
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        454,
+        38
+       ],
+       [
+        454,
+        0,
+        878,
+        38
+       ],
+       [
+        878,
+        0,
+        1178,
+        38
+       ]
+      ],
+      "says": "Thanks again to you, Darren & Rich agreeing to contribute $5400 each to Stacey’s campaign : )",
+      "source": "",
+      "who": "From the lawyer who had introduced Plaskett to him"
+     }
+    ],
+    "gifts": [],
+    "label": "Email to Epstein, July 25, 2016",
+    "own": {},
+    "scale": 6.1,
+    "size": 88,
+    "then": [],
+    "total": "",
+    "under": ""
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [],
+    "gifts": [
+     [
+      "$5,400",
+      "Epstein himself"
+     ],
+     [
+      "$5,400",
+      "Darren, his lawyer"
+     ],
+     [
+      "$5,400",
+      "Rich, his accountant"
+     ]
+    ],
+    "label": "Within two weeks the campaign had all three gifts",
+    "own": {},
+    "scale": 1,
+    "size": 88,
+    "then": [],
+    "total": "All three are dated August 4, 2016 in the campaign’s own report.",
+    "under": ""
+   }
+  ],
+  "foot": [
+   "A lawyer for Darren and Rich told the press in June 2023",
+   "that the two were not paid back for their donations."
+  ],
+  "foot_size": 72,
+  "high": 2900,
+  "kind": "papers",
+  "title": [
+   "Epstein got the thank-you note",
+   "for three gifts to Stacey Plaskett"
+  ],
+  "under": "She is the next governor of the Virgin Islands."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2119,
+    258
+   ],
+   "text": "Epstein got the thank-you note"
+  },
+  {
+   "box": [
+    130,
+    292,
+    2202,
+    425
+   ],
+   "text": "for three gifts to Stacey Plaskett"
+  },
+  {
+   "box": [
+    130,
+    473,
+    2158,
+    572
+   ],
+   "text": "She is the next governor of the Virgin Islands."
+  },
+  {
+   "box": [
+    130,
+    2718,
+    1716,
+    2785
+   ],
+   "text": "that the two were not paid back for their donations."
+  },
+  {
+   "box": [
+    130,
+    2624,
+    1893,
+    2692
+   ],
+   "text": "A lawyer for Darren and Rich told the press in June 2023"
+  },
+  {
+   "box": [
+    130,
+    660,
+    1349,
+    744
+   ],
+   "text": "Email to Epstein, July 25, 2016"
+  },
+  {
+   "box": [
+    134,
+    802,
+    1616,
+    864
+   ],
+   "text": "From the lawyer who had introduced Plaskett to him"
+  },
+  {
+   "box": [
+    130,
+    1890,
+    2146,
+    1975
+   ],
+   "text": "Within two weeks the campaign had all three gifts"
+  },
+  {
+   "box": [
+    130,
+    2027,
+    765,
+    2206
+   ],
+   "text": "$5,400"
+  },
+  {
+   "box": [
+    136,
+    2239,
+    689,
+    2317
+   ],
+   "text": "Epstein himself"
+  },
+  {
+   "box": [
+    1043,
+    2027,
+    1678,
+    2206
+   ],
+   "text": "$5,400"
+  },
+  {
+   "box": [
+    1049,
+    2239,
+    1696,
+    2317
+   ],
+   "text": "Darren, his lawyer"
+  },
+  {
+   "box": [
+    1957,
+    2027,
+    2592,
+    2206
+   ],
+   "text": "$5,400"
+  },
+  {
+   "box": [
+    1963,
+    2239,
+    2699,
+    2311
+   ],
+   "text": "Rich, his accountant"
+  },
+  {
+   "box": [
+    136,
+    2368,
+    2233,
+    2440
+   ],
+   "text": "All three are dated August 4, 2016 in the campaign’s own report."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    878,
+    2869,
+    1141
+   ],
+   "name": "CUT_THANKS"
+  },
+  {
+   "box": [
+    130,
+    1164,
+    2692,
+    1427
+   ],
+   "name": "CUT_THANKS"
+  },
+  {
+   "box": [
+    130,
+    1450,
+    1963,
+    1713
+   ],
+   "name": "CUT_THANKS"
+  }
+ ],
+ "size": 1
+}

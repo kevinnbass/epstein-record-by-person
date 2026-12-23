@@ -1,0 +1,139 @@
+{
+ "card": {
+  "title": [
+   "Who would give to Stacey Plaskett?",
+   "Epstein named four. All four gave."
+  ],
+  "foot": [
+   "The Federal Election Commission fined the campaign twice, for this late report",
+   "and for missing notices. Both cases are about other donors, too."
+  ],
+  "foot_size": 72,
+  "under": "She is the next governor of the Virgin Islands."
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "gifts",
+   "late_report"
+  ],
+  "words": "words",
+  "high": 3740,
+  "row_of": {
+   "CUT_ASK": [
+    "quotations",
+    "Q04"
+   ],
+   "CUT_NAMES": [
+    "quotations",
+    "Q05"
+   ],
+   "CUT_SHOULD": [
+    "quotations",
+    "Q06"
+   ],
+   "CUT_YES": [
+    "quotations",
+    "Q07"
+   ],
+   "CUT_PRE": [
+    "quotations",
+    "Q20"
+   ],
+   "CUT_DAY": [
+    "quotations",
+    "Q20"
+   ],
+   "CUT_SIGNED": [
+    "quotations",
+    "Q21"
+   ]
+  },
+  "blocks": [
+   {
+    "label": "Emails of June 19, 2014, when she ran for Congress",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_ASK": 2.42,
+     "CUT_NAMES": 4.9,
+     "CUT_SHOULD": 2.8,
+     "CUT_YES": 4.3
+    },
+    "cuts": [
+     "CUT_ASK",
+     "CUT_NAMES",
+     "CUT_SHOULD",
+     "CUT_YES"
+    ],
+    "beside": [
+     "CUT_YES"
+    ],
+    "who": {
+     "CUT_ASK": "11:55 AM, Epstein's office manager",
+     "CUT_NAMES": "12:44 PM, Epstein",
+     "CUT_SHOULD": "1:05 PM, the office manager",
+     "CUT_YES": "1:05 PM, Epstein"
+    }
+   },
+   {
+    "label": "Within four weeks all four had given the limit",
+    "size": 88,
+    "scale": 1,
+    "cuts": [],
+    "gifts": {
+     "table": "gifts",
+     "by": "for",
+     "is": "the campaign of 2014",
+     "since": [
+      "quotations",
+      "Q01",
+      "place"
+     ],
+     "usd": "usd",
+     "day": "day",
+     "when": "when",
+     "who": "giver",
+     "other": "Jeffrey Epstein",
+     "total": "By {day} the four had given {all}, and Epstein himself {one}."
+    }
+   },
+   {
+    "label": "The report with the first three came ten days after the primary",
+    "size": 88,
+    "scale": 9,
+    "scales": {
+     "CUT_PRE": 1.06,
+     "CUT_DAY": 0.8,
+     "CUT_SIGNED": 0.8
+    },
+    "cuts": [
+     "CUT_PRE",
+     "CUT_DAY",
+     "CUT_SIGNED"
+    ],
+    "beside": [
+     "CUT_SIGNED"
+    ],
+    "part": {
+     "table": "late_report",
+     "by": "line",
+     "usd": "usd",
+     "of": "The three together",
+     "all": "All contributions",
+     "words": "Two of every three dollars in it came from those three."
+    },
+    "apart": {
+     "cuts": [
+      "CUT_DAY",
+      "CUT_SIGNED"
+     ],
+     "days": 10,
+     "word": "ten"
+    }
+   }
+  ]
+ }
+}

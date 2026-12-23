@@ -1,0 +1,35 @@
+{
+ "sha256": "fc464c23495d51ed76721a4284b618dab6a9d63845afeffb47130ce26aeb8a97",
+ "document": "Virgin Islands for Plaskett, FEC Form 3, filed August 12, 2014, page 1",
+ "box": [
+  4687,
+  7961,
+  6086,
+  8306
+ ],
+ "page": 1,
+ "words": "Date 08 / 12",
+ "marked_words": "08 / 12",
+ "marks": [
+  [
+   449,
+   24,
+   1378,
+   312
+  ]
+ ],
+ "address": "https://docquery.fec.gov/pdf/190/14950010190/14950010190.pdf",
+ "page_sha256": "fb057b82ebfa48b8f6d8a18fd31160bf7c359d780daf2634837259fc87f75e01",
+ "how": "Whole words of page 1, rendered from the PDF at 864 dots an inch, nothing set anew. White where the form has other words that are not shown.",
+ "rows": [
+  [
+   0,
+   0,
+   1399,
+   345
+  ]
+ ],
+ "row_words": [
+  "Date 08 / 12"
+ ]
+}

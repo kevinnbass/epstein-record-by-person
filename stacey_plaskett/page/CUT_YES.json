@@ -1,0 +1,36 @@
+{
+ "sha256": "2bca88beec35215c686fba9760e6e6d925f2de7ecdf2f05e418592a5bbf83403",
+ "document": "The Epstein files, EFTA00992152, page 1, the emails of June 19, 2014",
+ "box": [
+  86,
+  381,
+  394,
+  424
+ ],
+ "page": 1,
+ "words": "yes each individulally",
+ "marked_words": "yes each individulally",
+ "marks": [
+  [
+   4,
+   3,
+   304,
+   40
+  ]
+ ],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "59d2e40df370f466fef040c77edc93888642004a98fae079f70248b6d03448be",
+ "how": "The page is a picture, 1700 by 2250 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   0,
+   0,
+   308,
+   43
+  ]
+ ],
+ "row_words": [
+  "yes each individulally"
+ ],
+ "picture_sha256": "117802a0c126eed5ebd6646d67d9971bf85e5f5e66f30f15657a830640b3740b"
+}

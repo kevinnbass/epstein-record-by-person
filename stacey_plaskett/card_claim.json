@@ -1,0 +1,529 @@
+{
+ "card": {
+  "blocks": [
+   {
+    "bare": false,
+    "beside": [
+     "CUT_YES"
+    ],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [
+       1
+      ],
+      "cut": "CUT_ASK",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        1274,
+        0,
+        1399,
+        45
+       ],
+       [
+        0,
+        46,
+        936,
+        92
+       ]
+      ],
+      "says": "Do you think any of your friends would give to her campaign?",
+      "source": "",
+      "who": "11:55 AM, Epstein’s office manager"
+     },
+     {
+      "beside": [],
+      "cut": "CUT_NAMES",
+      "ground": null,
+      "marks": [
+       [
+        122,
+        2,
+        434,
+        36
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        541,
+        39
+       ]
+      ],
+      "says": "im sure darren rich bella ana wiould",
+      "source": "",
+      "who": "12:44 PM, Epstein"
+     },
+     {
+      "beside": [],
+      "cut": "CUT_SHOULD",
+      "ground": null,
+      "marks": [],
+      "pieces": [
+       [
+        0,
+        0,
+        414,
+        45
+       ]
+      ],
+      "says": "Ok, should I ask them?",
+      "source": "",
+      "who": "1:05 PM, the office manager"
+     },
+     {
+      "beside": [],
+      "cut": "CUT_YES",
+      "ground": null,
+      "marks": [
+       [
+        4,
+        3,
+        304,
+        40
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        308,
+        43
+       ]
+      ],
+      "says": "yes each individulally",
+      "source": "",
+      "who": "1:05 PM, Epstein"
+     }
+    ],
+    "gifts": [],
+    "label": "Emails of June 19, 2014, when she ran for Congress",
+    "own": {
+     "CUT_ASK": 2.42,
+     "CUT_NAMES": 4.9,
+     "CUT_SHOULD": 2.8,
+     "CUT_YES": 4.3
+    },
+    "scale": 9,
+    "size": 88,
+    "then": [],
+    "total": "",
+    "under": ""
+   },
+   {
+    "bare": false,
+    "beside": [],
+    "big": "",
+    "cuts": [],
+    "gifts": [
+     [
+      "$2,600",
+      "July 3"
+     ],
+     [
+      "$2,600",
+      "July 3"
+     ],
+     [
+      "$2,600",
+      "July 9"
+     ],
+     [
+      "$2,600",
+      "by July 15"
+     ]
+    ],
+    "label": "Within four weeks all four had given the limit",
+    "own": {},
+    "scale": 1,
+    "size": 88,
+    "then": [],
+    "total": "By July 2018 the four had given $26,600, and Epstein himself $8,100.",
+    "under": ""
+   },
+   {
+    "bare": false,
+    "beside": [
+     "CUT_SIGNED"
+    ],
+    "big": "",
+    "cuts": [
+     {
+      "beside": [],
+      "cut": "CUT_PRE",
+      "ground": null,
+      "marks": [
+       [
+        391,
+        16,
+        1042,
+        148
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        1800,
+        168
+       ]
+      ],
+      "says": "12-Day PRE-Election Report for the:",
+      "source": "",
+      "who": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_DAY",
+      "ground": null,
+      "marks": [
+       [
+        802,
+        24,
+        1730,
+        312
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        1752,
+        346
+       ]
+      ],
+      "says": "Election on 08 / 02",
+      "source": "",
+      "who": ""
+     },
+     {
+      "beside": [],
+      "cut": "CUT_SIGNED",
+      "ground": null,
+      "marks": [
+       [
+        449,
+        24,
+        1378,
+        312
+       ]
+      ],
+      "pieces": [
+       [
+        0,
+        0,
+        1399,
+        345
+       ]
+      ],
+      "says": "Date 08 / 12",
+      "source": "",
+      "who": ""
+     }
+    ],
+    "gifts": [],
+    "label": "The report with the first three came ten days after the primary",
+    "own": {
+     "CUT_DAY": 0.8,
+     "CUT_PRE": 1.06,
+     "CUT_SIGNED": 0.8
+    },
+    "scale": 9,
+    "size": 88,
+    "then": [],
+    "total": "",
+    "under": "Two of every three dollars in it came from those three."
+   }
+  ],
+  "foot": [
+   "The Federal Election Commission fined the campaign twice, for this late report",
+   "and for missing notices. Both cases are about other donors, too."
+  ],
+  "foot_size": 72,
+  "high": 3740,
+  "kind": "papers",
+  "title": [
+   "Who would give to Stacey Plaskett?",
+   "Epstein named four. All four gave."
+  ],
+  "under": "She is the next governor of the Virgin Islands."
+ },
+ "lines": [
+  {
+   "box": [
+    130,
+    125,
+    2436,
+    259
+   ],
+   "text": "Who would give to Stacey Plaskett?"
+  },
+  {
+   "box": [
+    130,
+    293,
+    2282,
+    426
+   ],
+   "text": "Epstein named four. All four gave."
+  },
+  {
+   "box": [
+    130,
+    474,
+    2158,
+    573
+   ],
+   "text": "She is the next governor of the Virgin Islands."
+  },
+  {
+   "box": [
+    130,
+    3558,
+    2111,
+    3625
+   ],
+   "text": "and for missing notices. Both cases are about other donors, too."
+  },
+  {
+   "box": [
+    130,
+    3464,
+    2565,
+    3532
+   ],
+   "text": "The Federal Election Commission fined the campaign twice, for this late report"
+  },
+  {
+   "box": [
+    130,
+    639,
+    2189,
+    724
+   ],
+   "text": "Emails of June 19, 2014, when she ran for Congress"
+  },
+  {
+   "box": [
+    134,
+    781,
+    1113,
+    843
+   ],
+   "text": "11:55 AM, Epstein’s office manager"
+  },
+  {
+   "box": [
+    134,
+    1049,
+    648,
+    1112
+   ],
+   "text": "12:44 PM, Epstein"
+  },
+  {
+   "box": [
+    134,
+    1398,
+    932,
+    1461
+   ],
+   "text": "1:05 PM, the office manager"
+  },
+  {
+   "box": [
+    1383,
+    1398,
+    1857,
+    1461
+   ],
+   "text": "1:05 PM, Epstein"
+  },
+  {
+   "box": [
+    130,
+    1833,
+    1922,
+    1918
+   ],
+   "text": "Within four weeks all four had given the limit"
+  },
+  {
+   "box": [
+    130,
+    1970,
+    765,
+    2149
+   ],
+   "text": "$2,600"
+  },
+  {
+   "box": [
+    136,
+    2181,
+    359,
+    2260
+   ],
+   "text": "July 3"
+  },
+  {
+   "box": [
+    815,
+    1970,
+    1450,
+    2149
+   ],
+   "text": "$2,600"
+  },
+  {
+   "box": [
+    821,
+    2181,
+    1044,
+    2260
+   ],
+   "text": "July 3"
+  },
+  {
+   "box": [
+    1500,
+    1970,
+    2135,
+    2149
+   ],
+   "text": "$2,600"
+  },
+  {
+   "box": [
+    1506,
+    2181,
+    1728,
+    2260
+   ],
+   "text": "July 9"
+  },
+  {
+   "box": [
+    2185,
+    1970,
+    2820,
+    2149
+   ],
+   "text": "$2,600"
+  },
+  {
+   "box": [
+    2191,
+    2182,
+    2552,
+    2260
+   ],
+   "text": "by July 15"
+  },
+  {
+   "box": [
+    136,
+    2303,
+    2407,
+    2383
+   ],
+   "text": "By July 2018 the four had given $26,600, and Epstein himself $8,100."
+  },
+  {
+   "box": [
+    130,
+    2526,
+    2633,
+    2610
+   ],
+   "text": "The report with the first three came ten days after the primary"
+  },
+  {
+   "box": [
+    130,
+    2647,
+    1893,
+    2717
+   ],
+   "text": "Two of every three dollars in it came from those three."
+  }
+ ],
+ "marks": [
+  {
+   "box": [
+    130,
+    858,
+    499,
+    1006
+   ],
+   "name": "CUT_ASK"
+  },
+  {
+   "box": [
+    522,
+    857,
+    2854,
+    1007
+   ],
+   "name": "CUT_ASK"
+  },
+  {
+   "box": [
+    130,
+    1126,
+    2848,
+    1356
+   ],
+   "name": "CUT_NAMES"
+  },
+  {
+   "box": [
+    130,
+    1504,
+    1356,
+    1669
+   ],
+   "name": "CUT_SHOULD"
+  },
+  {
+   "box": [
+    1379,
+    1475,
+    2770,
+    1699
+   ],
+   "name": "CUT_YES"
+  },
+  {
+   "box": [
+    130,
+    2752,
+    2105,
+    2969
+   ],
+   "name": "CUT_PRE"
+  },
+  {
+   "box": [
+    130,
+    2992,
+    1599,
+    3308
+   ],
+   "name": "CUT_DAY"
+  },
+  {
+   "box": [
+    1622,
+    2992,
+    2808,
+    3307
+   ],
+   "name": "CUT_SIGNED"
+  }
+ ],
+ "size": 1
+}

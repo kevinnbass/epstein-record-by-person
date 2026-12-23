@@ -1,0 +1,29 @@
+{
+ "sha256": "c0b53feb1b26b475ee1c4e196a096d6848c15561ec7061355dd09ebd12376801",
+ "document": "The Epstein files, EFTA00992152, page 1, the emails of June 19, 2014",
+ "box": [
+  116,
+  532,
+  530,
+  577
+ ],
+ "page": 1,
+ "words": "Ok, should I ask them?",
+ "marked_words": "",
+ "marks": [],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "59d2e40df370f466fef040c77edc93888642004a98fae079f70248b6d03448be",
+ "how": "The page is a picture, 1700 by 2250 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   0,
+   0,
+   414,
+   45
+  ]
+ ],
+ "row_words": [
+  "Ok, should I ask them?"
+ ],
+ "picture_sha256": "117802a0c126eed5ebd6646d67d9971bf85e5f5e66f30f15657a830640b3740b"
+}

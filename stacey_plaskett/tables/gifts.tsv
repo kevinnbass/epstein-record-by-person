@@ -1,0 +1,11 @@
+id	giver	day	usd	when	for	source_id	page_of_the_report
+G01	Darren Indyke	2014-07-03	2600	July 3, 2014	the campaign of 2014	S6	5
+G02	Richard Kahn	2014-07-03	2600	July 3, 2014	the campaign of 2014	S6	6
+G03	Bella Klein	2014-07-09	2600	July 9, 2014	the campaign of 2014	S6	6
+G04	the fourth person	by 2014-07-15	2600	by July 15, 2014	the campaign of 2014	S5	-
+G05	Jeffrey Epstein	2016-08-04	5400	August 4, 2016	the campaign of 2016	S7	5 and 6
+G06	Darren Indyke	2016-08-04	5400	August 4, 2016	the campaign of 2016	S7	7 and 9
+G07	Richard Kahn	2016-08-04	5400	August 4, 2016	the campaign of 2016	S7	12 and 14
+G08	Jeffrey Epstein	2018-07-23	2700	July 23, 2018	the campaign of 2018	S8	8
+G09	Darren Indyke	2018-07-23	2700	July 23, 2018	the campaign of 2018	S8	9
+G10	Richard Kahn	2018-07-23	2700	July 23, 2018	the campaign of 2018	S8	11

@@ -1,0 +1,50 @@
+{
+ "sha256": "369c6c0db238fc585a7364698dad9f4b4623c3213b07a489881c3a3aac667474",
+ "document": "The Epstein files, EFTA00823434, page 1, the email of July 25, 2016",
+ "box": [
+  89,
+  715,
+  1267,
+  753
+ ],
+ "page": 1,
+ "words": "Thanks again to you, Darren & Rich agreeing to contribute $5400 each to Stacey's campaign : )",
+ "marked_words": "Thanks again to you, Darren & Rich",
+ "marks": [
+  [
+   3,
+   3,
+   451,
+   36
+  ]
+ ],
+ "address": "https://www.justice.gov/epstein/doj-disclosures",
+ "page_sha256": "db0eae54130a4d149d57cd2323d0118c1a4cf25d8ad041529cb886fc9fbea897",
+ "how": "The page is a picture, 1700 by 2250 dots. These are parts of that picture, dot by dot, nothing set anew. White where the page has other words that are not shown.",
+ "rows": [
+  [
+   0,
+   0,
+   454,
+   38
+  ],
+  [
+   454,
+   0,
+   878,
+   38
+  ],
+  [
+   878,
+   0,
+   1178,
+   38
+  ]
+ ],
+ "row_words": [
+  "Thanks again to you, Darren & Rich",
+  "agreeing to contribute $5400 each",
+  "to Stacey's campaign : )"
+ ],
+ "picture_sha256": "3f223e8e5071b06b012b6af771327cd4956c4f81bcb530a4440a646a17d24885"
+}

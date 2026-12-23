@@ -1,0 +1,71 @@
+{
+ "card": {
+  "title": [
+   "Epstein got the thank-you note",
+   "for three gifts to Stacey Plaskett"
+  ],
+  "foot": [
+   "A lawyer for Darren and Rich told the press in June 2023",
+   "that the two were not paid back for their donations."
+  ],
+  "foot_size": 72,
+  "under": "She is the next governor of the Virgin Islands."
+ },
+ "picture": {
+  "kind": "papers",
+  "table": "quotations",
+  "tables": [
+   "quotations",
+   "gifts",
+   "people"
+  ],
+  "words": "words",
+  "high": 2900,
+  "row_of": {
+   "CUT_THANKS": [
+    "quotations",
+    "Q13"
+   ]
+  },
+  "blocks": [
+   {
+    "label": "Email to Epstein, July 25, 2016",
+    "size": 88,
+    "scale": 6.1,
+    "cuts": [
+     "CUT_THANKS"
+    ],
+    "who": {
+     "CUT_THANKS": "From the lawyer who had introduced Plaskett to him"
+    }
+   },
+   {
+    "label": "Within two weeks the campaign had all three gifts",
+    "size": 88,
+    "scale": 1,
+    "cuts": [],
+    "gifts": {
+     "table": "gifts",
+     "by": "for",
+     "is": "the campaign of 2016",
+     "since": [
+      "quotations",
+      "Q13",
+      "place"
+     ],
+     "usd": "usd",
+     "day": "day",
+     "when": "when",
+     "who": "giver",
+     "people": "people",
+     "called": {
+      "Jeffrey Epstein": "Epstein himself",
+      "Darren Indyke": "Darren, his lawyer",
+      "Richard Kahn": "Rich, his accountant"
+     },
+     "dated": "All three are dated {day} in the campaign's own report."
+    }
+   }
+  ]
+ }
+}
