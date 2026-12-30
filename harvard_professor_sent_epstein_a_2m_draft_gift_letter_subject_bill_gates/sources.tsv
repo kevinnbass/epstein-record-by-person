@@ -1,0 +1,23 @@
+file	what it is	address	sha256
+EFTA00428482.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	1c441ecd0a79164b0c9d9014191eb12bc2ae5e9ca0764271502d6d5caa956007
+EFTA00631938.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	f39e20598d70a99b112ef1c8cd24ff2d47e34a185de13e710f749a728361b219
+EFTA00680662.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	b1317657aa5c3e87ad0f57520e60e6eebac37aedf47bef8355f2af800242add1
+EFTA00737324.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	a9cc6cf066363c077070205da6b91ad0b3aedf84b72d78bfb5bf0dff1fdc3de6
+EFTA00868139.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	19e368ca410411b1fd15c8669b0707fedd0562f39dc0feeffc53ddd3e5f6af84
+EFTA00895144.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	03db57c885bf6127064aa0375f71cb52118cbcb27f5b7e7b33b031bcd7cf742c
+EFTA00990278.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	6d91866ddb88712d4e20e828ac300c0b6b11bd270b0f857726bce0d806db4d20
+EFTA01130139.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	a36b888cb0e85f6a98d1c16acc9b2269b0a40ad5e0d045a0d9dc1acc7b4f8894
+EFTA01854322.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	882a5a0bb873cf66d542e04e3ddebc10a84c409286f19f3239c3ae0f08d0a256
+EFTA01923660.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	8c4b5d3bb3b509b4f1b845b423a4398aec542489485030c8b45b9959c356cf6d
+EFTA02091030.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	96d27cb30aa5e0e2298f8ff673031dfbd93b8125f50fb67ce6248e666072e0da
+EFTA02688369.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	e0741926dec75b553b8d0e4d5046b32bccf703d2ef1322b3b5ce1a65b4c34c9f
+EFTA02705184.txt	machine-read text of the file, compared with the pictures of the pages used	https://www.justice.gov/epstein/doj-disclosures	c4d7d23ba3a2ec7c6dc0eca38efe1e7e1488144ff306fd9aee5c09d5822eee09
+crimson_leave.txt	words of the page	https://www.thecrimson.com/article/2026/2/25/nowak-leave-epstein/	d998fccc86d3acf17d8f37b01f85132d6ef82776f2e40e13dde44f40566e0a5f
+harvard_report_page.txt	words of the page	https://www.harvard.edu/president/news-and-statements-by-president-bacow/2020/report-regarding-jeffrey-epstein-s-connections-to-harvard/	4723654397c6e97bd46aed08a8c66599a1bfabf31fd4f113962889c36f74e72e
+harvardmag_leave.txt	words of the page	https://www.harvardmagazine.com/university-news/martin-nowak-harvard-administrative-leave-epstein	b4278e8549f67607853ede9888e598bc1396da95031ac8e741b7d6fdfb141b9d
+raskin.txt	words of the page	https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-06-17-raskin-to-garber-harvard-re-epstein.pdf	03da417afec29bc9bcb1088b2329229cdefcad40afe584cafd4d3013c8c2df2b
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	833c53911fa3e4e0ff2ef8f7858f303df820fd7192e831608dde3c8771e45408
+the_six_drafts.tsv	table of this page	tables/the_six_drafts.tsv	da29d5ef45e67e7888a597db353175b285845c162f9a7c46c58c0afc18bec7fe
+harvardmag_20200501.html	Harvard Magazine, May 1, 2020, on the full report	https://www.harvardmagazine.com/university-news/harvard-report-jeffrey-epstein-gifts	ad56c349e62379b5e7578bedb6046b8efa5817a1e9098026afd83ac2241b8611
+harvardmag_20200608.html	Harvard Magazine, June 8, 2020	https://www.harvardmagazine.com/2020/06/jhj-epstein-extensive-reach	2ea7bd9e6db31d3ca545f86e40d5a51001da1375af6dee5a5a5a42346e9f01f1
+crimson_20200502.html	The Harvard Crimson, May 2, 2020	https://www.thecrimson.com/article/2020/5/2/harvard-concludes-epstein-review/	359271f57733acb4801355598515fabb22480036e38227d1fa31c4f2bdc82459
