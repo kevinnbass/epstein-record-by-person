@@ -1,0 +1,47 @@
+{
+ "title": "It took Harvard *thirteen years to the day* to regret Jeffrey Epstein",
+ "title_lines": [
+  "It took Harvard",
+  "thirteen years to the day",
+  "to regret Jeffrey Epstein"
+ ],
+ "sub": "A Harvard spokesman in 2006, on Epstein's $6.5 million gift. Harvard's president in 2019.",
+ "passage": [
+  {
+   "label": "September 12, 2006",
+   "crop": "crops/crimson.png",
+   "yellow": [
+    [
+     88,
+     696,
+     3112,
+     856
+    ]
+   ],
+   "says": "Harvard will not join them. \"Mr. Epstein's gift is funding important research using mathematics to study areas such as evolutionary theory, viruses, and cancers,\" a Harvard spokesman said yesterday. \"==The University is not considering returning this gift.==\""
+  },
+  {
+   "label": "September 12, 2019",
+   "crop": "crops/harvard.png",
+   "yellow": [
+    [
+     1756,
+     24,
+     3252,
+     208
+    ],
+    [
+     24,
+     240,
+     2190,
+     424
+    ]
+   ],
+   "says": "Let me end where I began. ==Jeffrey Epstein's crimes were repulsive and reprehensible.== I profoundly regret Harvard's past association with him."
+  }
+ ],
+ "foot": [
+  "In 2008 a Harvard president did turn down new gifts from him.",
+  "Cut from the pages: The Harvard Crimson, Sept. 13, 2006; letter of Harvard's president, Sept. 12, 2019. The yellow is ours."
+ ]
+}
