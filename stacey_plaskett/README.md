@@ -1,6 +1,8 @@
 # Stacey Plaskett's campaigns for Congress got $8,100 from Jeffrey Epstein and $26,600 from four people he had named in an email
 
-![The email of July 25, 2016 to Jeffrey Epstein in three cuts, Thanks again to you, Darren & Rich agreeing to contribute $5400 each to Stacey's campaign, the words up to Rich marked. Under it $5,400 three times, from Epstein himself, from Darren, his lawyer, and from Rich, his accountant, all dated August 4, 2016](CARD.png)
+![The email of July 25, 2016 to Jeffrey Epstein in three cuts, Thanks again to you, Darren & Rich agreeing to contribute $5400 each to Stacey's campaign, the words up to Rich marked. Under it $5,400 three times, from Epstein himself, from Darren, his lawyer, and from Rich, his accountant, all dated August 4, 2016](CARD__v2.png)
+
+The two newer cards of this page. Only the line under the title is new, and it stays true after the governor takes office. The cards before: [CARD.png](CARD.png) and [CARD_CLAIM.png](CARD_CLAIM.png).
 
 Stacey Plaskett is the delegate of the U.S. Virgin Islands in Congress and takes office as the islands' governor on January 4, 2027. In April 2026 she told voters that her campaign had received $8,000, in a passage on Jeffrey Epstein. That is about what he gave himself. This page sets beside it the donations of four people who worked for him, emails about the donations of 2014 and 2016, and what the Federal Election Commission (FEC) has on the reports of 2014.
 
@@ -10,7 +12,7 @@ Stacey Plaskett is the delegate of the U.S. Virgin Islands in Congress and takes
 
 ## The email of 2014
 
-![Four emails of June 19, 2014 in the order in which they were written, Epstein names four people who would give to Stacey Plaskett. Under them $2,600 four times, by July 15. At the foot the campaign's PRE-Election report, with the election on 08/02 and the date 08/12](CARD_CLAIM.png)
+![Four emails of June 19, 2014 in the order in which they were written, Epstein names four people who would give to Stacey Plaskett. Under them $2,600 four times, by July 15. At the foot the campaign's PRE-Election report, with the election on 08/02 and the date 08/12](CARD_CLAIM__v2.png)
 
 On June 19, 2014 Cecile de Jongh wrote to Epstein. She was the office manager of two of his companies on the islands, and she was the governor's wife. Six weeks later Plaskett stood in the Democratic primary for Congress.
 
@@ -84,6 +86,7 @@ The last line is `from_fec: PASS`. The FEC updates its files, so a later copy ca
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
+python3 -IB build/card_v2/draw.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws both cards and compares them with these. The last line is `card: PASS`. It needs no other folder and no network. The cards were drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the pictures may differ by a few pixels. CARD.png: `page/CUT_THANKS.png` is the first sentence of the email of July 25, 2016, in three pieces, dot by dot from the picture of its page. The three sums, who gave them and their day come from `tables/gifts.tsv` and `tables/people.tsv`. CARD_CLAIM.png: `page/CUT_ASK.png`, `page/CUT_NAMES.png`, `page/CUT_SHOULD.png` and `page/CUT_YES.png` are sentences of the four emails of June 19, 2014, dot by dot from the picture of their page. `page/CUT_PRE.png`, `page/CUT_DAY.png` and `page/CUT_SIGNED.png` are parts of page 1 of the late report, rendered from the PDF. Its sums come from `tables/gifts.tsv`, its share from `tables/late_report.tsv`. On both cards no word is left out inside a piece and nothing is set anew. The files in `page/` are white where the pages have other words. The color under the words is ours. The addresses are in `tables/sources.tsv`, the place of each cut in the `.json` files beside the pictures.
+The first program checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws the two older cards and compares them with these. Its last line is `card: PASS`. The second draws the two newer cards, `CARD__v2.png` and `CARD_CLAIM__v2.png`, in the same way, with the settings in `build/card_v2/`. Its last line is `card_v2: PASS`. They need no other folder and no network. The cards were drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the pictures may differ by a few pixels. CARD.png: `page/CUT_THANKS.png` is the first sentence of the email of July 25, 2016, in three pieces, dot by dot from the picture of its page. The three sums, who gave them and their day come from `tables/gifts.tsv` and `tables/people.tsv`. CARD_CLAIM.png: `page/CUT_ASK.png`, `page/CUT_NAMES.png`, `page/CUT_SHOULD.png` and `page/CUT_YES.png` are sentences of the four emails of June 19, 2014, dot by dot from the picture of their page. `page/CUT_PRE.png`, `page/CUT_DAY.png` and `page/CUT_SIGNED.png` are parts of page 1 of the late report, rendered from the PDF. Its sums come from `tables/gifts.tsv`, its share from `tables/late_report.tsv`. On both cards no word is left out inside a piece and nothing is set anew. The files in `page/` are white where the pages have other words. The color under the words is ours. The addresses are in `tables/sources.tsv`, the place of each cut in the `.json` files beside the pictures.
