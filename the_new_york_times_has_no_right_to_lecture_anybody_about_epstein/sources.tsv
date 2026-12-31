@@ -1,0 +1,15 @@
+file	what it is	address	sha256
+EFTA00095558.txt	Justice Department, Office of Professional Responsibility, executive summary, November 2020, text layer	https://www.justice.gov/epstein/doj-disclosures	4fa2408de9cad94815aa8e7fd2463f1bafd6eb2eafdf25a03b68c97a698dd94d
+EFTA01014738.txt	machine-read text of the file, compared with the picture of the page	https://www.justice.gov/epstein/doj-disclosures	031390aa7473b128c10c997ad8912e40d93af7ede7249f1e0b0a63b4c75c3135
+EFTA01746904.txt	machine-read text of the file, compared with the picture of the page	https://www.justice.gov/epstein/doj-disclosures	584a375b59f756a943f4964307fc6169c106a160ea1e58c4085c0290c7729a81
+EFTA02420756.txt	machine-read text of the file, compared with the picture of the page	https://www.justice.gov/epstein/doj-disclosures	994025a98f1770601108908e23fb8296a092a05eda7328ed2d357c35f838973f
+EFTA02440727.txt	machine-read text of the file, compared with the picture of the page	https://www.justice.gov/epstein/doj-disclosures	b7e85b5923f05ab0e0401b9c85215c3667f22763a9d1201140e0a49ab09f99c2
+EFTA02611990.txt	machine-read text of the file, compared with the picture of the page	https://www.justice.gov/epstein/doj-disclosures	846f45cc366b483d481c7be47cf5c2bf19412ab9490e3baeefafac06b8769147
+EFTA02613482.txt	machine-read text of the file, compared with the picture of the page	https://www.justice.gov/epstein/doj-disclosures	b78613d77eed48d7450d3eecb1ebed8a66b2676c9caf50a83fba262a001314df
+EFTA02724367.txt	machine-read text of the file, compared with the picture of the page	https://www.justice.gov/epstein/doj-disclosures	9c7c220a27cf3844a2f28711302dcb44f29f1124605a4cbdd7ad3cb4afaa9037
+emails_to_epstein.tsv	own count, 361 emails: day, minute, file numbers and first letters of each email	https://huggingface.co/datasets/kabasshouse/epstein-data	da3870b861a1c3cf8f1796153a2b25a48809b5d73d00b9ed79c522a62edcb971
+npr_20190822.txt	NPR, August 22, 2019, on the site of GBH, text of the page	https://www.wgbh.org/news/national/2019-08-22/a-dead-cat-a-lawyers-call-and-a-5-figure-donation-how-media-fell-short-on-epstein	5fb83c2ac07f0c924d18777b57e5f24909408b67d38ceed50dff3aa6b0c21f49
+npr_20190907.txt	NPR, September 7, 2019, on the site of NPR Illinois, text of the page	https://www.nprillinois.org/education-desk/2019-09-07/mit-media-lab-director-resigns-over-reported-epstein-ties	724765bf6dcd67e9423bcbd265972faaafeeb70192159dd5a22a7e7c7e5895ff
+two_clocks.txt	two misread clocks beside a second machine reading of the same pages	https://huggingface.co/datasets/notesbymuneeb/epstein-emails	ca46019ab4d2c67b0f1bb11d2cd6fbd0c6a5ec4d95d38f8877f3ec74236a881f
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	53e769279ccaeb26397aa06cdf1b3a2f713618f09239bb2a3238278aa452bede
+the_emails_by_year.tsv	table of this page	tables/the_emails_by_year.tsv	86c8b27d13802a9f9e4f7a87a02b3808146d47595a6d0f03a7a2338f3c6dec7d
