@@ -1,0 +1,48 @@
+{
+ "sha256": "0384711ed2a6603f393de02c4e7f23b446440b33fb3d197e5f0a991e7edadc16",
+ "document": "Goldman Sachs to Senator Elizabeth Warren and Representative Raja Krishnamoorthi, June 26, 2026",
+ "page": 1,
+ "box": [
+  294,
+  2281,
+  3003,
+  2778
+ ],
+ "words": "In February 2026, Ms. Ruemmler announced that, effective June 30, she would be stepping down from her roles as chief legal officer and general counsel of The Goldman Sachs Group, Inc. (\"Goldman Sachs\" or the \"firm\"). As we recently communicated to the firm, Ms. Ruemmler will retire from those roles on June 30 as previously announced; I will serve as acting general counsel; and Ms. Ruemmler will serve in an advisory role as senior counselor during the transition period leading up to the appointment of a new chief legal officer.",
+ "marked_words": "Ms. Ruemmler will serve in an advisory role as senior counselor during the transition period leading up to the appointment of a new chief legal officer.",
+ "marks": [
+  [
+   403,
+   325,
+   1611,
+   400
+  ],
+  [
+   1611,
+   325,
+   2423,
+   400
+  ],
+  [
+   51,
+   401,
+   871,
+   480
+  ],
+  [
+   871,
+   401,
+   2063,
+   480
+  ]
+ ],
+ "mark_words": [
+  "Ms. Ruemmler will serve in an advisory role",
+  "as senior counselor during the",
+  "transition period leading up to",
+  "the appointment of a new chief legal officer."
+ ],
+ "address": "https://www.banking.senate.gov/imo/media/doc/2026-06-26_warrenkrishnamoorthiresponseletter.pdf",
+ "page_sha256": "b1c2162b4e7a04cc51f70df76570e737b04d9c728b475db8845d858cc5b9f223",
+ "how": "The second paragraph of the letter, taken dot by dot out of the picture of its page at 400 dots an inch. Nothing set anew."
+}

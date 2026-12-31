@@ -4,9 +4,26 @@
 
 Kathryn Ruemmler was President Obama's White House counsel from June 2011 to May 2014, and later the top lawyer of Goldman Sachs. The public text of the Epstein files has at least 5,268 different messages from one of them to the other, on 1,258 different days between July 25, 2014 and June 8, 2019. On May 21, 2018 she signed "The Jeffrey E. Epstein 2018 Trust" as one of its three trustees. Epstein revoked it on January 18, 2019.
 
-- **The tables:** [every message, with its day and direction](tables/messages_with_epstein.tsv), [every day](tables/days_with_a_message.tsv), [by year](tables/by_year.tsv), [the numbers of this page](tables/summary.tsv) and [every passage quoted, with its page](tables/quotations.tsv).
+Her emails with Epstein came out, and in February 2026 she resigned as Goldman Sachs's top lawyer. The bank kept her on as an adviser until it names a successor: [the bank's letter](#the-job-at-goldman-sachs) and [the messages by half-year](#by-half-year).
+
+- **The tables:** [every message, with its day and direction](tables/messages_with_epstein.tsv), [every day](tables/days_with_a_message.tsv), [by year](tables/by_year.tsv), [by half-year](tables/half_years.tsv), [the numbers of this page](tables/summary.tsv) and [every passage quoted, with its page](tables/quotations.tsv).
 - **The sources:** [sources.tsv](tables/sources.tsv), with addresses and SHA-256.
-- **What it does not show:** that she did anything as a trustee, that she was paid for it, or that she knew of his will. See [LIMITS.md](LIMITS.md).
+- **What it does not show:** that she did anything as a trustee, that she was paid for it, that she knew of his will, or why she left Goldman Sachs. See [LIMITS.md](LIMITS.md).
+
+## The job at Goldman Sachs
+
+![Goldman Sachs to Senator Elizabeth Warren and Representative Raja Krishnamoorthi, June 26, 2026. The paragraph on Kathryn Ruemmler, its last clause marked and enlarged: Ms. Ruemmler will serve in an advisory role as senior counselor during the transition period leading up to the appointment of a new chief legal officer. Under it: Her emails with Epstein came out, and Goldman's top lawyer gave up the job. The bank kept her on as an adviser until it names a successor](CARD__v2.png)
+
+[This card in words](ALT__v2.txt)
+
+| Day | What happened | Source |
+| --- | --- | --- |
+| Late January and early February 2026 | The Justice Department released Epstein files with emails of hers | [CBS News, February 12, 2026](https://www.cbsnews.com/news/kathryn-ruemmler-resigning-from-goldman-sachs-epstein-files/) |
+| February 12, 2026 | She resigned as chief legal officer and general counsel, in effect from June 30. The chief executive, David Solomon: "I accepted her resignation and respect her decision." | [Goldman Sachs, February 12, 2026](https://www.goldmansachs.com/alumni/newsletters/2026/feb-leadership-news) |
+| June 26, 2026 | The bank answered Senator Warren and Representative Krishnamoorthi, who had written about her on June 9: she "will serve in an advisory role as senior counselor during the transition period leading up to the appointment of a new chief legal officer" | [The letter, one page](https://www.banking.senate.gov/imo/media/doc/2026-06-26_warrenkrishnamoorthiresponseletter.pdf) |
+| July 15, 2026 | She told the House: "And I currently am in an advisory role at Goldman Sachs." | [Interview, page 15](https://oversight.house.gov/wp-content/uploads/2026/07/Ruemmler-Final-Transcript_Redact-7.28.26.pdf) |
+
+**What speaks for the bank:** the role is tied to the handover. Her help, the letter says, is to ensure "an orderly and effective transition". The letter gives no reason why she left. The messages counted below are from before her time at the bank, which began in April 2020 (interview, page 15).
 
 ## The messages
 
@@ -26,6 +43,12 @@ Epstein was arrested on July 6, 2019.
 **What counts.** The top header of a file prints one of the two as the sender and the other as a recipient. A name in the subject, in the text or in an older mail quoted below never counts, and neither does a mail from a third person to both of them. Copies of one message count once: the same minute of the hour within 14 hours, because some copies carry another clock, and nearly the same words in the same direction within five minutes of the hour. A message with further recipients counts too.
 
 **How it was tested.** Two programs read the headers, and the second was written without a look at the first. The second found more. An AI model (Claude) read the headers of the 606 files that only the second one read correctly, as text, and kept them all. Then three readers, also Claude, who were not told what to expect, read 287 tops of pages as pictures: 40 of the added messages drawn by chance, all messages of the 19 added days, and 230 of the 231 messages of the 40 days in a row. Sender, recipient, day and minute agreed on all 287.
+
+### By half-year
+
+![At least 5,268 messages between Epstein and Goldman's later top lawyer. Ten bars, one for each half-year from July 2014 to June 2019: 733, 693, 769, 682, 417, 412, 388, 406, 418, 350](CARD__v3.png)
+
+[This card in words](ALT__v3.txt) · [its table](tables/half_years.tsv). The first half-year begins with the first message, on July 25, 2014. The last one ends with June 8, 2019, 28 days before his arrest.
 
 ## What she told the House
 
@@ -56,10 +79,11 @@ The Jeffrey E. Epstein 2018 Trust has 29 pages (EFTA01266457).
 
 ```sh
 python3 -IB build/count.py --check
+python3 -IB build/half_years.py --check
 python3 -IB build/controls.py
 ```
 
-The last lines are `count: PASS` and `controls: PASS`. They need Python 3 and nothing else. `controls.py` sends made-up emails through the program that counts.
+The last lines are `count: PASS`, `half_years: PASS` and `controls: PASS`. They need Python 3 and nothing else. `controls.py` sends made-up emails through the program that counts.
 
 To count again from the dataset (Python with `duckdb`, under a minute once it is downloaded):
 
@@ -75,6 +99,7 @@ The last line is `extract: PASS`. The dataset is updated, so a later version can
 ```sh
 python3 -m pip install -r build/requirements.txt
 python3 -IB build/draw_card.py
+python3 -IB build/card_v2/draw.py
 ```
 
-It checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws both cards and compares them with these. The last line is `card: PASS`. It needs no other folder and no network. The cards were drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the pictures may differ by a few pixels. CARD.png: `page/CUT_EACH.png` and `page/CUT_YEAR.png` are the parts of one sentence of Section 6.2 of the trust, page 18, up to its comma, and `page/CUT_SIGNED.png` has the four signature lines of page 27. They are taken dot by dot out of the pictures of these pages. CARD_CLAIM.png: `page/CUT_KNEW.png` and `page/CUT_SOCIAL.png` are two sentences of page 57 of the interview, rendered from the PDF, `page/CUT_LOUNGE.png` and `page/CUT_FRIEND.png` one sentence of the email, dot by dot. Its two numbers are the rows of `tables/messages_with_epstein.tsv` and their different days. On both cards the sentences are cut in pieces, no word is left out inside them and nothing is set anew. The files in `page/` are white where the pages have other words. The color under the words is ours. The addresses are in `tables/sources.tsv`, the place of each cut in the `.json` files beside the pictures.
+The first program checks every file against `MANIFEST.sha256`, takes the numbers from the tables, draws CARD.png and CARD_CLAIM.png and compares them with these. Its last line is `card: PASS`. The second does the same for CARD__v2.png and CARD__v3.png, and its last line is `card_v2: PASS`. They need no other folder and no network. The cards were drawn with Python 3.14.4 and pillow 12.1.1. With another version of pillow the pictures may differ by a few pixels. CARD.png: `page/CUT_EACH.png` and `page/CUT_YEAR.png` are the parts of one sentence of Section 6.2 of the trust, page 18, up to its comma, and `page/CUT_SIGNED.png` has the four signature lines of page 27. They are taken dot by dot out of the pictures of these pages. CARD_CLAIM.png: `page/CUT_KNEW.png` and `page/CUT_SOCIAL.png` are two sentences of page 57 of the interview, rendered from the PDF, `page/CUT_LOUNGE.png` and `page/CUT_FRIEND.png` one sentence of the email, dot by dot. Its two numbers are the rows of `tables/messages_with_epstein.tsv` and their different days. CARD__v2.png: `page/CUT_LETTER.png` is one paragraph of the letter, taken dot by dot out of the picture of its page. CARD__v3.png: its ten numbers are `tables/half_years.tsv`. On the first two cards the sentences are cut in pieces, no word is left out inside them and nothing is set anew. The files in `page/` are white where the pages have other words. The color under the words is ours. The addresses are in `tables/sources.tsv`, the place of each cut in the `.json` files beside the pictures.
