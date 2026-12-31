@@ -1,0 +1,7 @@
+file	what it is	address	sha256
+nm_final_report.pdf	New Mexico Survivors Truth Commission, final report, December 2026, 332 pages	https://www.nmtruthcommission.com/s/HR1_Final-Report_COMPLETE_v51.pdf	dc09c11c04140a7888626971cabc797fa6ededef98b92f7fdb62b5254b3815e8
+nm_final_report.txt	the words of that report, made with pdftotext -layout (version 26.01.0)	https://www.nmtruthcommission.com/s/HR1_Final-Report_COMPLETE_v51.pdf	0983185aee465526aa578060ee95a4bc30151d22563cdd4cdac8d5c31d319cee
+srn_reuters.html	Reuters story of March 21, 2026, as printed by SRN News, the page as saved	https://srnnews.com/as-new-mexico-investigates-questions-are-raised-about-epsteins-links-to-the-powerful/	c282b44f43c6a1ee64d0255734680bf3b1e5401b30a929e7f82c655d251bbbd6
+the_passages.tsv	table of this page	tables/the_passages.tsv	ef988b9c24a8ce5f8e7c6391d2da591e1cd59436f8abed28804c79123fade43f
+the_sentences.tsv	table of this page	tables/the_sentences.tsv	cf95f3b43eeef39b035da75c2839cb2400f9df2e046efedf85c07760fcefb6eb
+the_money.tsv	table of this page	tables/the_money.tsv	fe283b74b48900ce0638e8cf78e5378d3c18df3fb5e302b12dc20daf0f9d3157
