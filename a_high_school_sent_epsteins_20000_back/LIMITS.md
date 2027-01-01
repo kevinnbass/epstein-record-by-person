@@ -1,6 +1,6 @@
 # Limits
 
-- **The letter gives no reason for the return.** It names an order of the superintendent and "circumstances beyond my control". No record here says that the school or the superintendent refused Epstein because of his crime.
+- **The letter gives no reason for the order.** It names an order of the superintendent and "circumstances beyond my control". No record here says that the school or the superintendent refused Epstein because of his crime.
 - **The school wanted the money.** The principal regretted the return, said the need was still there and hoped to "continue to build upon the partnership". The letter calls the gift "unsolicited", though the wish list came a week before the check.
 - **The governor's text may only have set who takes the check.** The high school is part of the Department of Education, and the department had received $56,000 from the company in 2013. No record here shows that the department got money in 2016.
 - **The gifts were a duty.** The government told the court in 2023 that Epstein's companies "were required to make donations". Asking such a company for a gift to a school is not unlawful by any record here.

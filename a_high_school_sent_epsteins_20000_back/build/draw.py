@@ -45,7 +45,7 @@ def card1():
             c.t(x, y + 16, q, z, INK, 500); x += w
         y += 160
     y += 105
-    c.foot(y, ["The school's letter gives no reason for the return. The school is part of the", 'Department of Education. Source: Epstein files, EFTA01108704, EFTA01616715.']); c.save('CARD.png')
+    c.foot(y, ["The school's letter gives no reason for the order. The school is part of the", 'Department of Education. Source: Epstein files, EFTA01108704, EFTA01616715.']); c.save('CARD.png')
 def card2():
     n = round(EXEMPT / GIVEN); c = Card(); y = c.head("Jeffrey Epstein's company in the U.S. Virgin Islands, 2013 to 2017", ["Epstein's company gave $354,880.", 'Its tax break: about $73.6 million.'])
     assert n == 207; cols = 23; g = 16; q = (R - L - g * (cols - 1)) / cols
