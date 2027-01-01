@@ -198,6 +198,12 @@ No document of the tables of the post `zuckerberg_introduction` is on the lists 
 
 ![Picture 3 of the further post on Reid Hoffman: money homework](money_homework_picture_3.png)
 
+**A fourth card, two of the lists side by side:**
+
+![Jeffrey Epstein gave Reid Hoffman homework](CARD_homework.png)
+
+[That card in words](CARD_homework__ALT.txt).
+
 - `money_homework_post.txt`: the text written for this post.
 - `money_homework_picture_1.png`: picture 1 of this post; `money_homework_picture_1.txt` says what it shows.
 - `money_homework_picture_2.png`: picture 2 of this post; `money_homework_picture_2.txt` says what it shows.

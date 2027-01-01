@@ -1,0 +1,51 @@
+{
+ "kicker": "THE EPSTEIN FILES · 2013 AND 2016",
+ "title": "Jeffrey Epstein gave Reid Hoffman homework",
+ "passages": [
+  {
+   "label": "Dec. 28, 2013: Hoffman, after Epstein's list on a will and taxes",
+   "strip": "EFTA00979884_reply.png",
+   "mark": [
+    0,
+    0,
+    215,
+    136
+   ],
+   "scale": 3.4
+  },
+  {
+   "label": "June 13, 2016: Epstein to Hoffman",
+   "strip": "EFTA00825775_epstein.png",
+   "mark": [
+    0,
+    2,
+    520,
+    54
+   ]
+  },
+  {
+   "label": "Two minutes later: Hoffman to Epstein",
+   "strip": "EFTA00825775_reply.png",
+   "mark": [
+    0,
+    2,
+    570,
+    58
+   ]
+  },
+  {
+   "label": "June 20, 2016: Epstein sends Hoffman another list",
+   "strip": "EFTA02460635_subject.png",
+   "mark": [
+    435,
+    76,
+    900,
+    114
+   ]
+  }
+ ],
+ "foot": [
+  "Cut from EFTA00979884, EFTA00825775 and EFTA02460635. The marking is ours.",
+  "Lists, questions and replies. No email here shows a plan taken up."
+ ]
+}
